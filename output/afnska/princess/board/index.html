@@ -47,9 +47,9 @@ button:focus-visible,.check:focus-within{outline:2px solid var(--accent);outline
 
 <div class="wrap">
   <header>
-    <div class="eyebrow">Frost Femme · de postat azi, 25 nov · Black Friday</div>
-    <h1>Princess problem, 8 reel-uri</h1>
-    <div class="progress"><div class="bar"><i id="bar"></i></div><span class="count" id="count">0 / 8 postate</span></div>
+    <div class="eyebrow">Frost Femme · ultimele 10 reel-uri · de postat</div>
+    <h1>Ultimele 10 reel-uri</h1>
+    <div class="progress"><div class="bar"><i id="bar"></i></div><span class="count" id="count">0 / 10 postate</span></div>
     <p class="note" id="sync">Bifează „Postat” după ce urci reel-ul. Bifele se salvează.</p>
   </header>
   <main id="list" style="display:grid;gap:16px"></main>
@@ -57,22 +57,26 @@ button:focus-visible,.check:focus-within{outline:2px solid var(--accent);outline
 
 <script>
 const REELS=[
+ {id:"t1",title:"Target, cafeaua scăpată",meta:"Fata brunetă · scapă cafeaua în Target → raftul cu hainele → B-roll vișiniu · 720p",
+  cap:"Dropped my coffee the second I saw them 😮☕ The corset coat that fits like a princess dress and keeps you warm all winter 👸❤️\n\nShop it 👉 www.frostfemme.com\n\n#frostfemme #corsetcoat #targetfinds #wintercoat #princesscoat #christmasoutfit #winterfashion #fyp"},
+ {id:"t2",title:"The problem / Vs / The solution",meta:"Șatena · rochie de bal în zăpadă → atelier → haina vișinie · 1080p",
+  cap:"The problem: a ball gown in the snow 🥶 The solution: a coat that feels like one. Our burgundy corset coat-dress, quilted, warm and made to twirl. ❤️❄️\nShop the corset coat: www.frostfemme.com\n\n#frostfemme #corsetcoat #burgundycoat #princesscoat #wintercoat #pufferdress #winterfashion #fyp"},
  {id:"v1",title:"Midnight, negru",meta:"Fata blondă · rochie verde + geacă scurtă → haina neagră",
-  cap:"BLACK FRIDAY SALE: www.frostfemme.com\n\nEvery princess knows the problem: a ball gown and a puffer jacket just don't go together. So we made the coat that does. Corset waist, full skirt, warm enough for real winter. 🖤👑\n\n#frostfemme #princesscoat #corsetcoat #wintercoat #pufferdress #winterfashion #blackfriday #fyp"},
+  cap:"SHOP NOW: www.frostfemme.com\n\nEvery princess knows the problem: a ball gown and a puffer jacket just don't go together. So we made the coat that does. Corset waist, full skirt, warm enough for real winter. 🖤👑\n\n#frostfemme #princesscoat #corsetcoat #wintercoat #pufferdress #winterfashion #blackfriday #fyp"},
  {id:"v2",title:"Rose, roz",meta:"Fata cu bucle · rochie roz + geacă scurtă → haina roz",
-  cap:"BLACK FRIDAY SALE: www.frostfemme.com\n\nThe princess problem: puffer on top, ball gown underneath, zero vibes. The fix is our pink corset coat-dress, fitted at the waist and flared like a gown. 🩷❄️\n\n#frostfemme #pinkcoat #princesscoat #corsetcoat #wintercoat #girlystyle #blackfriday #fyp"},
+  cap:"SHOP NOW: www.frostfemme.com\n\nThe princess problem: puffer on top, ball gown underneath, zero vibes. The fix is our pink corset coat-dress, fitted at the waist and flared like a gown. 🩷❄️\n\n#frostfemme #pinkcoat #princesscoat #corsetcoat #wintercoat #girlystyle #blackfriday #fyp"},
  {id:"v3",title:"Storm, gri",meta:"Fata platinată · rochie gri + geacă → haina gri",
-  cap:"BLACK FRIDAY SALE: www.frostfemme.com\n\nI was tired of looking like a marshmallow in winter, so we made a coat that feels like a dress. Grey quilted corset coat, lace-up back, full skirt. 🩶✨\n\n#frostfemme #greycoat #corsetcoat #princesscoat #wintercoat #winteroutfit #blackfriday #fyp"},
+  cap:"SHOP NOW: www.frostfemme.com\n\nI was tired of looking like a marshmallow in winter, so we made a coat that feels like a dress. Grey quilted corset coat, lace-up back, full skirt. 🩶✨\n\n#frostfemme #greycoat #corsetcoat #princesscoat #wintercoat #winteroutfit #blackfriday #fyp"},
  {id:"v4",title:"Frost, bleu",meta:"Roșcata · rochie bleu cu umbrela în vânt → haina bleu",
-  cap:"BLACK FRIDAY SALE: www.frostfemme.com\n\nWhen the snow storm hits and you're still in your ball gown… The solution: a light blue corset coat-dress that keeps the princess silhouette and keeps you warm. 🩵❄️\n\n#frostfemme #bluecoat #princesscoat #corsetcoat #wintercoat #snowday #blackfriday #fyp"},
+  cap:"SHOP NOW: www.frostfemme.com\n\nWhen the snow storm hits and you're still in your ball gown… The solution: a light blue corset coat-dress that keeps the princess silhouette and keeps you warm. 🩵❄️\n\n#frostfemme #bluecoat #princesscoat #corsetcoat #wintercoat #snowday #blackfriday #fyp"},
  {id:"v5",title:"Cocoa, ciocolatiu",meta:"Bruneta · rochie aurie cu umbrela → haina ciocolatie",
-  cap:"BLACK FRIDAY SALE: www.frostfemme.com\n\nNo princess should fight a snow storm with an umbrella. Our chocolate corset coat-dress is warm, cinched at the waist and made for twirling. 🤎👑\n\n#frostfemme #browncoat #chocolatecoat #corsetcoat #princesscoat #wintercoat #blackfriday #fyp"},
+  cap:"SHOP NOW: www.frostfemme.com\n\nNo princess should fight a snow storm with an umbrella. Our chocolate corset coat-dress is warm, cinched at the waist and made for twirling. 🤎👑\n\n#frostfemme #browncoat #chocolatecoat #corsetcoat #princesscoat #wintercoat #blackfriday #fyp"},
  {id:"v6",title:"Cherry, vișiniu",meta:"Bruneta cu breton · rochie verde cu umbrela → haina vișinie",
-  cap:"BLACK FRIDAY SALE: www.frostfemme.com\n\nThe princess problem: gorgeous dress, freezing weather. So I made my own coat. Burgundy, quilted, corset waist and a skirt that moves like a gown. ❤️❄️\n\n#frostfemme #burgundycoat #corsetcoat #princesscoat #wintercoat #christmasoutfit #blackfriday #fyp"},
+  cap:"SHOP NOW: www.frostfemme.com\n\nThe princess problem: gorgeous dress, freezing weather. So I made my own coat. Burgundy, quilted, corset waist and a skirt that moves like a gown. ❤️❄️\n\n#frostfemme #burgundycoat #corsetcoat #princesscoat #wintercoat #christmasoutfit #blackfriday #fyp"},
  {id:"v7",title:"Snow, alb-lapte",meta:"Șatena · pulover + geacă peste rochie → haina albă",
-  cap:"BLACK FRIDAY SALE: www.frostfemme.com\n\nSweater + puffer over a ball gown? Not the look. Our milk white corset coat-dress gives you the whole princess silhouette in one piece. 🤍✨\n\n#frostfemme #whitecoat #corsetcoat #princesscoat #wintercoat #winterwhite #blackfriday #fyp"},
+  cap:"SHOP NOW: www.frostfemme.com\n\nSweater + puffer over a ball gown? Not the look. Our milk white corset coat-dress gives you the whole princess silhouette in one piece. 🤍✨\n\n#frostfemme #whitecoat #corsetcoat #princesscoat #wintercoat #winterwhite #blackfriday #fyp"},
  {id:"v8",title:"Midnight, negru (ușa)",meta:"Bruneta · iese în rochie roșie pe zăpadă și fuge înapoi → haina neagră",
-  cap:"BLACK FRIDAY SALE: www.frostfemme.com\n\nOne step outside in my ball gown and I ran straight back in. 🥶 So we made a coat for princesses: black, quilted, corset waist, full skirt. 🖤\n\n#frostfemme #blackcoat #corsetcoat #princesscoat #wintercoat #winterfashion #blackfriday #fyp"}
+  cap:"SHOP NOW: www.frostfemme.com\n\nOne step outside in my ball gown and I ran straight back in. 🥶 So we made a coat for princesses: black, quilted, corset waist, full skirt. 🖤\n\n#frostfemme #blackcoat #corsetcoat #princesscoat #wintercoat #winterfashion #blackfriday #fyp"}
 ];
 let state={}; try{state=JSON.parse(localStorage.getItem("posted-25nov")||"{}")}catch(e){}
 let ref=null, downloads=null;
@@ -112,7 +116,7 @@ REELS.forEach((r,i)=>{
     if(!downloads){msg.textContent="Descărcarea nu merge aici. Deschide pagina în browser pe claude.ai.";return}
     msg.textContent="Se pregătește fișierul…";
     try{const b=await (await fetch("videos/"+r.id+".mp4")).blob();
-      await downloads.save({filename:"frostfemme-princess-"+r.id+".mp4",data:b});msg.textContent="Salvat.";}
+      await downloads.save({filename:"frostfemme-"+r.id+".mp4",data:b});msg.textContent="Salvat.";}
     catch(e){msg.textContent=e&&e.code==="declined"?"Descărcare anulată.":"Nu s-a putut descărca ("+(e&&e.code||"eroare")+").";}
   });
   list.appendChild(a);
