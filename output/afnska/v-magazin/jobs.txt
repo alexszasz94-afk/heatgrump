@@ -1,3 +1,5 @@
 start-magazin: job 9f884d6e-6291-4139-b8e1-76df6104fed0 (gpt_image_2_6_flare 4k)
 cana-a f56295d8-9bbf-42af-add0-51e3076946fd
 cana-b e489a116-c140-453e-b53a-2e469f579246
+hook-video 8e32f0a6-977a-4451-b6f3-6bc7cec64ecc (seedance 720p 8s, start cana-b)
+broll-video 38cfc652-9021-4658-ba0f-526300c6c75e (seedance omni 720p 13s, miscare-r3 91578460, room11 148fd7f3, burgundy 2bed172c, spate b8631e82)
