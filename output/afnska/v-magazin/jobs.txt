@@ -1,1 +1,3 @@
 start-magazin: job 9f884d6e-6291-4139-b8e1-76df6104fed0 (gpt_image_2_6_flare 4k)
+cana-a f56295d8-9bbf-42af-add0-51e3076946fd
+cana-b e489a116-c140-453e-b53a-2e469f579246
