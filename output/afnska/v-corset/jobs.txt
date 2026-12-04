@@ -6,3 +6,6 @@ unboxing-inchis ed878e9b-5d7b-4b2e-9a85-568f3a39e5ae
 unboxing-inchis 90d13abc-dd01-4677-a9cc-8fade93c11b0
 spate-a fee814ce-9093-4398-a0e6-0d0629f07b08
 spate-b 9cb780e1-da69-41e6-8a14-afe60cf2abf6
+problem-video 0d57c460-7ef0-4a8a-adb4-c4eab5505fc2 (seedance 720p 8s din spate-b)
+broll f5d74a0a-44af-41ce-a969-27cd54bcc883 (seedance omni 720p 13s, negru)
+unboxing-frame 20ec7099-8208-4543-9fcd-28c13f5c6937

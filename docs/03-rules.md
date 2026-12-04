@@ -154,3 +154,4 @@ Sursa: memoria Cowork + sesiunea 16–29 sept. Regula mai nouă bate regula mai 
 - 12 nov (Szasz): telecomanda = cea veche (din B-roll), conectorul = cel alb nou (library/motion/conector-telecomanda-alb.mp4, 0–2,66). Telecomanda verde HEAT SNUG peste halat (output/r17/remote-green-fixed.mp4) e doar de rezervă. La săculeți se așteaptă să se închidă complet halatul, chiar dacă la final rămâne puțin fără muzică.
 - 15 nov (Szasz): în fiecare zi 5 videouri combinând hook-urile existente cu B-roll-urile (fără față → orice B-roll; cu față → doar B-roll-ul fetei), ziua nouă pe boardul Postări Grinch. Vezi output/day/INVENTAR.md.
 - 15 nov (Szasz): la hook-urile copiate din reel-uri se pune muzica reel-ului copiat (pad_*.m4a) pe tot videoul; Mariah doar la hook-urile noastre.
+- 2026-12-04 (Szasz): mereu prompturi foarte detaliate și realiste: UGC, lumină bună, imagine curată fără grain, iPhone, textură reală a pielii, fără look AI.
