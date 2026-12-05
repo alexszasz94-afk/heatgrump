@@ -10,3 +10,7 @@ Szasz: „fă-l așa doar că pentru UGG” — test, NU se postează nicăieri.
 - Video: seedance_2_5 omni_reference, 15 s, 720p, 9:16, bitrate high, fără audio generat (105 credite). Prompt: video-prompt.txt
   - v1 job: 6e7a389a-4347-45db-8f61-bead208c5cc6
 - Montaj: text „UGG x Teachers 👩‍🏫🍎” (text.png, y 0.13) + sunetul original.
+  - v1 QA: PICAT — 0-6 s a copiat magazinul Nike + fata originală + cutia Nike, iar textul „NIKE x Teachers” e ars pe tot videoul. A doua parte (cizme UGG) e foarte bună.
+- v2: referință curățată (delogo pe text, x170 y240 w740 h210): 08313f70-0c7e-46df-99d0-bf082ee5e6f0
+  - start frame UGG (aceeași compoziție ca originalul): d60cc09d-e214-4b96-bd5e-92f56c0e02ae
+  - v2 job: 3d28bb95-4662-4b64-a5d9-c3e1875a5665
