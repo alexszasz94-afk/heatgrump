@@ -1,0 +1,33 @@
+{
+ "out": "/home/user/heatgrump/output/d05/final/E7L-FINAL.mp4",
+ "fps": 30,
+ "segments": [
+  {
+   "file": "/home/user/heatgrump/output/d05/hooks/E7L-k.mp4",
+   "start": 0,
+   "end": 3.8,
+   "audio": false
+  },
+  {
+   "file": "/home/user/heatgrump/output/d05/tails/G5-3.mp4",
+   "start": 0,
+   "end": 10.7,
+   "audio": false
+  }
+ ],
+ "texts": [
+  {
+   "text": "Grinch 💚\nX\nFast Food",
+   "size": 72,
+   "y": 0.1,
+   "segs": [
+    0,
+    -1
+   ]
+  }
+ ],
+ "music": "/home/user/heatgrump/output/d05/ref/De7LrRrifBm.mp4",
+ "music_start": 0,
+ "music_vol": 1.0,
+ "orig_vol": 0.0
+}

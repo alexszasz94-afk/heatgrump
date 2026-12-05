@@ -1,0 +1,33 @@
+{
+ "out": "/home/user/heatgrump/output/d05/final/FAB-FINAL.mp4",
+ "fps": 30,
+ "segments": [
+  {
+   "file": "/home/user/heatgrump/output/d05/hooks/FAB-h.mp4",
+   "start": 0,
+   "end": 4.3,
+   "audio": false
+  },
+  {
+   "file": "/home/user/heatgrump/output/d05/tails/G5-2.mp4",
+   "start": 0,
+   "end": 10.7,
+   "audio": false
+  }
+ ],
+ "texts": [
+  {
+   "text": "Do NOT let a Grinch\nmom see this... 🤩🎄",
+   "size": 72,
+   "y": 0.1,
+   "segs": [
+    0,
+    -1
+   ]
+  }
+ ],
+ "music": "/home/user/heatgrump/output/d05/ref/Dfabim3tpli.mp4",
+ "music_start": 0,
+ "music_vol": 1.0,
+ "orig_vol": 0.0
+}

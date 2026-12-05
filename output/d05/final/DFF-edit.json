@@ -1,0 +1,44 @@
+{
+ "out": "/home/user/heatgrump/output/d05/final/DFF-FINAL.mp4",
+ "fps": 30,
+ "segments": [
+  {
+   "file": "/home/user/heatgrump/output/d05/hooks/DFF.mp4",
+   "start": 0,
+   "end": 1.73,
+   "audio": false
+  },
+  {
+   "file": "/home/user/heatgrump/output/d05/hooks/DFF.mp4",
+   "start": 2.54,
+   "end": 5.0,
+   "audio": false
+  },
+  {
+   "file": "/home/user/heatgrump/output/d05/tails/G4-2.mp4",
+   "start": 0,
+   "end": 10.7,
+   "audio": false
+  }
+ ],
+ "texts": [
+  {
+   "text": "GRINCH 😍💚\nX\nSUPERSTORE",
+   "size": 72,
+   "y": 0.12,
+   "t0": 0,
+   "t1": 11.0
+  },
+  {
+   "text": "Comment \"GRINCH\"\nfor the link💕",
+   "size": 72,
+   "y": 0.12,
+   "t0": 11.0,
+   "t1": 999
+  }
+ ],
+ "music": "/home/user/heatgrump/output/d05/ref/DfFzGD4tshe.mp4",
+ "music_start": 0,
+ "music_vol": 1.0,
+ "orig_vol": 0.0
+}

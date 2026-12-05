@@ -1,0 +1,33 @@
+{
+ "out": "/home/user/heatgrump/output/d05/final/DDW-FINAL.mp4",
+ "fps": 30,
+ "segments": [
+  {
+   "file": "/home/user/heatgrump/output/d05/hooks/DDW-k.mp4",
+   "start": 0.7,
+   "end": 6.0,
+   "audio": false
+  },
+  {
+   "file": "/home/user/heatgrump/output/d05/tails/G5-1.mp4",
+   "start": 0,
+   "end": 10.7,
+   "audio": false
+  }
+ ],
+ "texts": [
+  {
+   "text": "Send this to a\nChristmasholic🎄🎅",
+   "size": 72,
+   "y": 0.15,
+   "segs": [
+    0,
+    -1
+   ]
+  }
+ ],
+ "music": "/home/user/heatgrump/output/d05/ref/DdW-ByMNzSO.mp4",
+ "music_start": 0,
+ "music_vol": 1.0,
+ "orig_vol": 0.0
+}

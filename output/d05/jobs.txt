@@ -43,3 +43,35 @@ C3 d1b593f6-5d3e-4fee-aae4-bef9c3028411
 CV 36a940a3-41a4-417e-b7f1-f0da744a6f6c
 DDW c2035909-fd5f-4ffa-a3d2-e88421c84e9c
 FVM 9e0cfaf4-9c11-4ac1-b610-a6b7a5ff33c7
+# hook videos v2 (on v4 start frames) 720p; E7L DFF FSX without video ref (flag)
+FAB b537005b-0566-4ece-843e-9d38394c318f
+C3 577fded4-9f82-4c35-a2e4-2ee48df51408
+CV e0700ec0-94f2-4cff-8ce9-ad820a44108d
+DDW 4e0c40a5-ab49-462c-b88c-66ef7413fc20
+E7L 25af7fdf-05f6-41ca-93fa-9a147d993f86
+DFF 2cf12814-ee9d-4d8a-b251-205df64b88dc
+FVM 1f68c469-ced4-4c4a-98e1-400cc09a8461
+FSX 7b50883b-9e56-4fe7-8335-d27e8186ca27
+FAB v3 (no video ref) 28d42b1b-8084-45e9-adcb-8416b8cc04e2
+DDW v3 (no video ref, plain box) 845de7f1-9285-49b0-8b4d-e4b5997549f2  # v2 4e0c40a5 FAIL: competitor logo on box
+# FAIL nsfw: DFF 2cf12814, FSX 7b50883b (Grinch in start frame). new frames DFF 3fe10707, FSX a0e2160c
+FVM v3 (no video ref) 55770423-a5ed-4776-b9bf-0d7a86c92710  # 1f68c469 nsfw
+FSX v3 (new frame a0e2160c) 70148a4e-cbb3-40bc-86a0-1ba6d189d859
+E7L v3 (no audio ref) 95701841-1f4a-4011-9df7-6fda19ff3608  # 25af7fdf nsfw
+DFF v3 (mannequin frame 3fe10707) a1352e94-860c-42e8-8ed5-5e77b23bbc51
+CV OK e0700ec0
+C3 v3 (no vref, no audio ref) 70749471-50f6-4056-9195-795767d21463  # 577fded4 nsfw
+FAB v4 (no vref, no audio ref) 2a503566-c3ca-43e8-8169-47babae96eba  # 28d42b1b nsfw
+DDW v4 28820986-d25a-4571-b0af-b73622ff1f87  # 845de7f1 nsfw
+FSX v4 (no hood ref) dce53be2-786b-4269-b7e3-7d893f06c674  # 70148a4e nsfw
+# ipoteza: ref gluga 6c55296a declanseaza filtrul
+E7L/FVM nsfw again (95701841, 55770423); retry fara gluga
+E7L v4 d5852ca2-a101-4952-a5e3-1bdde02e70f3 ; FVM v4 ec73c729-6a8b-4c24-abfe-11bcd47768a1
+FAB v5 seedance (front ref only) 76b489b8-d4ad-423c-b130-afecc7c9c5c0
+# Seedance nsfw: C3 70749471, DDW 28820986, FSX dce53be2 -> KLING 4.0 video-edit 720p
+FSX kling 5ccf6c78-6329-4b19-95eb-0764c0cbed8b
+C3 kling 19b9fffb-69b9-4f1e-b934-0f7ff8eae5a5
+DDW kling 50aa69b9-8f05-47bb-9e0d-b963ab293bba
+DFF OK a1352e94 (cut fix in edit: 0-1.73 + 2.54-5.0)
+FVM kling f73b7137-ea4d-4d2a-bb6c-5a7cce4da78f ; E7L seedance d5852ca2 nsfw -> kling (see next)
+E7L kling 91374806-8a3a-4377-93cc-0f189fa9e33a

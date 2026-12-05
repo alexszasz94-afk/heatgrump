@@ -1,0 +1,33 @@
+{
+ "out": "/home/user/heatgrump/output/d05/final/FVM-FINAL.mp4",
+ "fps": 30,
+ "segments": [
+  {
+   "file": "/home/user/heatgrump/output/d05/hooks/FVM-k.mp4",
+   "start": 0,
+   "end": 4.9,
+   "audio": false
+  },
+  {
+   "file": "/home/user/heatgrump/output/d05/tails/G2-2.mp4",
+   "start": 0,
+   "end": 10.7,
+   "audio": false
+  }
+ ],
+ "texts": [
+  {
+   "text": "I'm literally crying 😭💚",
+   "size": 72,
+   "y": 0.18,
+   "segs": [
+    0,
+    -1
+   ]
+  }
+ ],
+ "music": "/home/user/heatgrump/output/d05/ref/DfvmqoMzJtc.mp4",
+ "music_start": 0,
+ "music_vol": 1.0,
+ "orig_vol": 0.0
+}
