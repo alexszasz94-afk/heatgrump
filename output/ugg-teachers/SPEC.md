@@ -27,3 +27,6 @@ Szasz: „fă-l așa doar că pentru UGG” — test, NU se postează nicăieri.
 - Fișa produsului (product sheet): 79e0c0fc-da48-4d74-b967-0b83a777e581 (refs/product-sheet.png) — se pune la FIECARE generare.
 - Audio magazin 0–6 s (pentru lipsync): 4fd91c45-371e-4407-b7e6-19c671960a82
 - v4 = Genjutsu (hf_mult_motion_control, 720p, 105 cr) pe clipul ORIGINAL (fără delogo), prompt „REMOVE ALL ON-SCREEN TEXT”, ref: start frame UGG + product sheet + cutie. Job: 656a2ea9-415d-4b11-8e75-48dbb2f0ec33
+- v4 QA deep (4 fps): FĂRĂ text ars, FĂRĂ blur, magazin UGG, vânzătoarea = start frame, buzele se mișcă 3.0–4.6 s, cizma = fișa produsului (față/lateral/spate/brelocuri). Rămas: swoosh Nike luminos pe fața tejghelei 0–5.65 s.
+  - fix: seedance video_edit pe v4 0–6 s (4ab5933a…), swoosh → UGG, 45 cr. Job: 5d9848cf-27e8-4736-9044-a5958e067fcf
+  - montaj: montage-v4.sh <clip_magazin> → final-v4.mp4
