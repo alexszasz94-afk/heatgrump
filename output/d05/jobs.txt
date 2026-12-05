@@ -37,3 +37,9 @@ E7L b7e1d739-6350-470f-9625-743ffb2658b7
 DFF da304971-20db-4519-b7cb-9cea1456a9c9
 FVM 5a1e55fd-a8ea-4087-9370-2864135c0a9d
 FSX 4d97dd10-19ad-4db4-8262-1b8450f7f0a5
+# start frames v4 (new rooms like reference) ; E7L DFF FSX = v3
+FAB f57b5daf-6f6a-4b0a-95a5-164f5c8b39a7
+C3 d1b593f6-5d3e-4fee-aae4-bef9c3028411
+CV 36a940a3-41a4-417e-b7f1-f0da744a6f6c
+DDW c2035909-fd5f-4ffa-a3d2-e88421c84e9c
+FVM 9e0cfaf4-9c11-4ac1-b610-a6b7a5ff33c7
