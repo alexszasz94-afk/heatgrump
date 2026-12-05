@@ -1,3 +1,7 @@
 _tmp-*/
 heatgrump-studio/engine/__pycache__/
 output/boards/grinch/fix/*.mp4
+output/d05/**/*.mp4
+output/d05/**/*.m4a
+output/d05/**/*.wav
+output/d05/**/*.mp3
