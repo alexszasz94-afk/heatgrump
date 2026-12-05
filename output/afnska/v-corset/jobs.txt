@@ -9,3 +9,12 @@ spate-b 9cb780e1-da69-41e6-8a14-afe60cf2abf6
 problem-video 0d57c460-7ef0-4a8a-adb4-c4eab5505fc2 (seedance 720p 8s din spate-b)
 broll f5d74a0a-44af-41ce-a969-27cd54bcc883 (seedance omni 720p 13s, negru)
 unboxing-frame 20ec7099-8208-4543-9fcd-28c13f5c6937
+v2 cont nou user_3N1pP3vqm8wQLTyCSRVPzssl5nL
+v2 sf-a de71d822-154f-4077-9cdb-f0f6c96818b0
+v2 sf-b ae4bcc37-7498-464f-9ff9-e077f4365961
+v2 sf-c 2f836806-2123-491e-b295-22cc0b718ddd
+v2 ref black-fisa 91dd876d-8b6e-411f-9da0-fd2837ea14aa
+v2 ref spate-corset 59b309ba-ff77-45ea-8945-5b117dff920d
+v2 ref miscare-r3 852c465f-0a2a-4b46-9083-3a735073bcd2
+v2 hook-a e50ff2f9-3536-4342-ac52-6f6bd2774965
+v2 hook-b 3e56e527-d49d-4158-b223-9d7f821c7eae
