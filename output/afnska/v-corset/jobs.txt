@@ -18,3 +18,8 @@ v2 ref spate-corset 59b309ba-ff77-45ea-8945-5b117dff920d
 v2 ref miscare-r3 852c465f-0a2a-4b46-9083-3a735073bcd2
 v2 hook-a e50ff2f9-3536-4342-ac52-6f6bd2774965
 v2 hook-b 3e56e527-d49d-4158-b223-9d7f821c7eae
+v2 ales hook-a
+v2 fata ref 50bc19e3-940b-4d25-93a0-50b281531870
+v2 unbox-frame bc3a5bbc-6317-4a8d-bd15-125e859a02f6 / 74a00ea2-0315-47ab-a5ea-fab48887d6ff
+v2 broll f98c324d-00a1-428d-80f7-55f1a3620984
+v2 unbox-video cb81d326-593f-43b0-aa7e-b7d344dbc41f (din unbox-b 74a00ea2)
