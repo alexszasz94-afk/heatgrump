@@ -14,3 +14,7 @@ Szasz: „fă-l așa doar că pentru UGG” — test, NU se postează nicăieri.
 - v2: referință curățată (delogo pe text, x170 y240 w740 h210): 08313f70-0c7e-46df-99d0-bf082ee5e6f0
   - start frame UGG (aceeași compoziție ca originalul): d60cc09d-e214-4b96-bd5e-92f56c0e02ae
   - v2 job: 3d28bb95-4662-4b64-a5d9-c3e1875a5665
+  - v2 QA: PICAT la 0-5.6 s (a ignorat start frame-ul, iar a copiat magazinul Nike). 5.6-15 s BUN (urme fine de delogo, acoperite de text).
+- v3 = montaj din 2 bucăți: A (magazin) seedance omni DOAR cu start frame + cutie, fără video ref, 6 s: 6605e02f-5492-44c2-a71a-a2d783473a65; B = v2 5.65-15 s.
+- Text: S=60, y 0.125 (mărimea originalului, acoperă urmele de delogo).
+- Lecție: cu video_reference, Seedance copiază aproape 1:1 primele secunde (brand, fețe, text ars) chiar și cu start_image. Pentru scene cu brand străin: generează scena separat fără video ref.
