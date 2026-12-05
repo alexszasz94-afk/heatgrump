@@ -30,3 +30,5 @@ Szasz: „fă-l așa doar că pentru UGG” — test, NU se postează nicăieri.
 - v4 QA deep (4 fps): FĂRĂ text ars, FĂRĂ blur, magazin UGG, vânzătoarea = start frame, buzele se mișcă 3.0–4.6 s, cizma = fișa produsului (față/lateral/spate/brelocuri). Rămas: swoosh Nike luminos pe fața tejghelei 0–5.65 s.
   - fix: seedance video_edit pe v4 0–6 s (4ab5933a…), swoosh → UGG, 45 cr. Job: 5d9848cf-27e8-4736-9044-a5958e067fcf
   - montaj: montage-v4.sh <clip_magazin> → final-v4.mp4
+- store-fix OK (swoosh → UGG, fața și buzele păstrate). FINAL v4: final-v4.mp4 (14.84 s, 720p) = store-fix 0–5.65 + v4 5.65–15, text-top/text.png, audio original. QA 4 fps: fără Nike, fără text ars, fără blur, cizma = fișa produsului.
+  - Credite runda 2: fișă 15 + Genjutsu 105 + edit 45 ≈ 165.
