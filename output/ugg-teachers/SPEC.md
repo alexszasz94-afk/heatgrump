@@ -32,3 +32,5 @@ Szasz: „fă-l așa doar că pentru UGG” — test, NU se postează nicăieri.
   - montaj: montage-v4.sh <clip_magazin> → final-v4.mp4
 - store-fix OK (swoosh → UGG, fața și buzele păstrate). FINAL v4: final-v4.mp4 (14.84 s, 720p) = store-fix 0–5.65 + v4 5.65–15, text-top/text.png, audio original. QA 4 fps: fără Nike, fără text ars, fără blur, cizma = fișa produsului.
   - Credite runda 2: fișă 15 + Genjutsu 105 + edit 45 ≈ 165.
+- v5 (Szasz: „papucul nu se vede bine în unele cadre, încearcă Seedance cu video ref + toate referințele”): seedance_2_5 omni 15 s 720p.
+  video ref = v4 CURAT (store-fix + v4, fără text, fără Nike): ee1cf272-af15-4716-887d-24aab41847ec; start_image d60cc09d; refs: fișă 79e0c0fc, cizme 00c65802, cutie 5bafc5cc, magazin a79ae5fb. Job: 784cf487-bd21-440d-968d-ba9a266b9db7
