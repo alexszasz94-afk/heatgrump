@@ -18,3 +18,6 @@ Szasz: „fă-l așa doar că pentru UGG” — test, NU se postează nicăieri.
 - v3 = montaj din 2 bucăți: A (magazin) seedance omni DOAR cu start frame + cutie, fără video ref, 6 s: 6605e02f-5492-44c2-a71a-a2d783473a65; B = v2 5.65-15 s.
 - Text: S=60, y 0.125 (mărimea originalului, acoperă urmele de delogo).
 - Lecție: cu video_reference, Seedance copiază aproape 1:1 primele secunde (brand, fețe, text ars) chiar și cu start_image. Pentru scene cu brand străin: generează scena separat fără video ref.
+- FINAL v3 (final-v3.mp4, 14.37 s, 720p): partA 0-5.667 + v2 5.667-6.583 + v2 7.25-15.04 (scos cadrul de Crăciun cu cutia Nike, 6.58-7.25), text-top.png (y 0.03) în magazin ca să nu acopere fața, text.png (y 0.125) în rest, audio original.
+  - Rămas: la 5.7-6.6 s capacul cutiei din clasă are un logo neclar, iar baza roz un swoosh mic. Dacă trebuie curat 100%: regenerează și scena din clasă fără video ref (~40-50 credite).
+  - Credite: ~270 brut, ~126 cashback (50%).
