@@ -21,3 +21,9 @@ Szasz: „fă-l așa doar că pentru UGG” — test, NU se postează nicăieri.
 - FINAL v3 (final-v3.mp4, 14.37 s, 720p): partA 0-5.667 + v2 5.667-6.583 + v2 7.25-15.04 (scos cadrul de Crăciun cu cutia Nike, 6.58-7.25), text-top.png (y 0.03) în magazin ca să nu acopere fața, text.png (y 0.125) în rest, audio original.
   - Rămas: la 5.7-6.6 s capacul cutiei din clasă are un logo neclar, iar baza roz un swoosh mic. Dacă trebuie curat 100%: regenerează și scena din clasă fără video ref (~40-50 credite).
   - Credite: ~270 brut, ~126 cashback (50%).
+
+## Runda 2 (feedback Szasz 5 dec): blururi, design cizmă inconsecvent, buzele nu se mișcă în hook
+- Analiză deep: ANALIZA.md (tăieturi, transcriere: 2.82–4.68 vânzătoarea „Thank you very much, enjoy it!”, 4.80–5.38 clientul „Thank you!”).
+- Fișa produsului (product sheet): 79e0c0fc-da48-4d74-b967-0b83a777e581 (refs/product-sheet.png) — se pune la FIECARE generare.
+- Audio magazin 0–6 s (pentru lipsync): 4fd91c45-371e-4407-b7e6-19c671960a82
+- v4 = Genjutsu (hf_mult_motion_control, 720p, 105 cr) pe clipul ORIGINAL (fără delogo), prompt „REMOVE ALL ON-SCREEN TEXT”, ref: start frame UGG + product sheet + cutie. Job: 656a2ea9-415d-4b11-8e75-48dbb2f0ec33
