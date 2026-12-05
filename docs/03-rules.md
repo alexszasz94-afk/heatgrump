@@ -155,3 +155,4 @@ Sursa: memoria Cowork + sesiunea 16–29 sept. Regula mai nouă bate regula mai 
 - 15 nov (Szasz): în fiecare zi 5 videouri combinând hook-urile existente cu B-roll-urile (fără față → orice B-roll; cu față → doar B-roll-ul fetei), ziua nouă pe boardul Postări Grinch. Vezi output/day/INVENTAR.md.
 - 15 nov (Szasz): la hook-urile copiate din reel-uri se pune muzica reel-ului copiat (pad_*.m4a) pe tot videoul; Mariah doar la hook-urile noastre.
 - 2026-12-04 (Szasz): mereu prompturi foarte detaliate și realiste: UGC, lumină bună, imagine curată fără grain, iPhone, textură reală a pielii, fără look AI.
+- 2026-12-05 (Szasz): în orice descriere/caption (Facebook, Instagram, TikTok) linkul www.frostfemme.com vine printre primele rânduri (rândul 1–2), nu la final.
