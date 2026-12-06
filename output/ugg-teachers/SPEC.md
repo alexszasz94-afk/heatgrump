@@ -46,3 +46,4 @@ Szasz: „fă-l așa doar că pentru UGG” — test, NU se postează nicăieri.
 - card.mp4 OK (bilet corect, lizibil, CARD_IN 1.0), rug.mp4 OK (covor alfabet F, cizme = fișa, RUG_IN 0.25). final-v6.mp4 (720p) livrat.
 - Upscale Topaz 2160p 9:16 pe final-v6 (media ae5dc69d-f562-4935-8963-953dbeb4e477): job 0d035eea-3144-411c-acab-3edb8a34ec79 → final-v6-4k.mp4
 - 4K: final-v6-4k.mp4 (2160x3840, 30 fps, audio original, 27 MB după re-encodare crf 20; raw Topaz 96 MB). Mai clar decât 720p (textură piele, margini scris).
+- v7 (Szasz: „cadru semi în plus când pune cutia pe masă”): tăiat cadrul de Crăciun (v6 6.583–7.208) + 0.15 s (5.5–5.65) unde textul de sus rămânea peste birou. final-v7.mp4 (720p) / final-v7-4k.mp4 (4K), 14.03 s, audio original de la 0 (buzele rămân sincron).

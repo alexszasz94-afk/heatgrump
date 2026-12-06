@@ -162,3 +162,4 @@ Sursa: memoria Cowork + sesiunea 16–29 sept. Regula mai nouă bate regula mai 
 - 5 dec 2026: dacă în clip cineva vorbește, buzele trebuie să se miște pe vorbe (lipsync: audio original ca audio_references la Seedance).
 - 5 dec 2026: la copii după reel-uri cu alt brand NU folosim clipul original ca video_reference (copiază brandul/fețele/textul, iar delogo lasă blururi). Generăm fiecare scenă separat din start frame + fișa produsului.
 - 5 dec 2026: la Genjutsu pe clipul original specificăm în prompt să ELIMINE textul ars (no on-screen text); textul îl punem noi după, la montaj.
+- 6 dec 2026: la montaj tăiem cadrele scurte care repetă acțiunea din alt unghi/alt decor (ex. cutia pusă pe alt birou) și schimbăm textul exact pe tăietură.
