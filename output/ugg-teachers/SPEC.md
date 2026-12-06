@@ -43,3 +43,5 @@ Szasz: „fă-l așa doar că pentru UGG” — test, NU se postează nicăieri.
 - Bilet: start frame cu textul corect 98da0725-4a20-4f41-ad49-68766dce74b0 → seedance 4 s d602cd1d-da9e-4c46-b7cc-db001dea0df9 (înlocuiește v5 7.208–8.167)
 - Covor alfabet: start frame 8eb647cf-6539-4e92-88d1-d80b10e24843 → seedance 4 s 77a8a5e3-b92b-409e-9d11-0b73219cc5fb (înlocuiește v5 12.833–13.583)
 - Montaj: montage-v6.sh → final-v6.mp4 (720p), apoi upscale 4K (Topaz 2160p) pentru claritate.
+- card.mp4 OK (bilet corect, lizibil, CARD_IN 1.0), rug.mp4 OK (covor alfabet F, cizme = fișa, RUG_IN 0.25). final-v6.mp4 (720p) livrat.
+- Upscale Topaz 2160p 9:16 pe final-v6 (media ae5dc69d-f562-4935-8963-953dbeb4e477): job 0d035eea-3144-411c-acab-3edb8a34ec79 → final-v6-4k.mp4
