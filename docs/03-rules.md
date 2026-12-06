@@ -155,3 +155,11 @@ Sursa: memoria Cowork + sesiunea 16–29 sept. Regula mai nouă bate regula mai 
 - 15 nov (Szasz): în fiecare zi 5 videouri combinând hook-urile existente cu B-roll-urile (fără față → orice B-roll; cu față → doar B-roll-ul fetei), ziua nouă pe boardul Postări Grinch. Vezi output/day/INVENTAR.md.
 - 15 nov (Szasz): la hook-urile copiate din reel-uri se pune muzica reel-ului copiat (pad_*.m4a) pe tot videoul; Mariah doar la hook-urile noastre.
 - 2026-12-04 (Szasz): mereu prompturi foarte detaliate și realiste: UGC, lumină bună, imagine curată fără grain, iPhone, textură reală a pielii, fără look AI.
+- 2026-12-05 (Szasz): în orice descriere/caption (Facebook, Instagram, TikTok) linkul www.frostfemme.com vine printre primele rânduri (rândul 1–2), nu la final.
+
+- 5 dec 2026: MEREU analiză DEEP a clipului de copiat înainte de generare: tăieturi exacte (ffmpeg scene), cadre la 4 fps, transcriere cu timestamp pe cuvinte (faster-whisper), cine vorbește și când, nivel audio; scrisă în fișierul de analiză al proiectului.
+- 5 dec 2026: la orice produs nou facem FIȘA PRODUSULUI (product sheet, toate unghiurile + detalii) și o punem ca referință la FIECARE generare, ca produsul să iasă mereu identic.
+- 5 dec 2026: dacă în clip cineva vorbește, buzele trebuie să se miște pe vorbe (lipsync: audio original ca audio_references la Seedance).
+- 5 dec 2026: la copii după reel-uri cu alt brand NU folosim clipul original ca video_reference (copiază brandul/fețele/textul, iar delogo lasă blururi). Generăm fiecare scenă separat din start frame + fișa produsului.
+- 5 dec 2026: la Genjutsu pe clipul original specificăm în prompt să ELIMINE textul ars (no on-screen text); textul îl punem noi după, la montaj.
+- 6 dec 2026: la montaj tăiem cadrele scurte care repetă acțiunea din alt unghi/alt decor (ex. cutia pusă pe alt birou) și schimbăm textul exact pe tăietură.
