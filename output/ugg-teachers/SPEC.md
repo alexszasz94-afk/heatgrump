@@ -36,3 +36,5 @@ Szasz: „fă-l așa doar că pentru UGG” — test, NU se postează nicăieri.
   video ref = v4 CURAT (store-fix + v4, fără text, fără Nike): ee1cf272-af15-4716-887d-24aab41847ec; start_image d60cc09d; refs: fișă 79e0c0fc, cizme 00c65802, cutie 5bafc5cc, magazin a79ae5fb. Job: 784cf487-bd21-440d-968d-ba9a266b9db7
   - v5 QA: ≈ v4 (aceleași cadre), cizma ok peste tot, buzele ok, fără Nike/text. Slab: prim-plan 10.208–11.208 (partea simplă, neclară — copiat din ref).
   - fix: start frame prim-plan exterior (brelocuri + scris) 24fdc733-87ad-44f0-a14a-994bfb003041 (refs/closeup.png) → seedance 4 s: 85632c2e-97fb-4832-96d5-8efa4f1369a1 → montage-v5.sh → final-v5.mp4
+  - closeup.mp4 OK (fereastra 2.7–3.7 s: brelocuri + scris + etichetă clare). FINAL v5: final-v5.mp4 (14.84 s, 720p). QA 4 fps: cizma = fișa în toate cadrele, fără Nike/text/blur, buzele ok.
+  - Credite runda 3: v5 105 + prim-plan 15 + 28 ≈ 150 (cashback 50%).
