@@ -30,3 +30,6 @@ Original nou v5 = DgdkmmMPSi1 (Paris, 184k like-uri), upload c46d2a7a
 - v5: mișcarea v5, Boston brownstone 353ca368, hamster gri-argintiu 6fc6879f → Genjutsu 165e1554 — text „DONT show this to a Porsche fan 😳🏎️”
 - v6: mișcarea v1, fermă Texas e99521ce, hamster portocaliu-alb 63ee3f35 → Genjutsu 7c2979b2 — text „POV: your hamster decided to learn how to drive 😂🏎️”
 - v7: mișcarea v5, condo Miami 331209fe, hamster pitic gri 05ee5595 → Genjutsu b53d0924 — text „POV: your hamster decided to learn how to drive 😂🏎️”
+Rezultate lot 2: v5/v6/v7 → gen/hamster-vN-TEXT.mp4 + -NOTEXT.mp4, pe board.
+- v6 OK.
+- v5 și v7 (ambele din mișcarea Paris, hamster auriu în original): hamsterul e gri pe pervaz/în mână, dar în mașină (~5,5 s →) redevine AURIU ca în original. Nereparat — de întrebat Szasz.
