@@ -24,3 +24,9 @@ Montaj: montage_hc.py (Genjutsu fără sunet + sunetul original + textul origina
 ## Board
 https://claude.ai/artifact/AGzbCM4Lp21FCa9tFPT8EU — output/hamster-car/board.html (bife în db: colecția posted/v1..v4)
 - v1/v3 PORSCHEFAN: același clip Genjutsu, doar montaj nou cu „DONT show this to a Porsche fan 😳🏎️” (0 credite)
+
+## Lot 2 (6 dec seara) — TEST PRIVAT
+Original nou v5 = DgdkmmMPSi1 (Paris, 184k like-uri), upload c46d2a7a
+- v5: mișcarea v5, Boston brownstone 353ca368, hamster gri-argintiu 6fc6879f → Genjutsu 165e1554 — text „DONT show this to a Porsche fan 😳🏎️”
+- v6: mișcarea v1, fermă Texas e99521ce, hamster portocaliu-alb 63ee3f35 → Genjutsu 7c2979b2 — text „POV: your hamster decided to learn how to drive 😂🏎️”
+- v7: mișcarea v5, condo Miami 331209fe, hamster pitic gri 05ee5595 → Genjutsu b53d0924 — text „POV: your hamster decided to learn how to drive 😂🏎️”
