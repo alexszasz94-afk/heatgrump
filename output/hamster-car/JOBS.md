@@ -13,3 +13,10 @@ case: v1 suburban 1c7f8b9a · v2 New England iarna e449524d · v3 plajă CA 27da
 
 ## Genjutsu hf_mult_motion_control 1080p (156 cr/clip)
 v1 4d8519bd · v2 06f1a4f1 · v3 e82c436b · v4 8373117d
+
+## Rezultate (6 dec) — TEST PRIVAT (siglă Porsche, nu se postează)
+- v1 4d8519bd → gen/hamster-v1-FINAL.mp4 — OK (bucătărie americană, hamster alb, steag)
+- v2 06f1a4f1 → gen/hamster-v2-FINAL.mp4 — OK (semne mici stricate pe ușă la prim-plan)
+- v3 e82c436b → gen/hamster-v3-FINAL.mp4 — OK; baloanele au rămas (roșii) deși promptul cerea fără
+- v4 8373117d → gen/hamster-v4-FINAL.mp4 — OK; la 8,5–10 s mașina pare mai puțin 911
+Montaj: montage_hc.py (Genjutsu fără sunet + sunetul original + textul original, TikTok Sans, emoji iPhone).
