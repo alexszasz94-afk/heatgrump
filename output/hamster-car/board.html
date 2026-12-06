@@ -22,7 +22,7 @@ h1{font:700 clamp(32px,4.4vw,48px)/1.05 "Inter Tight",Inter,sans-serif;letter-sp
 .bar{width:180px;height:10px;border-radius:6px;background:var(--line);overflow:hidden}
 .bar i{display:block;height:100%;background:var(--green);width:0;transition:width .3s}
 .note{display:flex;gap:10px;align-items:center;background:var(--chip);border-left:4px solid var(--red);padding:10px 14px;border-radius:6px;font-size:14px;margin-bottom:24px}
-.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
 @media(max-width:1100px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.grid{grid-template-columns:minmax(0,1fr)}}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:border-color .2s}
@@ -35,6 +35,8 @@ h1{font:700 clamp(32px,4.4vw,48px)/1.05 "Inter Tight",Inter,sans-serif;letter-sp
 .body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:12px;flex:1}
 h2{font:700 20px/1.2 "Inter Tight",sans-serif;margin:0}
 .meta{font-size:14px;color:var(--mute);margin:2px 0 0}
+.lbl{font-size:13px;font-weight:600;color:var(--mute);margin-bottom:6px}
+.txt{display:block;width:100%;text-align:left;font-weight:600;font-size:14px;min-height:40px;padding:8px 12px;margin-bottom:6px;white-space:normal}
 .cap{background:var(--chip);border-radius:8px;padding:10px 12px;font-size:14px;white-space:pre-wrap;overflow-wrap:anywhere}
 .row{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto}
 button{font:600 15px Inter,sans-serif;min-height:44px;padding:0 14px;border-radius:9px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
@@ -51,9 +53,9 @@ label.post input{width:22px;height:22px;accent-color:var(--green);margin:0}
   <header>
     <div>
       <h1>Hamster Car · Porsche 911 negru</h1>
-      <p class="sub">6 videouri gata. Descarcă, copiază descrierea și bifează „Postat” după ce l-ai pus pe pagină.</p>
+      <p class="sub">4 videouri fără text. Descarcă, pune textul în CapCut (apasă pe el ca să-l copiezi), copiază descrierea și bifează „Postat” după ce l-ai pus pe pagină.</p>
     </div>
-    <div class="prog"><b id="count">0/6</b><div><div class="bar"><i id="fill"></i></div><div class="msg" id="sync">Se încarcă bifele…</div></div></div>
+    <div class="prog"><b id="count">0/4</b><div><div class="bar"><i id="fill"></i></div><div class="msg" id="sync">Se încarcă bifele…</div></div></div>
   </header>
   <div class="note">Test privat: mașina are sigla Porsche. Varianta pentru postare publică vine fără siglă.</div>
   <div class="grid" id="grid"></div>
@@ -62,12 +64,10 @@ label.post input{width:22px;height:22px;accent-color:var(--green);margin:0}
 <script>
 {
 const VIDEOS=[
- {id:"v1",title:"Fabricare în bucătărie",meta:"Casă americană, hamster alb pitic, steag SUA în curte",file:"hamster-v1-FINAL.mp4",src:"/_blob/0ede49428aad3563cb48a045d23ab4a4",onscreen:"He can't talk but he definitely NEEDS this.. 🥺🐹"},
- {id:"v2",title:"Iarnă în New England",meta:"Pervaz cu zăpadă și veveriță, brad, șemineu, hamster panda",file:"hamster-v2-FINAL.mp4",src:"/_blob/31ffd8addadc6e086b74e122f499dcfb",onscreen:"He can't talk but he definitely NEEDS this.. 🥺🐹"},
- {id:"v3",title:"Plajă în California",meta:"Casă pe plajă la apus, hamster crem pufos",file:"hamster-v3-FINAL.mp4",src:"/_blob/e91e3b68738f444615e36920959e7676",onscreen:"He can't talk but he definitely NEEDS this.. 🥺🐹"},
- {id:"v4",title:"Acoperiș în Brooklyn",meta:"Fabricare cu Manhattan la apus, hamster negru",file:"hamster-v4-FINAL.mp4",src:"/_blob/d2b4b5b8f9c9b06dd3a7ebbc8961fca1",onscreen:"POV: you decided to make your hamster happy.. 🥺🐹"},
- {id:"v1pf",title:"Bucătărie · Porsche fan",meta:"v1 cu textul „DONT show this to a Porsche fan 😳🏎️”",file:"hamster-v1-PORSCHEFAN.mp4",src:"/_blob/8401c722350650722a280239d35357ad",onscreen:"DONT show this to a Porsche fan 😳🏎️"},
- {id:"v3pf",title:"Plajă · Porsche fan",meta:"v3 cu textul „DONT show this to a Porsche fan 😳🏎️”",file:"hamster-v3-PORSCHEFAN.mp4",src:"/_blob/816c6f4704a11b4b045b452a6787ef58",onscreen:"DONT show this to a Porsche fan 😳🏎️"}
+ {id:"v1",title:"Fabricare în bucătărie",meta:"Casă americană, hamster alb pitic, steag SUA în curte",file:"hamster-v1.mp4",src:"/_blob/989e0e3938b1f2d7b2c76b986bd42407",texts:["He can't talk but he definitely NEEDS this.. 🥺🐹","DONT show this to a Porsche fan 😳🏎️"]},
+ {id:"v2",title:"Iarnă în New England",meta:"Pervaz cu zăpadă și veveriță, brad, șemineu, hamster panda",file:"hamster-v2.mp4",src:"/_blob/1e8a66e5dab162326c13e180432c8627",texts:["He can't talk but he definitely NEEDS this.. 🥺🐹"]},
+ {id:"v3",title:"Plajă în California",meta:"Casă pe plajă la apus, hamster crem pufos",file:"hamster-v3.mp4",src:"/_blob/fafcdfd56e176c681f4bac22c314b84a",texts:["He can't talk but he definitely NEEDS this.. 🥺🐹","DONT show this to a Porsche fan 😳🏎️"]},
+ {id:"v4",title:"Acoperiș în Brooklyn",meta:"Fabricare cu Manhattan la apus, hamster negru",file:"hamster-v4.mp4",src:"/_blob/e020424d962022e3954a8d96bc72cbab",texts:["POV: you decided to make your hamster happy.. 🥺🐹"]}
 ];
 const CAPTION='Comment "car" if your hamster needs one 🚗🐹\n#hamster #hamstersofinstagram #hamstercar #petlover #usa';
 const state={};let db=null,dls=null;
@@ -77,7 +77,8 @@ grid.innerHTML=VIDEOS.map(v=>`<article class="card" id="c-${v.id}">
  <div class="vid">${v.src?`<video src="${esc(v.src)}" controls playsinline preload="metadata"></video>`:'<div class="wait">Videoul se urcă…</div>'}<span class="tag" id="t-${v.id}">Nepostat</span></div>
  <div class="body">
   <div><h2>${esc(v.title)}</h2><p class="meta">${esc(v.meta)}</p></div>
-  <div class="cap">${esc(CAPTION)}</div>
+  <div><div class="lbl">Text pe ecran (îl pui tu, sus):</div>${v.texts.map((t,i)=>`<button class="txt" data-tx="${v.id}:${i}">${esc(t)}</button>`).join('')}</div>
+  <div><div class="lbl">Descriere:</div><div class="cap">${esc(CAPTION)}</div></div>
   <div class="row"><button class="dl" data-dl="${v.id}">Descarcă MP4</button><button data-cp="${v.id}">Copiază descrierea</button></div>
   <label class="post"><input type="checkbox" id="p-${v.id}" disabled> Postat</label>
   <div class="when" id="w-${v.id}"></div>
@@ -103,6 +104,8 @@ grid.addEventListener('change',async e=>{
  box.disabled=false;
 });
 grid.addEventListener('click',async e=>{
+ const tx=e.target.closest('[data-tx]');
+ if(tx){const [id,i]=tx.dataset.tx.split(':');const t=VIDEOS.find(x=>x.id===id).texts[+i];try{await navigator.clipboard.writeText(t);tx.textContent='Copiat ✓'}catch(_){}setTimeout(()=>tx.textContent=t,1500);return}
  const cp=e.target.closest('[data-cp]');
  if(cp){try{await navigator.clipboard.writeText(CAPTION);cp.textContent='Copiat ✓'}catch(_){cp.textContent='Selectează textul de mai sus'}setTimeout(()=>cp.textContent='Copiază descrierea',2000);return}
  const b=e.target.closest('[data-dl]');if(!b)return;
