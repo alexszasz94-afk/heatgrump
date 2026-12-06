@@ -22,7 +22,7 @@ h1{font:700 clamp(32px,4.4vw,48px)/1.05 "Inter Tight",Inter,sans-serif;letter-sp
 .bar{width:180px;height:10px;border-radius:6px;background:var(--line);overflow:hidden}
 .bar i{display:block;height:100%;background:var(--green);width:0;transition:width .3s}
 .note{display:flex;gap:10px;align-items:center;background:var(--chip);border-left:4px solid var(--red);padding:10px 14px;border-radius:6px;font-size:14px;margin-bottom:24px}
-.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
 @media(max-width:1100px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.grid{grid-template-columns:minmax(0,1fr)}}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:border-color .2s}
@@ -51,9 +51,9 @@ label.post input{width:22px;height:22px;accent-color:var(--green);margin:0}
   <header>
     <div>
       <h1>Hamster Car · Porsche 911 negru</h1>
-      <p class="sub">4 videouri gata. Descarcă, copiază descrierea și bifează „Postat” după ce l-ai pus pe pagină.</p>
+      <p class="sub">6 videouri gata. Descarcă, copiază descrierea și bifează „Postat” după ce l-ai pus pe pagină.</p>
     </div>
-    <div class="prog"><b id="count">0/4</b><div><div class="bar"><i id="fill"></i></div><div class="msg" id="sync">Se încarcă bifele…</div></div></div>
+    <div class="prog"><b id="count">0/6</b><div><div class="bar"><i id="fill"></i></div><div class="msg" id="sync">Se încarcă bifele…</div></div></div>
   </header>
   <div class="note">Test privat: mașina are sigla Porsche. Varianta pentru postare publică vine fără siglă.</div>
   <div class="grid" id="grid"></div>
@@ -65,7 +65,9 @@ const VIDEOS=[
  {id:"v1",title:"Fabricare în bucătărie",meta:"Casă americană, hamster alb pitic, steag SUA în curte",file:"hamster-v1-FINAL.mp4",src:"/_blob/0ede49428aad3563cb48a045d23ab4a4",onscreen:"He can't talk but he definitely NEEDS this.. 🥺🐹"},
  {id:"v2",title:"Iarnă în New England",meta:"Pervaz cu zăpadă și veveriță, brad, șemineu, hamster panda",file:"hamster-v2-FINAL.mp4",src:"/_blob/31ffd8addadc6e086b74e122f499dcfb",onscreen:"He can't talk but he definitely NEEDS this.. 🥺🐹"},
  {id:"v3",title:"Plajă în California",meta:"Casă pe plajă la apus, hamster crem pufos",file:"hamster-v3-FINAL.mp4",src:"/_blob/e91e3b68738f444615e36920959e7676",onscreen:"He can't talk but he definitely NEEDS this.. 🥺🐹"},
- {id:"v4",title:"Acoperiș în Brooklyn",meta:"Fabricare cu Manhattan la apus, hamster negru",file:"hamster-v4-FINAL.mp4",src:"/_blob/d2b4b5b8f9c9b06dd3a7ebbc8961fca1",onscreen:"POV: you decided to make your hamster happy.. 🥺🐹"}
+ {id:"v4",title:"Acoperiș în Brooklyn",meta:"Fabricare cu Manhattan la apus, hamster negru",file:"hamster-v4-FINAL.mp4",src:"/_blob/d2b4b5b8f9c9b06dd3a7ebbc8961fca1",onscreen:"POV: you decided to make your hamster happy.. 🥺🐹"},
+ {id:"v1pf",title:"Bucătărie · Porsche fan",meta:"v1 cu textul „DONT show this to a Porsche fan 😳🏎️”",file:"hamster-v1-PORSCHEFAN.mp4",src:"/_blob/8401c722350650722a280239d35357ad",onscreen:"DONT show this to a Porsche fan 😳🏎️"},
+ {id:"v3pf",title:"Plajă · Porsche fan",meta:"v3 cu textul „DONT show this to a Porsche fan 😳🏎️”",file:"hamster-v3-PORSCHEFAN.mp4",src:"/_blob/816c6f4704a11b4b045b452a6787ef58",onscreen:"DONT show this to a Porsche fan 😳🏎️"}
 ];
 const CAPTION='Comment "car" if your hamster needs one 🚗🐹\n#hamster #hamstersofinstagram #hamstercar #petlover #usa';
 const state={};let db=null,dls=null;

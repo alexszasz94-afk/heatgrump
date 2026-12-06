@@ -23,3 +23,4 @@ Montaj: montage_hc.py (Genjutsu fără sunet + sunetul original + textul origina
 
 ## Board
 https://claude.ai/artifact/AGzbCM4Lp21FCa9tFPT8EU — output/hamster-car/board.html (bife în db: colecția posted/v1..v4)
+- v1/v3 PORSCHEFAN: același clip Genjutsu, doar montaj nou cu „DONT show this to a Porsche fan 😳🏎️” (0 credite)
