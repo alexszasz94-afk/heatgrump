@@ -33,3 +33,4 @@ Original nou v5 = DgdkmmMPSi1 (Paris, 184k like-uri), upload c46d2a7a
 Rezultate lot 2: v5/v6/v7 → gen/hamster-vN-TEXT.mp4 + -NOTEXT.mp4, pe board.
 - v6 OK.
 - v5 și v7 (ambele din mișcarea Paris, hamster auriu în original): hamsterul e gri pe pervaz/în mână, dar în mașină (~5,5 s →) redevine AURIU ca în original. Nereparat — de întrebat Szasz.
+- 6 dec: Szasz lasă v5/v7 așa (fără reparație). Pe board v5–v7 = variantele CU text.
