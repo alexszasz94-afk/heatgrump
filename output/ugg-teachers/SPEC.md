@@ -38,3 +38,8 @@ Szasz: „fă-l așa doar că pentru UGG” — test, NU se postează nicăieri.
   - fix: start frame prim-plan exterior (brelocuri + scris) 24fdc733-87ad-44f0-a14a-994bfb003041 (refs/closeup.png) → seedance 4 s: 85632c2e-97fb-4832-96d5-8efa4f1369a1 → montage-v5.sh → final-v5.mp4
   - closeup.mp4 OK (fereastra 2.7–3.7 s: brelocuri + scris + etichetă clare). FINAL v5: final-v5.mp4 (14.84 s, 720p). QA 4 fps: cizma = fișa în toate cadrele, fără Nike/text/blur, buzele ok.
   - Credite runda 3: v5 105 + prim-plan 15 + 28 ≈ 150 (cashback 50%).
+
+## Runda 4 (6 dec): „fă să vedem cum iese” — reparații din ANALIZA-FINAL-v5.md
+- Bilet: start frame cu textul corect 98da0725-4a20-4f41-ad49-68766dce74b0 → seedance 4 s d602cd1d-da9e-4c46-b7cc-db001dea0df9 (înlocuiește v5 7.208–8.167)
+- Covor alfabet: start frame 8eb647cf-6539-4e92-88d1-d80b10e24843 → seedance 4 s 77a8a5e3-b92b-409e-9d11-0b73219cc5fb (înlocuiește v5 12.833–13.583)
+- Montaj: montage-v6.sh → final-v6.mp4 (720p), apoi upscale 4K (Topaz 2160p) pentru claritate.
