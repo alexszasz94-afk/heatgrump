@@ -45,3 +45,4 @@ Szasz: „fă-l așa doar că pentru UGG” — test, NU se postează nicăieri.
 - Montaj: montage-v6.sh → final-v6.mp4 (720p), apoi upscale 4K (Topaz 2160p) pentru claritate.
 - card.mp4 OK (bilet corect, lizibil, CARD_IN 1.0), rug.mp4 OK (covor alfabet F, cizme = fișa, RUG_IN 0.25). final-v6.mp4 (720p) livrat.
 - Upscale Topaz 2160p 9:16 pe final-v6 (media ae5dc69d-f562-4935-8963-953dbeb4e477): job 0d035eea-3144-411c-acab-3edb8a34ec79 → final-v6-4k.mp4
+- 4K: final-v6-4k.mp4 (2160x3840, 30 fps, audio original, 27 MB după re-encodare crf 20; raw Topaz 96 MB). Mai clar decât 720p (textură piele, margini scris).
