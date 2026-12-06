@@ -1,0 +1,129 @@
+<title>Hamster Car Board</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a posting board for one person
+   IDEA a garage wall of four cars, each with its tag: ready / posted
+   PICTURE the four 9:16 videos themselves, large, playable
+   COLOUR graphite ground, white ink, racing red accent, green for posted
+   TYPE Inter Tight 700 + Inter
+   LAYOUT laptop: title row with progress, then 4 columns of cards; phone: one column */
+:root{color-scheme:light dark;--bg:light-dark(#f3f3f1,#121314);--card:light-dark(#fff,#1c1d1f);--ink:light-dark(#141414,#f2f2f0);--mute:light-dark(#5d5f63,#a3a6ab);--line:light-dark(#dcdcd8,#2c2e31);--red:#d5001c;--green:light-dark(#0f8a3c,#2fbf65);--chip:light-dark(#f1f1ee,#25272a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip;margin:0}
+.band{padding-block:clamp(22px,3.5vw,48px);padding-left:max(4vw,16px,env(safe-area-inset-left,0px));padding-right:max(4vw,16px,env(safe-area-inset-right,0px));max-width:1440px;margin:0 auto}
+header{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:16px 32px;margin-bottom:24px}
+h1{font:700 clamp(32px,4.4vw,48px)/1.05 "Inter Tight",Inter,sans-serif;letter-spacing:-.02em;margin:0}
+.sub{color:var(--mute);margin:8px 0 0;max-width:60ch}
+.prog{display:flex;align-items:center;gap:14px}
+.prog b{font:700 40px/1 "Inter Tight",sans-serif;font-variant-numeric:tabular-nums}
+.bar{width:180px;height:10px;border-radius:6px;background:var(--line);overflow:hidden}
+.bar i{display:block;height:100%;background:var(--green);width:0;transition:width .3s}
+.note{display:flex;gap:10px;align-items:center;background:var(--chip);border-left:4px solid var(--red);padding:10px 14px;border-radius:6px;font-size:14px;margin-bottom:24px}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+@media(max-width:1100px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.grid{grid-template-columns:minmax(0,1fr)}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:border-color .2s}
+.card.done{border-color:var(--green)}
+.vid{position:relative;aspect-ratio:9/16;background:#000}
+.vid video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.vid .wait{position:absolute;inset:0;display:grid;place-items:center;color:#bbb;font-size:14px}
+.tag{position:absolute;top:10px;left:10px;background:rgba(0,0,0,.65);color:#fff;font-size:13px;font-weight:600;padding:4px 10px;border-radius:20px}
+.card.done .tag{background:var(--green)}
+.body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:12px;flex:1}
+h2{font:700 20px/1.2 "Inter Tight",sans-serif;margin:0}
+.meta{font-size:14px;color:var(--mute);margin:2px 0 0}
+.cap{background:var(--chip);border-radius:8px;padding:10px 12px;font-size:14px;white-space:pre-wrap;overflow-wrap:anywhere}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto}
+button{font:600 15px Inter,sans-serif;min-height:44px;padding:0 14px;border-radius:9px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+button:hover{border-color:var(--ink)}
+button.dl{background:var(--ink);color:var(--bg);border-color:var(--ink);flex:1}
+label.post{display:flex;align-items:center;gap:10px;min-height:44px;padding:0 12px;border:1px solid var(--line);border-radius:9px;cursor:pointer;font-weight:600;flex:1;justify-content:center;user-select:none}
+label.post input{width:22px;height:22px;accent-color:var(--green);margin:0}
+.card.done label.post{border-color:var(--green);color:var(--green)}
+.when{font-size:13px;color:var(--mute);min-height:1.2em}
+.msg{font-size:13px;color:var(--mute)}
+</style>
+
+<div class="band">
+  <header>
+    <div>
+      <h1>Hamster Car · Porsche 911 negru</h1>
+      <p class="sub">4 videouri gata. Descarcă, copiază descrierea și bifează „Postat” după ce l-ai pus pe pagină.</p>
+    </div>
+    <div class="prog"><b id="count">0/4</b><div><div class="bar"><i id="fill"></i></div><div class="msg" id="sync">Se încarcă bifele…</div></div></div>
+  </header>
+  <div class="note">Test privat: mașina are sigla Porsche. Varianta pentru postare publică vine fără siglă.</div>
+  <div class="grid" id="grid"></div>
+</div>
+
+<script>
+{
+const VIDEOS=[
+ {id:"v1",title:"Fabricare în bucătărie",meta:"Casă americană, hamster alb pitic, steag SUA în curte",file:"hamster-v1-FINAL.mp4",src:"/_blob/0ede49428aad3563cb48a045d23ab4a4",onscreen:"He can't talk but he definitely NEEDS this.. 🥺🐹"},
+ {id:"v2",title:"Iarnă în New England",meta:"Pervaz cu zăpadă și veveriță, brad, șemineu, hamster panda",file:"hamster-v2-FINAL.mp4",src:"/_blob/31ffd8addadc6e086b74e122f499dcfb",onscreen:"He can't talk but he definitely NEEDS this.. 🥺🐹"},
+ {id:"v3",title:"Plajă în California",meta:"Casă pe plajă la apus, hamster crem pufos",file:"hamster-v3-FINAL.mp4",src:"/_blob/e91e3b68738f444615e36920959e7676",onscreen:"He can't talk but he definitely NEEDS this.. 🥺🐹"},
+ {id:"v4",title:"Acoperiș în Brooklyn",meta:"Fabricare cu Manhattan la apus, hamster negru",file:"hamster-v4-FINAL.mp4",src:"/_blob/d2b4b5b8f9c9b06dd3a7ebbc8961fca1",onscreen:"POV: you decided to make your hamster happy.. 🥺🐹"}
+];
+const CAPTION='Comment "car" if your hamster needs one 🚗🐹\n#hamster #hamstersofinstagram #hamstercar #petlover #usa';
+const state={};let db=null,dls=null;
+const grid=document.getElementById('grid');
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+grid.innerHTML=VIDEOS.map(v=>`<article class="card" id="c-${v.id}">
+ <div class="vid">${v.src?`<video src="${esc(v.src)}" controls playsinline preload="metadata"></video>`:'<div class="wait">Videoul se urcă…</div>'}<span class="tag" id="t-${v.id}">Nepostat</span></div>
+ <div class="body">
+  <div><h2>${esc(v.title)}</h2><p class="meta">${esc(v.meta)}</p></div>
+  <div class="cap">${esc(CAPTION)}</div>
+  <div class="row"><button class="dl" data-dl="${v.id}">Descarcă MP4</button><button data-cp="${v.id}">Copiază descrierea</button></div>
+  <label class="post"><input type="checkbox" id="p-${v.id}" disabled> Postat</label>
+  <div class="when" id="w-${v.id}"></div>
+ </div></article>`).join('');
+function paint(){
+ let n=0;
+ for(const v of VIDEOS){const s=state[v.id]||{};const on=!!s.posted;if(on)n++;
+  document.getElementById('c-'+v.id).classList.toggle('done',on);
+  document.getElementById('p-'+v.id).checked=on;
+  document.getElementById('t-'+v.id).textContent=on?'Postat':'Nepostat';
+  document.getElementById('w-'+v.id).textContent=on&&s.at?('Postat pe '+s.at):'';}
+ document.getElementById('count').textContent=n+'/'+VIDEOS.length;
+ document.getElementById('fill').style.width=(n/VIDEOS.length*100)+'%';
+}
+paint();
+function today(){const d=new Date();return d.toLocaleDateString('ro-RO',{day:'numeric',month:'long'})+', '+d.toLocaleTimeString('ro-RO',{hour:'2-digit',minute:'2-digit'})}
+grid.addEventListener('change',async e=>{
+ const box=e.target.closest('input[type=checkbox]');if(!box||!db)return;
+ const id=box.id.slice(2);const val=box.checked;
+ state[id]={posted:val,at:val?today():''};paint();box.disabled=true;
+ try{await db.doc('posted/'+id).set({posted:val,at:val?state[id].at:''})}
+ catch(err){box.checked=!val;state[id]={posted:!val};paint();document.getElementById('sync').textContent='Nu s-a salvat bifa. Încearcă din nou.'}
+ box.disabled=false;
+});
+grid.addEventListener('click',async e=>{
+ const cp=e.target.closest('[data-cp]');
+ if(cp){try{await navigator.clipboard.writeText(CAPTION);cp.textContent='Copiat ✓'}catch(_){cp.textContent='Selectează textul de mai sus'}setTimeout(()=>cp.textContent='Copiază descrierea',2000);return}
+ const b=e.target.closest('[data-dl]');if(!b)return;
+ const v=VIDEOS.find(x=>x.id===b.dataset.dl);if(!v.src){b.textContent='Încă nu e urcat';return}
+ b.textContent='Se pregătește…';
+ try{
+  if(!dls)throw 0;
+  const blob=await (await fetch(v.src)).blob();
+  await dls.save({filename:v.file,data:blob});b.textContent='Descărcat ✓';
+ }catch(_){b.textContent='Deschide videoul (⋮ → Download)'}
+ setTimeout(()=>b.textContent='Descarcă MP4',3000);
+});
+(async()=>{
+ const t=setTimeout(()=>{document.getElementById('sync').textContent='Bifele nu s-au putut încărca.'},10000);
+ try{dls=await claude.use('downloads')}catch(_){}
+ try{db=await claude.use('db')}catch(_){}
+ if(!db){clearTimeout(t);document.getElementById('sync').textContent='Intră cu contul tău ca să poți bifa.';return}
+ db.collection('posted').onSnapshot(snap=>{
+  clearTimeout(t);
+  for(const d of snap.docs){const x=d.data()||{};state[d.id]={posted:!!x.posted,at:typeof x.at==='string'?x.at:''}}
+  for(const v of VIDEOS)document.getElementById('p-'+v.id).disabled=false;
+  document.getElementById('sync').textContent='Bifele se salvează automat';paint();
+ },()=>{clearTimeout(t);document.getElementById('sync').textContent='Bifele nu s-au putut încărca.'});
+})();
+}
+</script>

@@ -20,3 +20,6 @@ v1 4d8519bd · v2 06f1a4f1 · v3 e82c436b · v4 8373117d
 - v3 e82c436b → gen/hamster-v3-FINAL.mp4 — OK; baloanele au rămas (roșii) deși promptul cerea fără
 - v4 8373117d → gen/hamster-v4-FINAL.mp4 — OK; la 8,5–10 s mașina pare mai puțin 911
 Montaj: montage_hc.py (Genjutsu fără sunet + sunetul original + textul original, TikTok Sans, emoji iPhone).
+
+## Board
+https://claude.ai/artifact/AGzbCM4Lp21FCa9tFPT8EU — output/hamster-car/board.html (bife în db: colecția posted/v1..v4)
