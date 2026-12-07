@@ -21,3 +21,17 @@ Tăieturi: 6.03, 8.1, 11.13
 
 ## Concluzie
 Reel 1 (cadou + mulțime + unboxing + gameplay) a mers de ~11x mai bine decât reel 2 → îl copiem pe el primul. Reel 2 e bun ca al doilea (format problemă/soluție, ca la Frost Femme).
+
+## Reel 3 — DgimHKNNEhz (14.5 s, 3.956 like-uri) — tot „The perfect gift for parents doesn't exi-😱" (versiunea mai bună a reel 1)
+Tăieturi: 1.58, 3.68, 6.23, 8.28, 11.33. Magazin cu banner „Cardiora" + mulțime diversă → unboxing pe blat de marmură (cutie neagră+verde, pungă cadou) → POV apasă butonul pe parchet → benzi neon mov/roz cu linii de tren → bărbat, apoi femeie în bordo, apoi femeie în verde (casă cu scări). Final „Comment "CARDIO" if you want one".
+
+## Reel 4 — Dgl1bW7qeA5 (13.2 s, 22.122 like-uri — CEL MAI BUN) — „I think i found the BEST Christmas gift for my husband 😂👀"
+Tăieturi: 3.03, 7.07, 10.1
+- 0–3.03: POV de pe canapea (picioarele ei sub o pătură pufoasă), soțul în fundal aleargă/sare pe benzile proiectate (mov/albastru, tren, bariere, monede care explodează).
+- 3.03–7.07: POV mâna ei (pulover crem) apasă butonul de pe dispozitiv → benzile apar, trenul vine spre cameră.
+- 7.07–10.1: soțul joacă pe hol (brad în fundal), sare peste bariere.
+- 10.1–13.2: bucătărie open-space cu brad, el joacă; text schimbat: „Comment "CARDIO" if you NEED one 😍🎁".
+De ce merge: unghi de cuplu/umor („soțul meu"), cadou de Crăciun, POV de pe canapea relatabil, gameplay colorat din primele 0.5 s.
+
+## Ordine recomandată
+1. Reel 4 (soț/cadou, 22k) 2. Reel 3 (magazin+unboxing, 4k) 3. Reel 2 (problemă/soluție).
