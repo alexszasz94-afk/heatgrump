@@ -10,3 +10,6 @@ Clipuri originale urcate: ref4 225824b5-e3b2-4890-8d29-496e434e4be3 · ref3 9d00
 Audio: muzica originală a fiecărui reel (fără voce). Text: Inter SemiBold 64 px pe 1080, y 0.07, umbră.
 - QA: V1 OK (fără text, personaj/camere/dispozitiv corecte; tăieturi 3.08, 7.04, 10.17 — text schimbat la 10.167). V2 OK (banner/cutii JumpLane, fără text; tăieturi ca originalul). V3: Genjutsu a PĂSTRAT textul ars („The Prcbiom", „VS", „The Solution") → seedance video_edit 480p ca să-l șteargă: fd403d49-6995-4c7d-a5d4-138229221a21
 - Montaj: video scalat 1080x1920 (lanczos), text 1080, muzica originală. final-v1.mp4, final-v2.mp4 livrate. Caption-uri: captions.txt
+- V3 curățat cu seedance video_edit (fd403d49…) — fără text, restul identic. Tăieturi 6.042, 8.167, 11.21. final-v3.mp4 livrat (text pe tăieturi, muzica originală).
+- Lecție: Genjutsu șterge textul mic, dar textul MARE (ex. „VS") poate rămâne ars → seedance video_edit „remove all on-screen text" îl curăță fără să strice restul (~30 cr la 480p).
+- Toate 3 livrate la 480p (mărite la 1080x1920). Pas următor la cerere: generare 720p/1080p + Topaz 4K.
