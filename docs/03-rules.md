@@ -164,3 +164,4 @@ Sursa: memoria Cowork + sesiunea 16–29 sept. Regula mai nouă bate regula mai 
 - 5 dec 2026: la Genjutsu pe clipul original specificăm în prompt să ELIMINE textul ars (no on-screen text); textul îl punem noi după, la montaj.
 - 6 dec 2026: la montaj tăiem cadrele scurte care repetă acțiunea din alt unghi/alt decor (ex. cutia pusă pe alt birou) și schimbăm textul exact pe tăietură.
 - 6 dec (Szasz): nu mai generăm nimic de două ori — variante de text = același clip, doar montaj nou.
+- 7 dec 2026: dacă Genjutsu lasă text ars mare, curățăm cu seedance video_edit („remove all on-screen text"), nu cu delogo.
