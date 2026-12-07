@@ -18,3 +18,6 @@ Audio: muzica originală a fiecărui reel (fără voce). Text: Inter SemiBold 64
 Camere noi ca să nu rămână nimic din decorul original: entry (ușă bleumarin + canapea verde) 9d5c6286-7cd6-40fc-b387-48ad55c97751 · family room (șemineu, brad, steag înrămat) 4d10b0d9-453b-48ef-88a3-3ad907995003
 Genjutsu 1080p (~156–180 cr fiecare): V1 4102a804-a2a6-4c55-a040-cada28c9e95c · V2 6b3e2908-e594-424a-97d0-0640a14dd8b4 · V3 faff56cd-b6c4-4fa2-ba20-922783f4119c
 Plan: QA deep → seedance video_edit pt. text ars rămas → montaj 1080 (text + muzica originală) → opțional Topaz 4K.
+- QA 1080p: toate 3 FĂRĂ text ars (nu a mai fost nevoie de video_edit), camere noi peste tot (V3: ușă bleumarin + canapea verde, bucătărie albă, family room cu șemineu; V1: sufragerie/family room/bucătărie noastră; V2: magazin JumpLane, insulă albă, family room), personaje noi, JumpLane peste tot.
+- Tăieturi: V1 3.04/7.08/10.21 · V2 1.54/3.71/6.21/8.29/11.33/12.92 · V3 6.04/8.17/11.17. Text schimbat pe tăieturi. Muzica originală, -shortest.
+- LIVRAT: final-hq-v1.mp4 (13.0 s), final-hq-v2.mp4 (14.5 s), final-hq-v3.mp4 (14.0 s), 1080x1920 nativ. Caption-uri: captions.txt
