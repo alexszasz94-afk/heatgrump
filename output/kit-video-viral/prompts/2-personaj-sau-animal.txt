@@ -1,0 +1,4 @@
+# PERSONAJ / ANIMAL NOU — gpt_image_2_6, 9:16, high, 2k (câte unul pentru FIECARE video, mereu diferit)
+# REGULĂ: alege culoarea/aspectul APROAPE de cel din clipul original (vezi REGULI.md #6), altfel AI-ul îl schimbă la jumătatea clipului.
+
+Real iPhone photo, close-up of <a chubby golden-orange Syrian hamster with a white belly / a woman in her 30s with ...>, <pose>, sitting on <surface that appears in the video>, bright natural daylight, sharp, real fur/skin texture, no blur, no text.

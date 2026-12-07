@@ -1,0 +1,7 @@
+*.mp4
+*.wav
+*.m4a
+output/*/src/
+output/*/frames/
+output/*/gen/
+output/*/set/

@@ -1,0 +1,5 @@
+# COPIA VIRALULUI — model hf_mult_motion_control (Genjutsu), resolution 1080p (~156 credite / 13 s)
+# medias: clipul ORIGINAL întreg = video_references; fișa produsului + personaj/animal + camera = image_references
+# O SINGURĂ generare per video.
+
+REMOVE ALL ON-SCREEN TEXT AND EMOJIS: the output has no captions, no subtitles, no overlay text at all. Copy the exact motion, timing, cuts and camera moves of the reference video, shot for shot (<what stays, e.g. the bird outside the window becomes a red cardinal>). Replace the <original product> with the <OUR PRODUCT from the product sheet, with every key detail>. Replace the <hamster/person> with the <new one> from the reference photo - the SAME one in every shot<, also inside the ...>. <IMPORTANT ACTION if needed, e.g. whenever the car is moving the hamster is RUNNING inside the ball>. Replace the <original place> with the <new home> from the reference: <place 1 for shots 1-x>, <place 2 for the next shots>, <place 3 for the last shot>. Same <hands/arms> as in the reference motion. Real iPhone footage, <light>, sharp, ultra realistic, real <fur/skin> and real reflections on the product.

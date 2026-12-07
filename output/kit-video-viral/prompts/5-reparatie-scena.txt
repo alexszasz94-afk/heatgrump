@@ -1,0 +1,7 @@
+# REPARAȚIE PE O BUCATĂ (doar dacă QA găsește o greșeală) — seedance_2_5, mode video_edit, 1080p,
+# bitrate_mode high, generate_audio false (~90 credite / 4,5 s). medias: bucata tăiată = video_references,
+# + referința corectă (animal/produs) = image_references. Apoi bucata se lipește înapoi la aceleași secunde.
+# ATENȚIE: video_edit NU schimbă mișcarea (ex. nu face un animal care stă să alerge) — pentru asta faci un cadru NOU
+# (seedance_2_5 omni_reference din start frame gpt_image_2_6, 4 s, ~64 credite).
+
+Edit the input video. Keep EVERYTHING exactly the same: the same cuts at the same seconds, the same camera moves, the same product, the same rooms and light. Change ONLY <the wrong thing>: <how it must look, from the reference image>. Same in every shot. Realistic, real iPhone footage, sharp. No text, no captions.

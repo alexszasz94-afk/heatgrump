@@ -1,0 +1,11 @@
+# FIȘA PRODUSULUI — gpt_image_2_6, aspect_ratio 9:16, quality high, resolution 2k, count 2
+# medias: 4–8 cadre CLARE cu produsul din clipul viral (decupate FĂRĂ textul de sus), role image_references
+# Se schimbă doar ce e între < >. Se alege varianta care seamănă cel mai bine cu produsul real.
+
+PRODUCT REFERENCE SHEET, real product photography on a seamless light grey studio background, ultra realistic, sharp, iPhone-quality product photos, not a 3D render. No text, no labels, no logos.
+
+THE PRODUCT: the <product name, e.g. hamster exercise-ball car toy> from the reference photos, about <size> long, <material>. Keep EXACTLY the same product and mechanism as in the references: <list every detail you see: parts, clips, holes, wheels, lights, seams, buttons>. ONLY CHANGE: <colour / style change the client asked for, or "nothing">.
+
+LAYOUT (clean grid, 6 panels, thin white gaps): 1) front three-quarter view from above; 2) perfect side profile; 3) rear view; 4) top-down view <open, showing the inside/mechanism>; 5) macro close-up of <the key detail>; 6) the product in use in a real home <with the pet/person>.
+
+Soft natural daylight, real reflections, realistic seams and moulding lines, the identical product in all 6 panels.
