@@ -1,0 +1,10 @@
+# JumpLane — 3 reel-uri (test 480p, 7 dec 2026)
+Referințe (gpt_image_2_6 2k): fișă produs 21e59683-65aa-4a1f-aa7a-4a053e2fe2bd · produs fefe27d7-d72c-4706-b367-c15fa7cc3865 · cutie 45bffdd7-d576-4d10-8c46-c3eba9c1a02c · bărbat cd65c686-74e4-4be1-9c6e-92da43d82de9 · femeie 5abc34fc-ee26-4a1a-bec6-8f1f01cc51fa · sufragerie ea329083-3096-414b-8853-e5b641cb0822 · bucătărie 77e13ea2-a855-49e2-a35f-02d085f64030 · magazin JumpLane b56c815f-25b5-45d8-8de5-5eca56e3cba6
+Clipuri originale urcate: ref4 225824b5-e3b2-4890-8d29-496e434e4be3 · ref3 9d00e004-2fbf-4e3f-a156-7a430d3b3261 · ref2 88728561-a90f-4dae-9994-5a6d23f4b6cd
+
+| Video | Original | Genjutsu 480p job | Text |
+|---|---|---|---|
+| V1 „gift for my husband" | ref4 (22k like) | f9daeadf-a3d4-4f90-8c22-cd311c24e7ca | v1_a 0–10.1 s, v1_b după |
+| V2 „perfect gift for parents" | ref3 (4k like) | 8768a77c-99ec-4bf2-a9db-a1f7831f6b21 | v2_a 0–11.33, v2_b după |
+| V3 Problem/VS/Solution | ref2 | 2d1a3636-c404-4605-b7b5-765f91b90b1d | v3_a 0–6.03, v3_b –8.1, v3_c după |
+Audio: muzica originală a fiecărui reel (fără voce). Text: Inter SemiBold 64 px pe 1080, y 0.07, umbră.
