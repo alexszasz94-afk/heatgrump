@@ -26,3 +26,16 @@ Turn your floor into a cardio game. Plug in. Jump in.
 I think I found the BEST Christmas gift for my husband 😂👀 He hasn't stopped since we plugged it in. Comment "CARDIO" if you NEED one 😍🎁
 👉 [LINK]
 #JumpLane #homeworkout #cardio #christmasgift #giftsforhim #homegym #fitnessgame #familyfun #usa
+
+## Facebook (EN)
+Intro / Bio (max 101 caractere):
+Turn your floor into a cardio game 🏃‍♂️⚡ Plug in. Jump in. 🎁 The gift that actually gets used.
+
+Despre (About / Page description):
+JumpLane is the cardio game projector that turns any living room into a running track. Plug it in, press start, and jump, dodge and sprint through neon lanes, trains and coins projected right on your floor. No gym, no straps, no excuses — just a workout the whole family actually wants to play.
+🎄 The perfect Christmas gift for him, her and the kids
+🏠 Works on any hard floor
+👇 Comment "CARDIO" on any post or tap Shop Now for the link
+
+Categorie: Sports & Fitness Store (sau Shopping & Retail)
+Buton: Shop Now → [LINK]
