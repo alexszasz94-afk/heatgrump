@@ -53,9 +53,9 @@ label.post input{width:22px;height:22px;accent-color:var(--green);margin:0}
   <header>
     <div>
       <h1>Hamster Car · Porsche 911 negru</h1>
-      <p class="sub">7 videouri: primele 4 fără text, ultimele 3 cu textul deja pus. Descarcă, pune textul în CapCut (apasă pe el ca să-l copiezi), copiază descrierea și bifează „Postat” după ce l-ai pus pe pagină.</p>
+      <p class="sub">9 videouri: primele 4 fără text, restul cu textul deja pus. Descarcă, pune textul în CapCut (apasă pe el ca să-l copiezi), copiază descrierea și bifează „Postat” după ce l-ai pus pe pagină.</p>
     </div>
-    <div class="prog"><b id="count">0/7</b><div><div class="bar"><i id="fill"></i></div><div class="msg" id="sync">Se încarcă bifele…</div></div></div>
+    <div class="prog"><b id="count">0/9</b><div><div class="bar"><i id="fill"></i></div><div class="msg" id="sync">Se încarcă bifele…</div></div></div>
   </header>
   <div class="note">Test privat: mașina are sigla Porsche. Varianta pentru postare publică vine fără siglă.</div>
   <div class="grid" id="grid"></div>
@@ -70,7 +70,9 @@ const VIDEOS=[
  {id:"v4",title:"Acoperiș în Brooklyn",meta:"Fabricare cu Manhattan la apus, hamster negru",file:"hamster-v4.mp4",src:"/_blob/e020424d962022e3954a8d96bc72cbab",texts:["POV: you decided to make your hamster happy.. 🥺🐹"]},
  {id:"v5",title:"Apartament în Boston",meta:"Pervaz cu busuioc, porumbel pe scara de incendiu, hamster gri-argintiu",file:"hamster-v5-text.mp4",src:"/_blob/e339a68b678b671a16751e39189db952",texts:["DONT show this to a Porsche fan 😳🏎️"]},
  {id:"v6",title:"Fermă în Texas",meta:"Fabricare în bucătărie de fermă, verandă cu steag, hamster portocaliu-alb",file:"hamster-v6-text.mp4",src:"/_blob/2cf89558bc1d667c971f5fc52fa4c882",texts:["POV: your hamster decides he needs a new car 😂🏎️"]},
- {id:"v7",title:"Condo în Miami",meta:"Ocean turcoaz, pescăruș pe balcon, hamster pitic gri",file:"hamster-v7-text.mp4",src:"/_blob/85b3d036f93ebb956dfb2011deb2c5ce",texts:["POV: your hamster decided to learn how to drive 😂🏎️"]}
+ {id:"v7",title:"Condo în Miami",meta:"Ocean turcoaz, pescăruș pe balcon, hamster pitic gri",file:"hamster-v7-text.mp4",src:"/_blob/85b3d036f93ebb956dfb2011deb2c5ce",texts:["POV: your hamster decided to learn how to drive 😂🏎️"]},
+ {id:"v8",title:"Casa din Seattle",meta:"Mount Rainier pe geam, cioară pe balustradă, hamster auriu",file:"hamster-v8-text.mp4",src:"/_blob/731eb5342ab1fe09372586b88ecd53b0",texts:["He can't talk but he definitely NEEDS this.. 🥺🐹"],cap:'He\'s been waiting all year for this one 🐹🏎️ Comment "car" if your hamster needs a ride too 🚗\n#hamster #hamstersofinstagram #hamstercar #cutepets #usa'},
+ {id:"v9",title:"Crăciun",meta:"Brad, șemineu, cardinal pe zăpadă, hamster auriu cu coarne de ren",file:"hamster-v9-text.mp4",src:"/_blob/6b28b80da75d995ba1d12c7e8abee56c",texts:["He can't talk but he definitely NEEDS this.. 🥺🐹"],cap:'Santa came early for this little driver 🎄🐹🏎️ Comment "car" if your hamster needs one under the tree 🎁\n#hamster #hamstersofinstagram #christmasgift #hamstercar #usa'}
 ];
 const CAPTION='Comment "car" if your hamster needs one 🚗🐹\n#hamster #hamstersofinstagram #hamstercar #petlover #usa';
 const state={};let db=null,dls=null;
@@ -81,7 +83,7 @@ grid.innerHTML=VIDEOS.map(v=>`<article class="card" id="c-${v.id}">
  <div class="body">
   <div><h2>${esc(v.title)}</h2><p class="meta">${esc(v.meta)}</p></div>
   <div><div class="lbl">Text pe ecran (îl pui tu, sus):</div>${v.texts.map((t,i)=>`<button class="txt" data-tx="${v.id}:${i}">${esc(t)}</button>`).join('')}</div>
-  <div><div class="lbl">Descriere:</div><div class="cap">${esc(CAPTION)}</div></div>
+  <div><div class="lbl">Descriere:</div><div class="cap">${esc(v.cap||CAPTION)}</div></div>
   <div class="row"><button class="dl" data-dl="${v.id}">Descarcă MP4</button><button data-cp="${v.id}">Copiază descrierea</button></div>
   <label class="post"><input type="checkbox" id="p-${v.id}" disabled> Postat</label>
   <div class="when" id="w-${v.id}"></div>
@@ -110,7 +112,7 @@ grid.addEventListener('click',async e=>{
  const tx=e.target.closest('[data-tx]');
  if(tx){const [id,i]=tx.dataset.tx.split(':');const t=VIDEOS.find(x=>x.id===id).texts[+i];try{await navigator.clipboard.writeText(t);tx.textContent='Copiat ✓'}catch(_){}setTimeout(()=>tx.textContent=t,1500);return}
  const cp=e.target.closest('[data-cp]');
- if(cp){try{await navigator.clipboard.writeText(CAPTION);cp.textContent='Copiat ✓'}catch(_){cp.textContent='Selectează textul de mai sus'}setTimeout(()=>cp.textContent='Copiază descrierea',2000);return}
+ if(cp){try{await navigator.clipboard.writeText(VIDEOS.find(x=>x.id===cp.dataset.cp).cap||CAPTION);cp.textContent='Copiat ✓'}catch(_){cp.textContent='Selectează textul de mai sus'}setTimeout(()=>cp.textContent='Copiază descrierea',2000);return}
  const b=e.target.closest('[data-dl]');if(!b)return;
  const v=VIDEOS.find(x=>x.id===b.dataset.dl);if(!v.src){b.textContent='Încă nu e urcat';return}
  b.textContent='Se pregătește…';

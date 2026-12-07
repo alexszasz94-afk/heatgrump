@@ -39,3 +39,4 @@ Rezultate lot 2: v5/v6/v7 → gen/hamster-vN-TEXT.mp4 + -NOTEXT.mp4, pe board.
 - v8 Seedance video_edit 30a98ff9 (aaa77f4a = bucata 6,875–11,375) — EȘUAT: hamsterul tot stă, nu fuge (90 cr). Livrat v8 fără reparație.
 - v9 Crăciun: mișcarea v5, cameră Crăciun f3dd68bf, hamster auriu cu bentiță ren a3aa56e6 → Genjutsu 2b50c4e9
 - caption v8: "He's been waiting all year for this one 🐹🏎️ Comment \"car\" if your hamster needs a ride too 🚗 #hamster #hamstersofinstagram #hamstercar #cutepets #usa"
+- v9 Crăciun livrat + board (v8, v9 cu caption propriu)
