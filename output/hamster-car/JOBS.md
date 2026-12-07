@@ -35,3 +35,4 @@ Rezultate lot 2: v5/v6/v7 → gen/hamster-vN-TEXT.mp4 + -NOTEXT.mp4, pe board.
 - v5 și v7 (ambele din mișcarea Paris, hamster auriu în original): hamsterul e gri pe pervaz/în mână, dar în mașină (~5,5 s →) redevine AURIU ca în original. Nereparat — de întrebat Szasz.
 - 6 dec: Szasz lasă v5/v7 așa (fără reparație). Pe board v5–v7 = variantele CU text.
 - v6 text schimbat: „POV: your hamster decides he needs a new car 😂🏎️” (doar montaj)
+- v8: mișcarea v5 (Paris), Seattle 627b7766, hamster auriu-alb a31d2324, hamsterul FUGE în bilă → Genjutsu 2eb17c50
