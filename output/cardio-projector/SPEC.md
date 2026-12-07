@@ -13,3 +13,8 @@ Audio: muzica originală a fiecărui reel (fără voce). Text: Inter SemiBold 64
 - V3 curățat cu seedance video_edit (fd403d49…) — fără text, restul identic. Tăieturi 6.042, 8.167, 11.21. final-v3.mp4 livrat (text pe tăieturi, muzica originală).
 - Lecție: Genjutsu șterge textul mic, dar textul MARE (ex. „VS") poate rămâne ars → seedance video_edit „remove all on-screen text" îl curăță fără să strice restul (~30 cr la 480p).
 - Toate 3 livrate la 480p (mărite la 1080x1920). Pas următor la cerere: generare 720p/1080p + Topaz 4K.
+
+## Calitate mare (1080p) — 7 dec
+Camere noi ca să nu rămână nimic din decorul original: entry (ușă bleumarin + canapea verde) 9d5c6286-7cd6-40fc-b387-48ad55c97751 · family room (șemineu, brad, steag înrămat) 4d10b0d9-453b-48ef-88a3-3ad907995003
+Genjutsu 1080p (~156–180 cr fiecare): V1 4102a804-a2a6-4c55-a040-cada28c9e95c · V2 6b3e2908-e594-424a-97d0-0640a14dd8b4 · V3 faff56cd-b6c4-4fa2-ba20-922783f4119c
+Plan: QA deep → seedance video_edit pt. text ars rămas → montaj 1080 (text + muzica originală) → opțional Topaz 4K.
