@@ -59,3 +59,8 @@ Credite: 807 → 584 după Topaz + 6 poze + 6 clipuri trimise.
 - LECȚIE: la hook-uri cu start_image NU mai punem clipul original ca referință (copiază textul și fundalul; sau pică la filtru).
 - Montaj: final/ski-corset-2005vs2026.mp4 (21 s, sunet v3 0–21) · final/ski-corset-skimom.mp4 (20 s, sunet v4 0–20). Vs refolosit din video 1.
 - Credite: 807 → 521 pentru 4K Topaz + video 2 + video 3 (cu 2 hook-uri refăcute).
+
+## Brand + board (8 dec)
+- Brand SNOWCINCH · Alpine Couture: logo 9a739464 · logo negru 33148623 · profil 4101827f · planșă brand afe95a97 (prima variantă de logo cu badge: 56a9a559 / fabf7811)
+- 4K Topaz V2: clean-b 0c596778 → 540a5fcc · V3: clean-c 9b46ad36 → b35938ef
+- Board: https://claude.ai/artifact/DMffMnuL38H5PBcNY7fpu3 (output/ski-corset/board.html) — 3 videouri 4K (comprimate ~27 MB pentru board), logo-uri, bio, bifă „Postat” (colecția posted)
