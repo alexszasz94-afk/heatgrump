@@ -41,3 +41,16 @@ Fișa: spate-v1 13a9ba39-bd4e-4c01-a0fb-e86cf494ab9f
 - a doua oară respinse (nsfw): Vs bda8e177 (input video), dress c0c36b9c (output). A treia încercare, fără clip de referință: Vs 76dff559-2d63-4ca5-87ae-62ea096fa093 · dress (hanorac gri + colanți) 26fe8d65-84b7-43fe-be28-a10ee5ac9a8c
 - Montaj 720p: final/ski-corset-720p.mp4, 20 s: problem 0–4 (tăiat înainte să se întoarcă de tot) / Vs.. 4–9 / solution 9–20 (îmbrăcat + corset 7 s continuu, pârtie 4 s), sunet original v1 0–20 s
 - Cost runda 720p: 185 credite (992 → 807), cu tot cu respingerile filtrului. LECȚIE: la 720p filtrul respinge clipurile de referință cu fata în body → la scenele cu îmbrăcat nu mai punem clipul original, doar descriere + haine largi (hanorac + colanți).
+
+## 4K Topaz (video 1) — master fără text clean-720 ed1e139c-e4b5-4384-ae43-e0584fecce1c → topaz 2160p c3417870-6f39-425d-a8af-1813c48dabb3
+- final/ski-corset-4k.mp4: text la 4K (montaj.py cu W/H dublat, mărime 128) + sunet original v1 0–20 s
+
+## Video 2 (v3 "Ski outfits in 2005 🤮" / "Ski outfits in 2026 😍🤍") și Video 3 (v4 "The Ski mom problem 🥶😩")
+Analiză: v3 = 26,5 s, 188 like-uri: 0–5 fata își pune o geacă veche galben/bleumarin în dormitor, 5–13 Vs (schiță, tăiat roșu, cusut), 13–26 se îmbracă în costumul roșu pe terasă la munte. v4 = 21 s, 1.329 like-uri: 0–2,3 mamă cu palton + fata în crop top și blugi tremură pe stradă, 2,3–7 Vs, 7–21 se îmbracă în costumul bleu pe terasa unei cabane.
+Ref hook: hook3 1df9f250-782d-47f2-acbc-b22902051a36 · hook4 36dea11d-90bf-439f-a936-484c21c9fa4e
+Set: V2 hook/fata d1b34707-0a30-4254-89c4-9e8285a2a77f · cabană 2d0270a2-f670-48bd-863b-8f89cf2dea6d · pârtie Utah 8d4d1bfe-f298-4de3-910d-d967137731dd
+     V3 hook/fata c7a36cd9-bb08-4d46-85bc-0171ea3926f5 · casă colonială 5c1d2a14-6825-43b9-b297-64a67983c39f · pârtie Vermont 6217eb2b-839f-46f5-9e43-1366360cf31b
+Video 720p: V2 hook 58691ef9-f255-4b70-a8ab-35274176a524 · dress 31e3d0ea-ff2d-4d63-847a-5d43c2a57332 · pârtie c1c76067-8fa4-4932-8bc3-4d294abe6e6a
+            V3 hook 90ed9ff8-ca5f-43ef-beff-eb311c1451c8 · dress c3cb2e6b-882c-41d5-8dde-344f66a4cc46 · pârtie 4c097972-168f-4194-8a88-b10bb198f55b
+Vs: refolosit din video 1 (76dff559).
+Credite: 807 → 584 după Topaz + 6 poze + 6 clipuri trimise.
