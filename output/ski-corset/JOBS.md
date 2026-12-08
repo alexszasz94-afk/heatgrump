@@ -22,3 +22,13 @@ Fișa: spate-v1 13a9ba39-bd4e-4c01-a0fb-e86cf494ab9f
 - t-partie spate 4 s: cd5e7678-c218-40af-909d-5a519a69fc14
 - Montaj test: final/ski-corset-test-480p.mp4 (15 s, text "The problem 🥶😩" 0–5 / "The solution 😍🤍" 5–15, sunet original apresette 0–15 s)
 - Cost real test (3 poze + 3 clipuri draft 480p): 123 credite (1153 → 1030). Referințele video se plătesc și ele, de aceea mai mult decât estimarea de ~55.
+
+## Test 2 — hook nou + scena Vs (8 dec) — 38 credite (1030 → 992)
+- hook nou (brunetă, geacă mentă, stațiune cu cabană + telescaun): start 16258db6-16a3-4876-8db8-5e50e940ae6b → video fdc62b35-3cc5-445f-a0ea-d90c53b48464
+- Vs atelier (schiță, tăiat, ocheți, manechin + centimetru): ref a9f5b809-31d1-4fb0-813b-71448c63de59 → video c2265d55-67d0-44ff-a5e6-95c3612effae
+- dress: tăiat 3,0–3,5 s (spatele fără corset)
+- Montaj: final/ski-corset-test2-480p.mp4, 19,5 s: problem 0–5 / Vs.. 5–10 / solution 10–19,5, sunet original v1 0–19,5
+
+## Fișa pentru China (tech pack) — china/spec.html → china/SKI-CORSET-01-tech-pack.pdf (EN + 中文)
+- desene tehnice 3fd4a0f1-9c3c-4296-93c2-186ac35c72f8 · detalii 8ebdeea9-5bf6-4c6e-93d2-04f45dd7989d · pași îmbrăcare fec15315-15be-40f6-9083-80ffe49838d9
+- Materialele, gramajele și tabelul de mărimi sunt PROPUNERI, de confirmat cu fabrica.
