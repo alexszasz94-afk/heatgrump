@@ -20,3 +20,5 @@ Fișa: spate-v1 13a9ba39-bd4e-4c01-a0fb-e86cf494ab9f
 - t-hook 5 s: 7b7a1c48-69eb-4136-b64c-c3ce4d473067
 - t-dress+corset 6 s: b2b5b503-3c93-4ae1-b6cf-3b8a5d3145c7
 - t-partie spate 4 s: cd5e7678-c218-40af-909d-5a519a69fc14
+- Montaj test: final/ski-corset-test-480p.mp4 (15 s, text "The problem 🥶😩" 0–5 / "The solution 😍🤍" 5–15, sunet original apresette 0–15 s)
+- Cost real test (3 poze + 3 clipuri draft 480p): 123 credite (1153 → 1030). Referințele video se plătesc și ele, de aceea mai mult decât estimarea de ~55.
