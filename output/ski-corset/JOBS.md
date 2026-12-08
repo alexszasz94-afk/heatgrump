@@ -35,6 +35,6 @@ Fișa: spate-v1 13a9ba39-bd4e-4c01-a0fb-e86cf494ab9f
 
 ## Versiunea 720p (8 dec) — aceeași fată peste tot, corset într-un singur cadru continuu, Vs reparat
 - hook start (blondă) a62e1e4f-6700-48ff-aedc-07eaea33482a → video c046f389-161d-47a5-b1a4-c41bb6b1628f
-- Vs (cusătura pe lângă ocheți, ocheți bătuți cu presa, schița din spate) cf667961-5fae-40c1-bdeb-2f9f648232e3
-- dress + corset, 7 s, fără tăieturi dfa97e61-0d85-43e6-9467-83d6a2aae625
+- Vs: cf667961 respins (nsfw, filtrul pe clipul de referință) → reîncercare bda8e177-525d-42b9-9e95-fcb1495827f4
+- dress + corset 7 s: dfa97e61 respins (nsfw) → reîncercare FĂRĂ clip de referință c0c36b9c-54ff-4a7c-a33a-b47203fbe9e2
 - pârtie: draft cd5e7678 finalizat la 720p → e3252864-d1f2-4a6e-869d-d2925609f9aa
