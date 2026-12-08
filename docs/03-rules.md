@@ -166,3 +166,4 @@ Sursa: memoria Cowork + sesiunea 16–29 sept. Regula mai nouă bate regula mai 
 - 6 dec (Szasz): nu mai generăm nimic de două ori — variante de text = același clip, doar montaj nou.
 - 7 dec 2026: dacă Genjutsu lasă text ars mare, curățăm cu seedance video_edit („remove all on-screen text"), nu cu delogo.
 - (8 dec 2026) Jocul proiectat din original trebuie să rămână IDENTIC: aceeași grafică, aceeași mărime (de la aparat până sub picioare), aceleași culori, același ritm. Fișa produsului și cutia NU au voie să conțină grafica jocului (Genjutsu o copiază în scene). În prompt nu descriem alt joc decât cel din original; QA = comparație cadru cu cadru original vs nou.
+- (8 dec 2026) Testele (variante noi, încercări) se fac la 480p; 1080p doar după ce Szasz aprobă testul.
