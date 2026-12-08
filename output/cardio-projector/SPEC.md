@@ -28,3 +28,9 @@ Media urcate: ref5 ed7325a0-5f83-4795-83bb-bb9fe5a8f155 · ref6 e6259914-bd09-4b
 Personaje/camere noi: femeie roșcată set roz 74a1e654… · bărbat cămașă albă f3795a63… · cuplu pijamale carouri f4cd7625… · părinți (Moș + mov) 9f127ca9… · hol lung cu ușă de sticlă 5cceb421… · masa de Crăciun b8c1b2a7…
 Genjutsu 1080p: V4 (cuplu) feb314cf-3e2b-45b5-afc7-f364547438bd · V5 (adult) 936b80b8-1121-458a-a023-cea9659055f6 · V6 (părinți) 143974d1-4b4d-4bca-a40b-94b1d683d776
 Text: v4_a/v4_b, v5_a (tot clipul), V6 = v2_a/v2_b. Caption-uri în captions-comment.txt.
+
+## Lot 2 — livrat 8 dec 2026
+- final-hq-v4.mp4 (ref5, cuplu): text v4_a → v4_b la 9.167 s, muzica ref5. Tăieturi: 4.0 / 4.71 / 6.0 / 9.17.
+- final-hq-v5.mp4 (ref6, cuplu în pijamale): text v5_a tot clipul, muzica ref6.
+- final-hq-v6.mp4 (ref, părinți): text v2_a → v2_b la 11.208 s, muzica ref.
+- QA: fără text ars, fără Cardiora/GlowFit, dispozitiv negru, cutii JumpLane curate, personaje și camere noi.
