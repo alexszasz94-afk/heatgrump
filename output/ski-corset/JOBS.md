@@ -54,3 +54,6 @@ Video 720p: V2 hook 58691ef9-f255-4b70-a8ab-35274176a524 · dress 31e3d0ea-ff2d-
             V3 hook 90ed9ff8-ca5f-43ef-beff-eb311c1451c8 · dress c3cb2e6b-882c-41d5-8dde-344f66a4cc46 · pârtie 4c097972-168f-4194-8a88-b10bb198f55b
 Vs: refolosit din video 1 (76dff559).
 Credite: 807 → 584 după Topaz + 6 poze + 6 clipuri trimise.
+- V2 hook 58691ef9 respins (nsfw, clipul original cu colanți) → refăcut fără ref: 4f5843f2-174c-40c0-9fbf-249062754f2a
+- V3 hook 90ed9ff8 RESPINS la QA: a copiat textul original ars în imagine + fundalul/fata au alunecat spre original → refăcut fără ref: 64e892c0-eb5c-4f3b-8093-9520206e7cb3
+- LECȚIE: la hook-uri cu start_image NU mai punem clipul original ca referință (copiază textul și fundalul; sau pică la filtru).
