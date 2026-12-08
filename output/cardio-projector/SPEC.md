@@ -40,3 +40,4 @@ Text: v4_a/v4_b, v5_a (tot clipul), V6 = v2_a/v2_b. Caption-uri în captions-com
 - final-g3-v4.mp4 — Genjutsu 6c50f22d (+ decupaje joc refs/game/v4-ladder, v4-coins). Joc identic; fundalul a copiat parțial camera originalului (rafturi gantere).
 - final-g3-v6.mp4 — Genjutsu bb401027 (+ decupaje refs/game/v6-lines, v6-coins). Joc identic, 3 camere noi.
 - Fără referințe de joc (cerința lui Szasz): V4 c700102e, V6 f0654c05 — în lucru.
+- g4 (fără referințe de joc): V4 c700102e, V6 f0654c05 — mai slabe decât g3, nefolosite.
