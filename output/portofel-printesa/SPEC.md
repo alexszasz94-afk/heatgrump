@@ -24,3 +24,9 @@ No text, no logo, no characters.
 - Referință: fisa-v2 (508805bb). Inside: frosted translucent snowflake on the inner right panel with LEDs; off when closed,
   glows icy white-blue when the wallet opens, soft glow spills on the lavender lining. Realistic LED, no drawn sparkles.
 - ATENȚIE: produsul real de la furnizor trebuie să se aprindă la fel (altfel retururi / reclamații Meta).
+
+## Update 8 dec (Szasz: „mai fain, portofel normal, custom”) — modele premium, mărime normală
+- fisa-premium-A-lung.png — job 7c96b922-be33-496e-af8a-603808c13de1: portofel lung cu fermoar (19x10 cm), piele ombre bleu→alb-perlat,
+  fulgi în relief, fulg-bijuterie cu cristale, ciucure-coroniță; fulg luminos pe panoul stâng interior.
+- fisa-premium-B-matlasat.png — job c167aa75-0b9d-4c23-bb63-de9bceb54d80 (RECOMANDAT): portofel cu clapă (17x9.5 cm), piele matlasată
+  bleu-gheață sidefat, închizătoare fulg cu cristale, coroniță sus, lanț argintiu; fulgul luminos e sub clapă → se aprinde când ridici clapa.
