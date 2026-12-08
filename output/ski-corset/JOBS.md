@@ -39,3 +39,5 @@ Fișa: spate-v1 13a9ba39-bd4e-4c01-a0fb-e86cf494ab9f
 - dress + corset 7 s: dfa97e61 respins (nsfw) → reîncercare FĂRĂ clip de referință c0c36b9c-54ff-4a7c-a33a-b47203fbe9e2
 - pârtie: draft cd5e7678 finalizat la 720p → e3252864-d1f2-4a6e-869d-d2925609f9aa
 - a doua oară respinse (nsfw): Vs bda8e177 (input video), dress c0c36b9c (output). A treia încercare, fără clip de referință: Vs 76dff559-2d63-4ca5-87ae-62ea096fa093 · dress (hanorac gri + colanți) 26fe8d65-84b7-43fe-be28-a10ee5ac9a8c
+- Montaj 720p: final/ski-corset-720p.mp4, 20 s: problem 0–4 (tăiat înainte să se întoarcă de tot) / Vs.. 4–9 / solution 9–20 (îmbrăcat + corset 7 s continuu, pârtie 4 s), sunet original v1 0–20 s
+- Cost runda 720p: 185 credite (992 → 807), cu tot cu respingerile filtrului. LECȚIE: la 720p filtrul respinge clipurile de referință cu fata în body → la scenele cu îmbrăcat nu mai punem clipul original, doar descriere + haine largi (hanorac + colanți).
