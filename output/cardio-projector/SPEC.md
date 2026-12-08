@@ -21,3 +21,10 @@ Plan: QA deep → seedance video_edit pt. text ars rămas → montaj 1080 (text 
 - QA 1080p: toate 3 FĂRĂ text ars (nu a mai fost nevoie de video_edit), camere noi peste tot (V3: ușă bleumarin + canapea verde, bucătărie albă, family room cu șemineu; V1: sufragerie/family room/bucătărie noastră; V2: magazin JumpLane, insulă albă, family room), personaje noi, JumpLane peste tot.
 - Tăieturi: V1 3.04/7.08/10.21 · V2 1.54/3.71/6.21/8.29/11.33/12.92 · V3 6.04/8.17/11.17. Text schimbat pe tăieturi. Muzica originală, -shortest.
 - LIVRAT: final-hq-v1.mp4 (13.0 s), final-hq-v2.mp4 (14.5 s), final-hq-v3.mp4 (14.0 s), 1080x1920 nativ. Caption-uri: captions.txt
+
+## Lot 2 (8 dec) — 3 videouri noi la 1080p
+Originale: ref5 Dgp9ZNticvs (GlowFit, 23k, „Every couple NEEDS this…", 11.2 s, tăieturi 4.0/4.71/5.96/9.17) · ref6 Dgky9aXNd89 (Cardiora 5.4k, „Every ADULT with money NEEDS this", 12.3 s, tăieturi 4.07/6.3/8.13/9.67) · ref DgoO_2CKMzp (prima versiune „gift for parents").
+Media urcate: ref5 ed7325a0-5f83-4795-83bb-bb9fe5a8f155 · ref6 e6259914-bd09-4bbf-929c-668b2f84fdc5 · ref f14c4309-d99e-4b89-ba11-b6ad81519b16
+Personaje/camere noi: femeie roșcată set roz 74a1e654… · bărbat cămașă albă f3795a63… · cuplu pijamale carouri f4cd7625… · părinți (Moș + mov) 9f127ca9… · hol lung cu ușă de sticlă 5cceb421… · masa de Crăciun b8c1b2a7…
+Genjutsu 1080p: V4 (cuplu) feb314cf-3e2b-45b5-afc7-f364547438bd · V5 (adult) 936b80b8-1121-458a-a023-cea9659055f6 · V6 (părinți) 143974d1-4b4d-4bca-a40b-94b1d683d776
+Text: v4_a/v4_b, v5_a (tot clipul), V6 = v2_a/v2_b. Caption-uri în captions-comment.txt.
