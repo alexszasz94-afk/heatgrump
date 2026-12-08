@@ -32,3 +32,9 @@ Fișa: spate-v1 13a9ba39-bd4e-4c01-a0fb-e86cf494ab9f
 ## Fișa pentru China (tech pack) — china/spec.html → china/SKI-CORSET-01-tech-pack.pdf (EN + 中文)
 - desene tehnice 3fd4a0f1-9c3c-4296-93c2-186ac35c72f8 · detalii 8ebdeea9-5bf6-4c6e-93d2-04f45dd7989d · pași îmbrăcare fec15315-15be-40f6-9083-80ffe49838d9
 - Materialele, gramajele și tabelul de mărimi sunt PROPUNERI, de confirmat cu fabrica.
+
+## Versiunea 720p (8 dec) — aceeași fată peste tot, corset într-un singur cadru continuu, Vs reparat
+- hook start (blondă) a62e1e4f-6700-48ff-aedc-07eaea33482a → video c046f389-161d-47a5-b1a4-c41bb6b1628f
+- Vs (cusătura pe lângă ocheți, ocheți bătuți cu presa, schița din spate) cf667961-5fae-40c1-bdeb-2f9f648232e3
+- dress + corset, 7 s, fără tăieturi dfa97e61-0d85-43e6-9467-83d6a2aae625
+- pârtie: draft cd5e7678 finalizat la 720p → e3252864-d1f2-4a6e-869d-d2925609f9aa
