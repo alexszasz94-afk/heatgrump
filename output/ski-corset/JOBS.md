@@ -57,3 +57,5 @@ Credite: 807 → 584 după Topaz + 6 poze + 6 clipuri trimise.
 - V2 hook 58691ef9 respins (nsfw, clipul original cu colanți) → refăcut fără ref: 4f5843f2-174c-40c0-9fbf-249062754f2a
 - V3 hook 90ed9ff8 RESPINS la QA: a copiat textul original ars în imagine + fundalul/fata au alunecat spre original → refăcut fără ref: 64e892c0-eb5c-4f3b-8093-9520206e7cb3
 - LECȚIE: la hook-uri cu start_image NU mai punem clipul original ca referință (copiază textul și fundalul; sau pică la filtru).
+- Montaj: final/ski-corset-2005vs2026.mp4 (21 s, sunet v3 0–21) · final/ski-corset-skimom.mp4 (20 s, sunet v4 0–20). Vs refolosit din video 1.
+- Credite: 807 → 521 pentru 4K Topaz + video 2 + video 3 (cu 2 hook-uri refăcute).
