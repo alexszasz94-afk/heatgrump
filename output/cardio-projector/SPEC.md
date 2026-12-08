@@ -34,3 +34,9 @@ Text: v4_a/v4_b, v5_a (tot clipul), V6 = v2_a/v2_b. Caption-uri în captions-com
 - final-hq-v5.mp4 (ref6, cuplu în pijamale): text v5_a tot clipul, muzica ref6.
 - final-hq-v6.mp4 (ref, părinți): text v2_a → v2_b la 11.208 s, muzica ref.
 - QA: fără text ars, fără Cardiora/GlowFit, dispozitiv negru, cutii JumpLane curate, personaje și camere noi.
+
+## Lot 2 refăcut (8 dec, joc identic cu originalul)
+- final-g2-v5.mp4 — Genjutsu cec3aba7 (fișă + cutie fără joc). Joc identic.
+- final-g3-v4.mp4 — Genjutsu 6c50f22d (+ decupaje joc refs/game/v4-ladder, v4-coins). Joc identic; fundalul a copiat parțial camera originalului (rafturi gantere).
+- final-g3-v6.mp4 — Genjutsu bb401027 (+ decupaje refs/game/v6-lines, v6-coins). Joc identic, 3 camere noi.
+- Fără referințe de joc (cerința lui Szasz): V4 c700102e, V6 f0654c05 — în lucru.
