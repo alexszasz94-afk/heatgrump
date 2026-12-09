@@ -7,3 +7,7 @@ plan: gj (problem / designing / solution) + b-roll culori: s3-bleu, s3-roz, brol
 gj v1 58639397: fata devine roșcată la solution (din poza hainei) -> respins
 haina crop fata 3b9b1b15-6d11-4cc6-87e6-547483048dff ; spate crop 2711a243-8a7e-4eeb-a877-ba70747c5aed
 gj v2 720p 3bae9e01-6d3f-4022-b6b6-a445fa1993d9
+--- b-roll nou (9 dec, Seedance 2.5) ---
+start dressing b9eec945-84fd-4d21-9e81-634b9a1216d6 ; start strada zapada 7504c4ce-b728-4ffb-966e-0756bffc1385
+seedance dressing close-up 8s bb26b691-b569-4588-bf07-1f0998da4d2b
+seedance strada zapada 8s f49ea781-8a84-4493-bb1c-cd4a3143bf25
