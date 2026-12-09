@@ -14,3 +14,4 @@
 12. **Textul pe ecran**: sus (y ≈ 0,07–0,085), să nu acopere produsul sau fața, cu 1–2 emoji. Implicit, textul exact al originalului; altfel ce cere omul.
 13. **Produsul trebuie să apară așa cum îl primește clientul.** Dacă omul vrea alt aspect (altă culoare sau formă), spune-i o dată că furnizorul trebuie să aibă exact varianta aia.
 14. **Nu inventa promisiuni în descrieri** (livrare, mărimi, compatibilitate). Pune-le doar dacă le confirmă omul sau furnizorul.
+15. **Emoji = mereu cele de iPhone (Apple)** (regula 9 dec). `tools/montaj.py` le pune automat.
