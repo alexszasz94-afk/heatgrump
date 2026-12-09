@@ -78,3 +78,5 @@ Credite: 807 → 584 după Topaz + 6 poze + 6 clipuri trimise.
 - Analiză v5: 16,6 s. 0–7 fata trece prin mulțime, oamenii se întorc/se minunează/filmează · 7–11 „Would you guys buy them? 🥹” atelier · 11–16 alte culori.
 - Start 4K: stațiune Colorado, schiori care reacționează 6bbec743-6721-4825-befa-7769de785174
 - Video 8 s 1080p (fără clip original): ed725904-c909-463a-811b-a6cd08968eb3 (estimare 128)
+- Video 5 gata: final/ski-corset-v5-react.mp4 (16,6 s = durata originalului, sunet v5): reacții 0–7 · „Would you guys buy it? 🥹” atelier 7–10,4 · corset + profil + pârtie din B-roll 10,4–16,6 · text final „Comment "SKI" for yours ⛷️🤍”
+- Cost: 128 (video) + 5,5 (poza). Sold 147 → 13,5 (cashback-ul NU s-a aplicat de data asta).
