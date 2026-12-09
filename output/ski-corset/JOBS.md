@@ -71,3 +71,4 @@ Credite: 807 → 584 după Topaz + 6 poze + 6 clipuri trimise.
 - Regula 9 dec: emoji de iPhone (montaj.py modificat). Cele 3 videouri 4K refăcute cu emoji Apple.
 - B-roll bf18d2dd gata: plătit integral din cashback Seedance (192), 0 credite. Montaj: final/ski-corset-v4-broll-premium.mp4 (hook 4 s + Vs 5 s + B-roll 12 s, sunet v1 0–21 s, emoji iPhone)
 - Sold: 293 → 155. Pozele 4K = ~22; restul de ~116 nu sunt din lotul ăsta (spațiu de lucru comun).
+- B-roll tăiat fără pauze: final/ski-corset-broll-tight-1080p.mp4 (9,5 s): fermoar 0,1–1,3 · spate 2,1–3,2 · corset 4,2–6,55 · profil 7,0–8,8 · pârtie 9,05–12,04 (din bf18d2dd)
