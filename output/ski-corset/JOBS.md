@@ -87,3 +87,7 @@ Spațiu de lucru nou Higgsfield (8.824 credite). Referințe re-urcate: fata-crop
 Personaje + locuri noi 4K: brunetă c1bb0bc8 + vestiar Vermont 06c238cc · roșcată a8d89d28 + coadă telescaun Utah 276fa8b1 · afro-americancă c8d10a70 + telecabină Colorado 43995c00
 Video complete 15 s: A „costum de bărbat larg” e3a9e683-cf9a-4a24-b076-89a28be54ae8 · B „zăpadă pe spate la telescaun” f765db24-71a5-4db7-aaa5-ce0f6d3fdbe8 · C „costum de închiriat în telecabină” 96b2a7dd-95ea-4cc2-8dae-11f5c1c044ab
 - Montaj fără pauze: final/ugc-A.mp4 (10,6 s) · ugc-B.mp4 (11,2 s) · ugc-C.mp4 (12,3 s), sunet nativ Seedance normalizat. Sold 8824 → 8254,5.
+
+## 10 dec — try-on: ideea 5 „Mom found my old ski suit”
+Set 3 (personaje + camere noi): latino 678eb379 · asiatică 6347507e · blondă cu bucle 605c4314-8910-42b5-9561-a798dd82734a · cabană A-frame 1e69375c · condo Utah e1121f2a · mudroom NH b487caa0-ccc5-4165-85a5-9ce4c84ab624
+Video 15 s (Seedance 2.5 720p): feae5b51-2152-4760-85cf-4b27ee826196 — muzică: Mariah „All I Want for Christmas” (refrenul pe tăietura spre soluție)
