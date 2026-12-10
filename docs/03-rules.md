@@ -174,3 +174,4 @@ Sursa: memoria Cowork + sesiunea 16–29 sept. Regula mai nouă bate regula mai 
 - (10 dec 2026, seara) Szasz: video cu Seedance 2.5 (omni_reference, 1080p, bitrate high) — calitate top, NU Seedance 2.0. MEREU personaje noi și fundaluri noi la fiecare video, să pară foarte reale (realism iPhone).
 - (10 dec 2026, final) Szasz: MEREU Seedance 2.5 la 720p (omni_reference, bitrate high). Înlocuiește regulile anterioare despre 2.0 / 1080p.
 - (10 dec 2026) Szasz: fiecare idee = VIDEO COMPLET montat (hook 5 s + „Vs..” + soluție cu aceeași persoană nouă: îmbrăcat + corset strâns + pârtie), cu text (emoji iPhone) și sunet — nu doar hook-uri separate.
+- (10 dec 2026) Szasz: tot videoul DINTR-O BUCATĂ, un singur prompt pe planuri (șablonul prompt-demo-planuri), Seedance 2.5 720p, 15 s: hook 2 planuri → Vs atelier 2 planuri → soluție 3 planuri. Textul se pune la montaj.
