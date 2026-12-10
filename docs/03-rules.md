@@ -169,3 +169,4 @@ Sursa: memoria Cowork + sesiunea 16–29 sept. Regula mai nouă bate regula mai 
 - (8 dec 2026) Testele (variante noi, încercări) se fac la 480p; 1080p doar după ce Szasz aprobă testul.
 - (8 dec 2026) Test comparativ Genjutsu: FĂRĂ referințe de joc → Genjutsu inventează alt joc (mașini pe drum mov, culoar verde, bariere roșii). CU decupaje doar cu podeaua + jocul din original (fără fețe, fără aparat, fără text) → joc identic. Metoda standard: decupaje de joc din original ca image_references + „exactly like images X”.
 - (9 dec 2026) Emoji-urile din textul pe ecran sunt MEREU cele de iPhone (Apple). montaj.py le ia automat (PNG Apple 64px, cache în ~/.cache/apple-emoji); Noto doar dacă nu se găsește emoji-ul.
+- (10 dec 2026) Szasz: de acum folosim workflow-ul din `workflow-ugc/` (UGC Higgsfield). Video DOAR cu `seedance_2_0` 720p (mode std, 9:16). Claude propune mereu idei de videouri și le generează direct, fără să aștepte „da” (spune costul, dar nu se oprește).
