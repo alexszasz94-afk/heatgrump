@@ -92,3 +92,4 @@ Video complete 15 s: A „costum de bărbat larg” e3a9e683-cf9a-4a24-b076-89a2
 Set 3 (personaje + camere noi): latino 678eb379 · asiatică 6347507e · blondă cu bucle 605c4314-8910-42b5-9561-a798dd82734a · cabană A-frame 1e69375c · condo Utah e1121f2a · mudroom NH b487caa0-ccc5-4165-85a5-9ce4c84ab624
 Video 15 s (Seedance 2.5 720p): feae5b51-2152-4760-85cf-4b27ee826196 — muzică: Mariah „All I Want for Christmas” (refrenul pe tăietura spre soluție)
 - Montaj: final/ugc-D-mom.mp4 (12,9 s), fără pauze, muzică Mariah de la 48,45 s (drop-ul de la 53,3 cade pe try-on la 4,85 s), sunet nativ 30%. Sold 8254,5 → 8067,5 (poze set 3 + video).
+- Refacere „Mom” (mai natural, fișa ca referință separată bf58fd4d-4441-4ce9-b567-b14bdd2946b8, lumină bună): 36eaf9f2-8789-4cbe-8556-fb2d94f208f9 → final/ugc-D2-mom.mp4 (13,8 s, Mariah). Sold 8067,5 → 7920,5 (~147 cr: video + upload).
