@@ -36,3 +36,8 @@ LIGHT only from this room: bright low winter sun through the window on the LEFT,
 - Expresiile trebuie să fie naturale și discrete, ca la un om real.
 - „Disappointed + head shake” scoate o bosumflare de desen animat. Ce merge în loc: „stands completely still… flat, tired, disappointed deadpan face, blinks once slowly; lips relaxed and closed; NOT a pout, NOT pursed or duck lips, no smile, nothing exaggerated”.
 - Dacă poza de referință are buze foarte pline sau o poză bosumflată, AI-ul o copiază. Cere explicit „lips relaxed”.
+
+## Regula 10 dec — mișcări naturale, niciodată grăbite
+- Max 2–3 acțiuni simple pe plan de ~2 s; try-on-ul primește minim 5–6 s.
+- În fiecare prompt: „natural real-time pace, unhurried, every movement at normal human speed with real weight, no sped-up or jerky motion, no slow motion”.
+- La QA: orice gest care pare accelerat, sacadat sau „teleportat” = plan refăcut sau tăiat.
