@@ -183,3 +183,4 @@ Sursa: memoria Cowork + sesiunea 16–29 sept. Regula mai nouă bate regula mai 
 - 10 dec 2026: muzica de Crăciun e în heatgrump-studio/music/xmas/ (mariah-all-i-want, wham-last-christmas, buble-beginning, let-it-go); drop „All I Want” = 53,4 s, pus pe tăietura hook → B-roll.
 - (10 dec 2026) Muzică de Crăciun din heatgrump-studio/music/xmas/ (Mariah, Wham!, Bublé, Let It Go); drop-ul pe tăietura spre soluție (Mariah: drop la 53,3 s). Sunetul nativ Seedance rămâne la ~30% sub muzică.
 - (10 dec 2026) Szasz: NICIODATĂ mișcări nenaturale sau grăbite. Fiecare gest în ritmul unui om real (calm, cu greutate, mici ezitări), fără accelerări, fără sărituri bruște, fără slow motion, fără morphing. Dacă un plan are prea multe acțiuni pentru durata lui, se scot acțiuni sau se mărește durata — nu se înghesuie.
+- (10 dec 2026) Szasz: la montaj partea cu ski rămâne 3–4 s (nu se taie mai scurt). În generare, planul de ski are minim 4 s.

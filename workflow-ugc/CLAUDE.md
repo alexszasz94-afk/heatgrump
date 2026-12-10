@@ -7,6 +7,7 @@
 > 2b. **Fiecare idee = VIDEO COMPLET montat** (hook + Vs + soluție cu aceeași persoană nouă), cu text și sunet, nu doar hook-uri.
 > 2c. **B-roll = TRY-ON** (își ia costumul pe ea cu mișcări naturale, apoi se dă pe ski). Șablon: `sabloane/prompt-video-complet-tryon.txt`.
 > 2d. **NICIODATĂ mișcări nenaturale sau grăbite** (regula 10 dec): ritm de om real, calm, cu greutate și mici ezitări; fără accelerări, sărituri bruște, slow motion sau morphing. Prea multe acțiuni pentru durata planului = scoți acțiuni sau mărești durata, nu le înghesui. În prompt: „natural real-time pace, unhurried, every movement at normal human speed with real weight”.
+> 2e. **Partea cu ski: 3–4 s la montaj** (în generare minim 4 s).
 > 3. Emoji pe ecran = mereu de iPhone (PNG Apple în `scripturi/emoji/`, sau `output/kit-video-viral/tools/montaj.py` care le descarcă singur).
 > 4. Commit + push pe `heatgrump-studio` doar pentru fișiere text; media rămân locale.
 
