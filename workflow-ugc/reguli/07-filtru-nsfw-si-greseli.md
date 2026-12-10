@@ -38,10 +38,19 @@ Higgsfield blochează unele rezultate cu mesajul „Output may contain sensitive
 | Text inventat pe obiecte | AI-ul scrie „SUNCK”, „UNS” | ffmpeg `delogo` sau alt unghi |
 | Detaliile produsului șterse | „nothing on the front” | descrii pozitiv fiecare detaliu |
 | Credite cheltuite fără să întrebe | analiză de 6 cr pornită direct | spui mereu costul înainte |
+| Subiectul unei poze de referință „doar pentru textură” copiat în video (Puffaroo, 10.12) | robotul din referință a înlocuit omul de zăpadă, mâna adultului a luat uscătorul din mâna copilului | referința de textură = crop strâns doar pe material, fără subiect și fără mâini |
+| Transformarea nu se vede (Puffaroo, 10.12) | desenul e deja umflat din primul cadru | „first frame: completely flat drawing, only marker ink”, scris în prompt (fără imagine de start: userul nu vrea cadre generate) |
+| Crop de textură dat ca referință (Puffaroo, 10.12) | 3 generări blocate NSFW: prim-planul încrețit portocaliu arată ca pielea | fără crop-uri de textură; singura referință = poza produsului, textura descrisă în text |
+| Video de referință + poza produsului (Puffaroo, 10.12) | Seedance copiază ambalajul concurenței din video și ignoră poza | nu dai reelul ca referință video; descrii structura lui în text |
+| Umflare doar pe margine (Puffaroo, 10.12) | s-a umflat doar coama dinozaurului, burta a rămas plată | „the WHOLE coloured area (body, belly, legs, head) rises evenly up to the outline” |
+| Detalii mici ale produsului lipsă (Puffaroo, 10.12) | cariocile apar fără capac | descrii detaliul la fiecare apariție („ribbed cap on every marker”) |
+| Cuvânt neclar în feedback (Puffaroo, 10.12) | „unboxing” = planul cu markerul scos din cutie, nu hook-ul; am refăcut alt plan | întrebi la ce plan se referă înainte să cheltui credite |
+| Un plan respins dintr-un clip bun | refacerea întregului clip costă mult | refaci doar planul acela, ca un clip separat de 4 s, și îl lipești în montaj |
 
 ## Statistica unui hook (ca să știi la ce să te aștepți)
 Primul hook aprobat a avut nevoie de 8 generări (252 cr, din care 4 au fost blocate și returnate). Cu regulile de mai sus ar trebui să iasă din 1–2 încercări.
 
-## Vocea inventată (10 dec, căni)
-- Seedance 2.5 a pus vorbe fără sens în loc de „Three, two, one… let's see what comes out!” când promptul avea doar replica. Fix: blocul SOUND pe 3 straturi (VOICE cu fiecare cuvânt pe secunda lui + „She says ONLY these words…”, ACTION SOUNDS, BACKGROUND, cu „ABSOLUTELY NO MUSIC” primul). Verifici MEREU cu Whisper înainte de montaj.
-- Textul pe ecran: copiezi stilul reel-ului original (mărime, contur, poziție, rânduri), nu stilul implicit al scriptului.
+## Vocea inventată (10 dec, căni stivuibile)
+- Seedance 2.5 a pus vorbe fără sens în loc de „Three, two, one… let's see what comes out!”. Fix: blocul SOUND pe 3 straturi (VOICE cu fiecare cuvânt pe secunda lui + „She says ONLY these words…”, ACTION SOUNDS, BACKGROUND, „ABSOLUTELY NO MUSIC” primul). Verifici MEREU cu Whisper (faster-whisper) înainte de montaj.
+- Textul pe ecran: copiezi stilul reel-ului original (mărime, contur, poziție, rânduri) și compari original sus / nou jos. ATENȚIE: `txt_tiktok.py` setează axa greșită la TikTokSans (opsz în loc de Weight) → text Light; folosește `txt_original.py`.
+- Obiecte numărate (4 căni puse pe rând): Seedance 2.0 adaugă o a 5-a; Seedance 2.5 cu prompt numărat pas cu pas („Count in rack: 2”) + doar image_references a mers (fără start/end frame — Szasz).

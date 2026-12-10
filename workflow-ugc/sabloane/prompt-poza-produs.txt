@@ -7,7 +7,8 @@ Referințe: 1–3 poze reale sau cadre clare din reel, urcate în Higgsfield
 
 THE PRODUCT: [descriere exactă: formă, mărime, culori exacte, material și finisaj (mat/lucios), fiecare detaliu: nasturi, catarame, cusături, lentile, capace; orice text sau logo scris exact, sau „no text or logo anywhere”].
 
-SCENE: the product on [blat de marmură / in gri / masă de lemn], 3/4 angle, at the product's own eye level, soft natural daylight from a window on the left, a soft real shadow under it, a slightly blurred real home background.
+SCENE: ONLY the product on a plain light grey (or white) seamless background, no person, no props, no decor; [unghiul care arată mecanismul, ex. 3/4 angle, one piece turned to show the inside]; soft even studio daylight, a soft real shadow under it.
+(Regula userului: poza master = doar produsul pe fundal simplu. Fă 2 variante de design odată, A și B, ca să alegi.)
 
 REALISM: shot on iPhone 16 Pro, true-to-life colours, real material texture, tiny real imperfections, no CGI look, no glow, no added text, no watermark.
 

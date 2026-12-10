@@ -17,6 +17,16 @@ LIGHT only from this room: bright low winter sun through the window on the LEFT,
 - Fereastra o pui mereu în aceeași parte, ca lumina să fie consecventă de la un plan la altul.
 - Dacă folosești un video ca referință de mișcare, adaugă: „ignore the light of @Image1 and @Video1”.
 
+## Lumea reală: branduri și magazine reale (regula userului, 10.12)
+Totul trebuie să arate ca în viața reală.
+- Oamenii din fundal poartă branduri reale: The North Face, Canada Goose, Nike, New Balance, Lululemon, Carhartt, Uniqlo.
+- În mâini au pahare Starbucks sau Dunkin' și pungi Target sau Macy's.
+- Pe fundal se văd magazine și semne reale: Starbucks, Apple Store, Macy's, H&M, Target, semnele metroului MTA.
+- Scrie asta în fiecare prompt, cu formularea „spelled correctly and never warped”.
+```
+REAL WORLD: the people around her wear real brands (The North Face and Canada Goose puffers, Nike and New Balance sneakers, Lululemon, Carhartt beanies), carry Starbucks cups and Target or Macy's bags, and real shop fronts and signs appear in the background, all spelled correctly and never warped.
+```
+
 ## Ce face reelurile de referință să pară reale
 - Pistrui, obraji roșii de frig, fire de păr rebele.
 - Textura reală a materialelor: tricot, satin, nylon matlasat.
@@ -36,8 +46,3 @@ LIGHT only from this room: bright low winter sun through the window on the LEFT,
 - Expresiile trebuie să fie naturale și discrete, ca la un om real.
 - „Disappointed + head shake” scoate o bosumflare de desen animat. Ce merge în loc: „stands completely still… flat, tired, disappointed deadpan face, blinks once slowly; lips relaxed and closed; NOT a pout, NOT pursed or duck lips, no smile, nothing exaggerated”.
 - Dacă poza de referință are buze foarte pline sau o poză bosumflată, AI-ul o copiază. Cere explicit „lips relaxed”.
-
-## Regula 10 dec — mișcări naturale, niciodată grăbite
-- Max 2–3 acțiuni simple pe plan de ~2 s; try-on-ul primește minim 5–6 s.
-- În fiecare prompt: „natural real-time pace, unhurried, every movement at normal human speed with real weight, no sped-up or jerky motion, no slow motion”.
-- La QA: orice gest care pare accelerat, sacadat sau „teleportat” = plan refăcut sau tăiat.
