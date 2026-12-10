@@ -93,3 +93,5 @@ Set 3 (personaje + camere noi): latino 678eb379 · asiatică 6347507e · blondă
 Video 15 s (Seedance 2.5 720p): feae5b51-2152-4760-85cf-4b27ee826196 — muzică: Mariah „All I Want for Christmas” (refrenul pe tăietura spre soluție)
 - Montaj: final/ugc-D-mom.mp4 (12,9 s), fără pauze, muzică Mariah de la 48,45 s (drop-ul de la 53,3 cade pe try-on la 4,85 s), sunet nativ 30%. Sold 8254,5 → 8067,5 (poze set 3 + video).
 - Refacere „Mom” (mai natural, fișa ca referință separată bf58fd4d-4441-4ce9-b567-b14bdd2946b8, lumină bună): 36eaf9f2-8789-4cbe-8556-fb2d94f208f9 → final/ugc-D2-mom.mp4 (13,8 s, Mariah). Sold 8067,5 → 7920,5 (~147 cr: video + upload).
+- Prelungiri ski (video_extension forward 4 s, regula ski 3–4 s): D2 00523022-b042-49a9-b6f2-3bb71eefe43e · A f4c138f8-f7ee-46ce-96b7-ee010f178193 · B 699e2ffd-048d-41f0-ad8d-7e7950c01727
+- Remontaj cu muzică de Crăciun: A Wham · B Bublé · C Mariah (drop pe soluție) · D2 Mariah
