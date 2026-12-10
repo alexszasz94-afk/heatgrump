@@ -5,6 +5,7 @@
 > 1b. **MEREU personaj NOU și fundal NOU la fiecare video** (poze de referință noi pentru persoană și loc, case/locuri reale americane), și să pară FOARTE reale (blocul REALISM din `reguli/03-realism.md` în fiecare prompt).
 > 2. **Claude propune mereu idei de videouri și le generează direct („dintr-una”)**, fără să aștepte „da”. Costul îl spune în mesaj înainte de pornire și totalul după lot — dar nu se oprește să întrebe.
 > 2b. **Fiecare idee = VIDEO COMPLET montat** (hook + Vs + soluție cu aceeași persoană nouă), cu text și sunet, nu doar hook-uri.
+> 2c. **B-roll = TRY-ON** (își ia costumul pe ea cu mișcări naturale, apoi se dă pe ski). Șablon: `sabloane/prompt-video-complet-tryon.txt`.
 > 3. Emoji pe ecran = mereu de iPhone (PNG Apple în `scripturi/emoji/`, sau `output/kit-video-viral/tools/montaj.py` care le descarcă singur).
 > 4. Commit + push pe `heatgrump-studio` doar pentru fișiere text; media rămân locale.
 

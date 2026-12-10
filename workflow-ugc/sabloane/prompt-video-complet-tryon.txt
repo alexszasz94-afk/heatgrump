@@ -1,0 +1,35 @@
+ȘABLON: VIDEO COMPLET dintr-o bucată, cu TRY-ON + ski (regula Szasz, 10 dec 2026)
+Model: seedance_2_5, mode omni_reference, 720p, bitrate_mode high, 9:16, 15 s, generate_audio true (~105 cr)
+Referințe: @Image1 = fața (tăiată strâns, pulover gros pe gât), @Image2 = camera de try-on (casă/cabană reală americană),
+           @Image3 = produsul din spate (fișa 4K), @Image4 = corsetul macro. Personaj NOU + cameră NOUĂ la fiecare video.
+
+Structura (tăieturi fixe): HOOK 0–4,4 s (2 planuri) → VS 4,4–6,0 s (2 planuri atelier) → TRY-ON 6,0–11,6 s (un plan continuu, apoi detaliu corset) → SKI 11,6–15 s.
+
+MIȘCĂRI NATURALE (ce face try-on-ul să pară real):
+- se sprijină cu o mână de perete/pat când bagă piciorul, sare puțin pe un picior, trage de material la gleznă;
+- un braț se agață o secundă în mânecă, scutură din umăr ca să intre;
+- fermoarul se blochează o clipă la talie, îl ține de jos și îl trage până sus;
+- își eliberează coada/părul de sub guler; își aranjează blănița glugii;
+- la corset: se uită peste umăr, prinde panglicile pe dibuite, trage de 2 ori, respiră scurt, face funda din reflex;
+- ritm de om real, nu de model: mici ezitări, greutatea mutată de pe un picior pe altul, fără poze, fără slow motion.
+
+ANTI-FILTRU: costumul se îmbracă PESTE un pulover gros pe gât + colanți/pantaloni largi; niciodată body mulat sau piele goală.
+
+---
+@Image1 is the woman's face. @Image2 is the room. @Image3 and @Image4 are the product.
+A real, fast-paced vertical 9:16 TikTok video filmed on an iPhone, 15 seconds, exactly 7 shots, hard cuts at 2.2, 4.4, 5.2, 6.0, 10.0, 11.6 s, a new unusual handheld angle on every cut. Genuine phone footage, never AI, CGI or an advert. No added text, no music, no speech.
+
+THE PRODUCT, identical from shot 5 on, the very same one, not a similar one: [descrierea exactă a produsului din fișă].
+
+SHOT 1, 0.0–2.2 s, [unghi neobișnuit]: [problema – acțiune rapidă].
+SHOT 2, 2.2–4.4 s, hard cut, [alt unghi]: [reacția – deadpan, lips relaxed, NOT a pout].
+SHOT 3, 4.4–5.2 s, top-down close-up in a bright home sewing studio: [schița produsului].
+SHOT 4, 5.2–6.0 s, macro: [cusut / tăiat / ocheți – fără să atingă detaliile produsului].
+SHOT 5, 6.0–10.0 s, ONE continuous take in the room from @Image2, the phone propped on a shelf at waist height, full body, she is wearing [pulover gros + colanți]: [TRY-ON cu mișcările naturale de mai sus, pas cu pas, cu timpi].
+SHOT 6, 10.0–11.6 s, close from BEHIND at waist height: [strânge corsetul, ocheții se apropie, talia se strânge, funda].
+SHOT 7, 11.6–15.0 s, outdoors on a sunny groomed slope, handheld tracking from BEHIND then swinging to a low three-quarter angle: [schiază, detaliul de spate vizibil, se uită peste umăr]; plain helmet, no logos.
+
+THE WOMAN has exactly the face from @Image1: [descriere exactă]. Bare ears with NO earrings.
+LIGHT only from each place: [fereastra pe STÂNGA în cameră]; bright sun outdoors. No studio light.
+REALISM, real iPhone footage: visible pores, faint natural redness, tiny imperfections, baby hairs; real eyes, not oversized; matte real skin, no smoothing, no waxy look. Real fabric texture. Handheld micro-shake, phone autofocus, light compression, mild grain, the window slightly blown out. True-to-life phone colours, no slow motion, no morphing, natural human timing with small hesitations, hands always correct with five fingers.
+SOUND: [sunetele reale ale fiecărui plan].
