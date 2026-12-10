@@ -22,3 +22,9 @@
 - 3–5,5 s „Vs...”: mâna aduce prima cană (picioarele) și o pune jos.
 - 5,5–12,8 s „The result...😭😍”: celelalte 3 căni, figura completă la final.
 - Structura idea → vs → result = cea mai bună pentru noi (problem → solution).
+
+# Generări (10 dec, doar pentru amuzament — nu se postează)
+- fisa-cani.png — gpt_image_2 2K, job 9a42fc77-cd1e-4874-a442-70a4291b35c6 (4 căni caricatură, se leagă într-o figură)
+- bucatarie-start.png — job 597082f6-252e-41f0-96fb-0c083b256316 (bucătărie americană, suport gol, steag)
+- logo-v1/v2.png — „Commander in Coffee”, jobs 9bfb6693 / 1c8bd1ce
+- test video seedance_2_0 std 720p 10 s, job f8b3ba20-3745-41a9-89e1-178fa61b525e (45 cr). Seedance 2.0 = mereu 720p (Szasz).
