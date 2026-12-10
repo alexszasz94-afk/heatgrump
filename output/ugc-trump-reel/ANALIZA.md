@@ -42,3 +42,5 @@
 - hook-v1.mp4 — seedance_2_5 omni_reference 5 s 720p, job c7569f71-5b71-4044-85a2-170012a31366 (35 cr). Tăietură la 2,29 s. Text fals pe capacul cutiilor în partea 2 → scos cu crop (600x1066 sus, scalat la 720x1280).
 - montaj/FINAL-cani-trump.mp4 (15,1 s): hook (audio propriu) + test-s25 cu muzica reel-ului original; texte TikTok Sans 600 + emoji Apple:
   „3, 2, 1... 👀” → „Walmart x MAGA?! 😳🇺🇸” → „Wait for the hair... 😭” → „I NEED this 😂☕”. DOAR PENTRU AMUZAMENT, nu se postează (colaborare inventată).
+- Hook v2 (ideea lui Szasz): angajată de magazin dezvelește raftul la „3, 2, 1, let's see what comes out!”. magazin-acoperit-tot.png (fe5d9b18); hook-angajata.mp4 = seedance_2_5 6 s 720p, job bbb7e3f7-8c1b-4fac-94dc-0fc103c2cb6b (42 cr), tăietură la 3,125 s. Vesta are un mic emblem/ecuson inventat (AI) — de știut.
+- montaj/FINAL-cani-trump-v2.mp4 (16,1 s): hook v2 + căni, „All I Want for Christmas” cu drop-ul pe tăietura la 6,04 s, texte 3,2,1 👀 / Walmart x MAGA?! (sus, 0.07) / Wait for the hair 😭 / I NEED this 😂☕.
