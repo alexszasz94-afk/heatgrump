@@ -65,7 +65,7 @@
 
 ## Cadru de început + cadru de final (10 dec, căni stivuibile, APROBAT de QA)
 - Când video-ul NUMĂRĂ obiecte (4 căni puse pe rând, 3 cadouri etc.), Seedance 2.0 adaugă obiecte în plus (5 căni, cap dublat) — 3 eșecuri la rând.
-- Fix care a mers din prima: Seedance 2.5 `omni_reference` cu `start_image` (scena goală) + `end_image` (scena finală corectă, făcută cu GPT Image ca edit al start-ului + fișa produsului) + fișa ca `image_references`. Promptul spune „starts EXACTLY on the start frame and ends EXACTLY on the end frame” și numără după fiecare pas („the rack now holds 2 mugs”).
+- (ÎNLOCUIT 10 dec de Szasz: fără start/end frame, doar image_references + prompt.) Inițial: Seedance 2.5 `omni_reference` cu `start_image` (scena goală) + `end_image` (scena finală corectă, făcută cu GPT Image ca edit al start-ului + fișa produsului) + fișa ca `image_references`. Promptul spune „starts EXACTLY on the start frame and ends EXACTLY on the end frame” și numără după fiecare pas („the rack now holds 2 mugs”).
 - Produsele din mai multe bucăți: fișa trebuie să arate și vederea „exploded” (bucățile cu spațiu între ele), ca fiecare bucată să aibă doar partea ei de desen.
 - Camerele: tack-sharp, fără blur, fără grain (regula lui Szasz).
 
