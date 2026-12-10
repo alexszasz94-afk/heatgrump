@@ -5,3 +5,6 @@
 *.m4a
 src/
 frames/
+*.pdf
+tmp/
+*.zip

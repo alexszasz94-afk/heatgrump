@@ -12,3 +12,71 @@ Linkul de Instagram (DglmUJptrl6) a fost blocat pentru descărcare, așa că fi�
 - spate-v1 (ALEASĂ): 13a9ba39-bd4e-4c01-a0fb-e86cf494ab9f
 - spate-v2: 03e6d375-9226-43b3-abb0-8ea17eb9572c (și ea bună, rezervă)
 - Regula: fața corsetului e netedă (doar cusături + fermoar); șnurul e doar la spate și e mereu strâns.
+
+## Test 480p seedance (draft) — 8 dec, costum ALB mereu
+Referințe video (media): hook 64ded6ee-6d46-488d-96ba-c6a0d0faa47d (v1 0–4 s), dress 5fb3a15d-d351-4339-97b5-2e59bcba6546 (v1 10,8–23,8 s), slope 9a21fa7c-486b-4c8e-9a89-6903f4370298 (v2 întreg)
+Set: fata f179286e-fd94-4d5c-b62b-cff845615566 · terasa e761b12b-0aeb-412a-8eaf-2c7940133291 · munte 21d158d0-ba77-4a79-98b0-8bd67425e61d
+Fișa: spate-v1 13a9ba39-bd4e-4c01-a0fb-e86cf494ab9f
+- t-hook 5 s: 7b7a1c48-69eb-4136-b64c-c3ce4d473067
+- t-dress+corset 6 s: b2b5b503-3c93-4ae1-b6cf-3b8a5d3145c7
+- t-partie spate 4 s: cd5e7678-c218-40af-909d-5a519a69fc14
+- Montaj test: final/ski-corset-test-480p.mp4 (15 s, text "The problem 🥶😩" 0–5 / "The solution 😍🤍" 5–15, sunet original apresette 0–15 s)
+- Cost real test (3 poze + 3 clipuri draft 480p): 123 credite (1153 → 1030). Referințele video se plătesc și ele, de aceea mai mult decât estimarea de ~55.
+
+## Test 2 — hook nou + scena Vs (8 dec) — 38 credite (1030 → 992)
+- hook nou (brunetă, geacă mentă, stațiune cu cabană + telescaun): start 16258db6-16a3-4876-8db8-5e50e940ae6b → video fdc62b35-3cc5-445f-a0ea-d90c53b48464
+- Vs atelier (schiță, tăiat, ocheți, manechin + centimetru): ref a9f5b809-31d1-4fb0-813b-71448c63de59 → video c2265d55-67d0-44ff-a5e6-95c3612effae
+- dress: tăiat 3,0–3,5 s (spatele fără corset)
+- Montaj: final/ski-corset-test2-480p.mp4, 19,5 s: problem 0–5 / Vs.. 5–10 / solution 10–19,5, sunet original v1 0–19,5
+
+## Fișa pentru China (tech pack) — china/spec.html → china/SKI-CORSET-01-tech-pack.pdf (EN + 中文)
+- desene tehnice 3fd4a0f1-9c3c-4296-93c2-186ac35c72f8 · detalii 8ebdeea9-5bf6-4c6e-93d2-04f45dd7989d · pași îmbrăcare fec15315-15be-40f6-9083-80ffe49838d9
+- Materialele, gramajele și tabelul de mărimi sunt PROPUNERI, de confirmat cu fabrica.
+
+## Versiunea 720p (8 dec) — aceeași fată peste tot, corset într-un singur cadru continuu, Vs reparat
+- hook start (blondă) a62e1e4f-6700-48ff-aedc-07eaea33482a → video c046f389-161d-47a5-b1a4-c41bb6b1628f
+- Vs: cf667961 respins (nsfw, filtrul pe clipul de referință) → reîncercare bda8e177-525d-42b9-9e95-fcb1495827f4
+- dress + corset 7 s: dfa97e61 respins (nsfw) → reîncercare FĂRĂ clip de referință c0c36b9c-54ff-4a7c-a33a-b47203fbe9e2
+- pârtie: draft cd5e7678 finalizat la 720p → e3252864-d1f2-4a6e-869d-d2925609f9aa
+- a doua oară respinse (nsfw): Vs bda8e177 (input video), dress c0c36b9c (output). A treia încercare, fără clip de referință: Vs 76dff559-2d63-4ca5-87ae-62ea096fa093 · dress (hanorac gri + colanți) 26fe8d65-84b7-43fe-be28-a10ee5ac9a8c
+- Montaj 720p: final/ski-corset-720p.mp4, 20 s: problem 0–4 (tăiat înainte să se întoarcă de tot) / Vs.. 4–9 / solution 9–20 (îmbrăcat + corset 7 s continuu, pârtie 4 s), sunet original v1 0–20 s
+- Cost runda 720p: 185 credite (992 → 807), cu tot cu respingerile filtrului. LECȚIE: la 720p filtrul respinge clipurile de referință cu fata în body → la scenele cu îmbrăcat nu mai punem clipul original, doar descriere + haine largi (hanorac + colanți).
+
+## 4K Topaz (video 1) — master fără text clean-720 ed1e139c-e4b5-4384-ae43-e0584fecce1c → topaz 2160p c3417870-6f39-425d-a8af-1813c48dabb3
+- final/ski-corset-4k.mp4: text la 4K (montaj.py cu W/H dublat, mărime 128) + sunet original v1 0–20 s
+
+## Video 2 (v3 "Ski outfits in 2005 🤮" / "Ski outfits in 2026 😍🤍") și Video 3 (v4 "The Ski mom problem 🥶😩")
+Analiză: v3 = 26,5 s, 188 like-uri: 0–5 fata își pune o geacă veche galben/bleumarin în dormitor, 5–13 Vs (schiță, tăiat roșu, cusut), 13–26 se îmbracă în costumul roșu pe terasă la munte. v4 = 21 s, 1.329 like-uri: 0–2,3 mamă cu palton + fata în crop top și blugi tremură pe stradă, 2,3–7 Vs, 7–21 se îmbracă în costumul bleu pe terasa unei cabane.
+Ref hook: hook3 1df9f250-782d-47f2-acbc-b22902051a36 · hook4 36dea11d-90bf-439f-a936-484c21c9fa4e
+Set: V2 hook/fata d1b34707-0a30-4254-89c4-9e8285a2a77f · cabană 2d0270a2-f670-48bd-863b-8f89cf2dea6d · pârtie Utah 8d4d1bfe-f298-4de3-910d-d967137731dd
+     V3 hook/fata c7a36cd9-bb08-4d46-85bc-0171ea3926f5 · casă colonială 5c1d2a14-6825-43b9-b297-64a67983c39f · pârtie Vermont 6217eb2b-839f-46f5-9e43-1366360cf31b
+Video 720p: V2 hook 58691ef9-f255-4b70-a8ab-35274176a524 · dress 31e3d0ea-ff2d-4d63-847a-5d43c2a57332 · pârtie c1c76067-8fa4-4932-8bc3-4d294abe6e6a
+            V3 hook 90ed9ff8-ca5f-43ef-beff-eb311c1451c8 · dress c3cb2e6b-882c-41d5-8dde-344f66a4cc46 · pârtie 4c097972-168f-4194-8a88-b10bb198f55b
+Vs: refolosit din video 1 (76dff559).
+Credite: 807 → 584 după Topaz + 6 poze + 6 clipuri trimise.
+- V2 hook 58691ef9 respins (nsfw, clipul original cu colanți) → refăcut fără ref: 4f5843f2-174c-40c0-9fbf-249062754f2a
+- V3 hook 90ed9ff8 RESPINS la QA: a copiat textul original ars în imagine + fundalul/fata au alunecat spre original → refăcut fără ref: 64e892c0-eb5c-4f3b-8093-9520206e7cb3
+- LECȚIE: la hook-uri cu start_image NU mai punem clipul original ca referință (copiază textul și fundalul; sau pică la filtru).
+- Montaj: final/ski-corset-2005vs2026.mp4 (21 s, sunet v3 0–21) · final/ski-corset-skimom.mp4 (20 s, sunet v4 0–20). Vs refolosit din video 1.
+- Credite: 807 → 521 pentru 4K Topaz + video 2 + video 3 (cu 2 hook-uri refăcute).
+
+## Brand + board (8 dec)
+- Brand SNOWCINCH · Alpine Couture: logo 9a739464 · logo negru 33148623 · profil 4101827f · planșă brand afe95a97 (prima variantă de logo cu badge: 56a9a559 / fabf7811)
+- 4K Topaz V2: clean-b 0c596778 → 540a5fcc · V3: clean-c 9b46ad36 → b35938ef
+- Board: https://claude.ai/artifact/DMffMnuL38H5PBcNY7fpu3 (output/ski-corset/board.html) — 3 videouri 4K (comprimate ~27 MB pentru board), logo-uri, bio, bifă „Postat” (colecția posted)
+
+## 9 dec — B-roll premium 1080p + emoji iPhone
+- Referințe 4K xhigh: fata 6f5ad6e7-023c-4d77-bfa2-4c0f130ddff8 · spate pe verandă e5143700-a24f-4709-b6e8-9648557b5637 · corset macro d1320c32-73d0-4a78-b8f1-433d70c98ba5 · pârtie b591425e-62f0-4b09-8a1b-b89db20fd7fe
+- B-roll 12 s, 1080p, bitrate high, 5 cadre (fermoar macro → spate dolly-in → corset macro se strânge → profil orbit → pârtie tracking): bf18d2dd-4c90-434c-9a5c-cf4fe6ad9717 (estimare 192 credite)
+- Regula 9 dec: emoji de iPhone (montaj.py modificat). Cele 3 videouri 4K refăcute cu emoji Apple.
+- B-roll bf18d2dd gata: plătit integral din cashback Seedance (192), 0 credite. Montaj: final/ski-corset-v4-broll-premium.mp4 (hook 4 s + Vs 5 s + B-roll 12 s, sunet v1 0–21 s, emoji iPhone)
+- Sold: 293 → 155. Pozele 4K = ~22; restul de ~116 nu sunt din lotul ăsta (spațiu de lucru comun).
+- B-roll tăiat fără pauze: final/ski-corset-broll-tight-1080p.mp4 (9,5 s): fermoar 0,1–1,3 · spate 2,1–3,2 · corset 4,2–6,55 · profil 7,0–8,8 · pârtie 9,05–12,04 (din bf18d2dd)
+- B-roll 4K: tight d3c43ec5-81a9-44b0-82e1-64b719cf632e → topaz cf65dc0f-50fd-4b77-987e-cf99afc9f11d → final/ski-corset-broll-text-4k.mp4, text "Ski suits x corset 2026?! ⛷️🎀" (emoji iPhone), fără sunet. Cost Topaz ~8 credite (155 → 147).
+
+## Video 5 — „This is how people react to my corset ski suit 😳🫶” (după v5 DglbYfhoW3y, 1.090 like-uri, princess coat la Disney)
+- Analiză v5: 16,6 s. 0–7 fata trece prin mulțime, oamenii se întorc/se minunează/filmează · 7–11 „Would you guys buy them? 🥹” atelier · 11–16 alte culori.
+- Start 4K: stațiune Colorado, schiori care reacționează 6bbec743-6721-4825-befa-7769de785174
+- Video 8 s 1080p (fără clip original): ed725904-c909-463a-811b-a6cd08968eb3 (estimare 128)
+- Video 5 gata: final/ski-corset-v5-react.mp4 (16,6 s = durata originalului, sunet v5): reacții 0–7 · „Would you guys buy it? 🥹” atelier 7–10,4 · corset + profil + pârtie din B-roll 10,4–16,6 · text final „Comment "SKI" for yours ⛷️🤍”
+- Cost: 128 (video) + 5,5 (poza). Sold 147 → 13,5 (cashback-ul NU s-a aplicat de data asta).

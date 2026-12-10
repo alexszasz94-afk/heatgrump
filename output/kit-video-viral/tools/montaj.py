@@ -35,7 +35,34 @@ def clusters(t):
             i += 1
     return out
 
+APPLE_CDN = "https://cdn.jsdelivr.net/npm/emoji-datasource-apple@15.1.2/img/apple/64/"
+APPLE_CACHE = os.path.expanduser("~/.cache/apple-emoji")
+
+def apple_emoji(seq):
+    """Regula 9 dec: mereu emoji de iPhone (Apple). PNG 64px din emoji-datasource-apple, cache local."""
+    import urllib.request
+    cps = [f"{ord(c):x}" for c in seq]
+    names = ["-".join(cps), "-".join(c for c in cps if c != "fe0f")]
+    os.makedirs(APPLE_CACHE, exist_ok=True)
+    for n in dict.fromkeys(names):
+        p = os.path.join(APPLE_CACHE, n + ".png")
+        if not os.path.exists(p):
+            try:
+                urllib.request.urlretrieve(APPLE_CDN + n + ".png", p)
+            except Exception:
+                if os.path.exists(p): os.remove(p)
+                continue
+        try:
+            return Image.open(p).convert("RGBA")
+        except Exception:
+            continue
+    return None
+
 def emoji_img(seq, size):
+    im = apple_emoji(seq)
+    if im is not None:
+        s = int(size * 1.1)
+        return im.resize((s, s), Image.LANCZOS)
     for f in EMOJI_FONTS:
         if os.path.exists(f):
             ef = ImageFont.truetype(f, 109)
