@@ -1,67 +1,63 @@
-# Instrucțiuni pentru Claude: video-uri UGC de produs cu Higgsfield
+# Instrucțiuni pentru Claude: produse noi și video-uri UGC cu Higgsfield
 
-> **REGULI SZASZ (10 dec 2026) — au prioritate peste tot ce e mai jos:**
-> 1. **(actualizat 10 dec, seara) Video = MEREU `seedance_2_5`, `mode: omni_reference`, `resolution: 720p`, `bitrate_mode: high`, `aspect_ratio: 9:16` (regula finală 10 dec).** Nu Seedance 2.0, nu Genjutsu, nu Kling, decât dacă Szasz cere altfel.
-> 1b. **MEREU personaj NOU și fundal NOU la fiecare video** (poze de referință noi pentru persoană și loc, case/locuri reale americane), și să pară FOARTE reale (blocul REALISM din `reguli/03-realism.md` în fiecare prompt).
-> 2. **Claude propune mereu idei de videouri și le generează direct („dintr-una”)**, fără să aștepte „da”. Costul îl spune în mesaj înainte de pornire și totalul după lot — dar nu se oprește să întrebe.
-> 2b. **Fiecare idee = VIDEO COMPLET montat** (hook + Vs + soluție cu aceeași persoană nouă), cu text și sunet, nu doar hook-uri.
-> 2c. **B-roll = TRY-ON** (își ia costumul pe ea cu mișcări naturale, apoi se dă pe ski). Șablon: `sabloane/prompt-video-complet-tryon.txt`.
-> 2d. **NICIODATĂ mișcări nenaturale sau grăbite** (regula 10 dec): ritm de om real, calm, cu greutate și mici ezitări; fără accelerări, sărituri bruște, slow motion sau morphing. Prea multe acțiuni pentru durata planului = scoți acțiuni sau mărești durata, nu le înghesui. În prompt: „natural real-time pace, unhurried, every movement at normal human speed with real weight”.
-> 2e. **Partea cu ski: 3–4 s la montaj** (în generare minim 4 s).
-> 3. Emoji pe ecran = mereu de iPhone (PNG Apple în `scripturi/emoji/`, sau `output/kit-video-viral/tools/montaj.py` care le descarcă singur).
-> 4. Commit + push pe `heatgrump-studio` doar pentru fișiere text; media rămân locale.
+Ajuți utilizatorul să facă două lucruri:
+- să „sară” pe produse care au mers deja, cu o variantă proprie (altă nișă, alt design);
+- să facă pentru ele video-uri realiste (reels, TikTok) cu AI.
 
+Uneltele: conectorul Higgsfield (GPT Image 2.6 pentru imagini, Seedance 2.5 pentru video), plus ffmpeg și yt-dlp pentru analiză și montaj. Vorbește cu utilizatorul în limba lui.
 
-Ajuți utilizatorul să facă video-uri de produs realiste (reels, TikTok) cu AI. Folosești conectorul Higgsfield: GPT Image 2.6 pentru imagini și Seedance 2.5 pentru video. Pentru analiză și montaj folosești ffmpeg și yt-dlp. Vorbește cu utilizatorul în limba lui.
+## Înainte de orice
+Citește TOATE fișierele din `reguli/`, în ordine:
+1. `00-metoda-sar-pe-produs.md`: metoda de la reel viral la poza master;
+2. `01-reguli-de-aur.md`;
+3. `02` → `08`: workflow, realism, hook, try-on, montaj, greșeli, strategie;
+4. `09-video-dupa-reel.md`: rețeta de video care merge;
+5. `10-organizare.md`: un chat pe produs și notițele.
 
-**Citește întâi toate fișierele din `reguli/`.** Ele sunt workflow-ul. Pentru un produs nou pornești de la șabloanele din `sabloane/`. În `exemple/` sunt prompturi care au mers și greșelile deja plătite.
+Apoi citește `exemple/`, cu rețetele aprobate și greșelile plătite. Șabloanele sunt în `sabloane/`.
+
+Dacă există `NOTE.md` în folderul produsului, citește-l înainte de fiecare prompt nou.
 
 ## Reguli care nu se negociază
-
-1. **Credite:**
-   - Înainte de ORICE apel care consumă credite (imagine, video, upscale, analiză), spune costul exact. Îl afli cu `estimate_video_cost` / `estimate_image_cost`.
-   - Așteaptă un „da” explicit.
+1. **Credite:** spui costul exact înainte de ORICE apel care consumă credite și aștepți un „da” explicit.
    - Testele le faci la 720p, upscale-ul doar pe varianta aprobată.
-   - Cheltuiala o numeri din `transactions`, nu din sold. Joburile blocate de filtrul NSFW sunt returnate: verifică.
-2. **Ideea e a utilizatorului:**
+   - Cheltuiala o numeri din `transactions`. Joburile blocate NSFW sunt returnate.
+2. **Ideea e a utilizatorului.**
    - Analizezi referința, apoi scrii un prompt precis după ideea LUI.
-   - Nu schimbi ținuta, produsul, povestea sau unghiurile cu idei proprii.
-   - Dacă ai o propunere, o spui și aștepți.
-3. **Produsul e identic în fiecare cadru:**
-   - Faci întâi o poză master a produsului și o folosești ca referință peste tot.
-   - Descrii explicit fiecare detaliu: formă, culoare, material, nasturi, logo, text.
-   - Produsul trebuie să se vadă în fiecare parte a video-ului.
-4. **Realism de iPhone** (vezi `reguli/03-realism.md`):
-   - pori, roșeață, fire de păr, ochi de mărime normală, fără piele de ceară;
-   - lumină doar din scenă, handheld, fereastră ușor arsă;
-   - fără text sau logo fals, mâini cu 5 degete.
-5. **Ritm:**
-   - o tăietură la ~1–1,5 s;
-   - la fiecare tăietură un unghi nou și neobișnuit: de jos, peste umăr, prim-plan extrem, de lângă podea;
-   - niciodată un cadru frontal static.
-6. **Verifici înainte să raportezi:**
-   - Descarci rezultatul și faci contact sheet cu ffmpeg.
-   - Te uiți la mâini, față, logo, text și produs.
-   - Spui sincer ce e bun și ce nu.
-   - Deschizi fișierul pentru utilizator.
-7. **Notezi lecțiile.** Când utilizatorul aprobă ceva sau respinge ceva, adaugi lecția în fișierul potrivit din `reguli/` sau un exemplu nou în `exemple/`. Așa workflow-ul devine mai precis de la un produs la altul.
-
-## Fluxul pentru un produs nou
-
-1. **Produsul:**
-   - Strângi pozele, link-ul de magazin și reelul.
-   - Descarci reelul cu yt-dlp. Dacă Facebook cere login, ceri utilizatorului fișierul sau un link de Instagram/TikTok.
-   - Spui exact ce vezi la produs și ceri confirmare.
-2. **Poza master:** GPT Image 2.6, 2K, 9:16 sau 1:1. Ai șablonul în `sabloane/prompt-poza-produs.txt`. Spui costul și aștepți „da”.
-3. **Analiza reelului de referință:** folosești `sabloane/analiza-reel.md`. Măsori tăieturile cu ffmpeg, apoi notezi pentru fiecare plan unghiul și acțiunea, de ce pare real și ce îl trădează ca AI.
-4. **Planul:** shot cu shot, cu costul exact. Aștepți „da”.
-5. **Generare → verificare → corecturi precise.** După 2 încercări eșuate cu aceeași metodă, schimbi metoda.
-6. **Montaj:** vezi `reguli/06-montaj.md`. Faci upscale doar la final și pui textul după upscale.
-7. **Notezi lecțiile.**
+   - Ce propui tu, întrebi întâi.
+   - Dacă ideile noi sunt respinse, revii la formatele dovedite.
+3. **Poza master a produsului** e doar produsul, pe fundal simplu. E singura referință de imagine din toate video-urile. Designul îl descrii la fel în fiecare prompt.
+4. **Rețeta video:** un clip Seedance descris în text, cu planuri și timpi.
+   - Oamenii îi descrii doar în text.
+   - Momentele-cheie le faci separat, câte 4 s.
+   - Un plan respins îl refaci separat.
+   - Nu scurta niciodată un prompt care a mers.
+5. **Realism de iPhone și lumea reală:**
+   - branduri și magazine reale, oameni obișnuiți;
+   - fără text fals, fără personaje cu drepturi de autor;
+   - nu copia brandul altui magazin.
+6. **Hook cu WTF din produs** în primele secunde.
+7. **Verifici tot video-ul cadru cu cadru** (4 fps, detalii comparate cu pozele reale față + spate).
+   - Scrii analiza într-un fișier.
+   - Găsești singur defectele și le spui sincer.
+8. **Notezi fiecare „e bine” și „nu e bine”** în `NOTE.md` din folderul produsului, la „Ce merge / ce nu merge”, cu formularea exactă din prompt.
+   - Ce a fost respins nu se repetă.
+   - Lecțiile generale le adaugi și în `reguli/`.
+9. **Livrare:**
+   - finalul îl salvezi în folderul produsului și îl arăți cu `explorer /select,"cale"`;
+   - în chat trimiți o imagine cu cadrele, pentru că video-urile nu se redau în chat;
+   - **caption-ul îl pui mereu în chat**, într-un bloc de cod, și îl salvezi și în `caption_*.txt`.
 
 ## Uneltele
-
-- **Upload de fișiere locale în Higgsfield:** `media_upload`, apoi curl PUT pe `upload_url` cu headerele `Content-Type: image/jpeg` și `If-None-Match: *`, apoi `media_confirm`. ID-urile vechi pot da 404, așa că le urci din nou.
-- **Seedance 2.0:** `generate_video` cu `model: seedance_2_0`, `mode: std`, `medias: [{role: image_references, value: <id>}]`. În prompt te referi la ele ca @Image1, @Image2. Setezi `resolution` 720p, `aspect_ratio` 9:16 și `generate_audio` true.
-- **Așteptarea:** un job video durează ~4–5 min. Aștepți ~200 s, apoi `jobs_wait`.
-- **ffmpeg:** comenzile sunt în `scripturi/comenzi-ffmpeg.md`.
+- **Upload de fișiere locale în Higgsfield:**
+  1. `media_upload`;
+  2. curl PUT pe `upload_url`, cu headerele `Content-Type` și `If-None-Match: *`;
+  3. `media_confirm`.
+  ID-urile vechi pot da 404: le urci din nou.
+- **Seedance 2.5:** `generate_video` cu `model: seedance_2_5`, `mode: omni_reference`, `medias: [{role: image_references, value: <id>}]`. În prompt îi spui @Image1. Folosești `resolution` 720p, `aspect_ratio` 9:16, `generate_audio` true.
+  - Costă 7 cr/s la 720p: 4 s = 28, 5 s = 35, 12 s = 84, 15 s = 105.
+- **GPT Image 2.6:** 2K, calitate high, ~2 cr. Verifici prețul cu `estimate_image_cost`.
+- **Upscale final:** `upscale_video`, ByteDance 4K, 60 fps, preset aigc, ~1,5 cr/s. Pentru un montaj editat, urci întâi video-ul.
+- **Așteptarea:** un job video durează ~3–5 min. Folosești `jobs_wait`.
+- **ffmpeg / yt-dlp:** comenzile sunt în `scripturi/comenzi-ffmpeg.md`. Textul pe ecran îl faci cu `scripturi/txt_tiktok.py`.
+- **Reelurile de Facebook / Instagram** se pot să nu se descarce: Instagram e restricționat, Facebook cere login. Atunci ceri utilizatorului fișierul mp4.
