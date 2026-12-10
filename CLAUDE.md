@@ -81,3 +81,6 @@ Nu e nimic de instalat local; `setup-cloud.sh` a rulat deja (ffmpeg, yt-dlp). To
 
 ## HeatGrump Studio (1 nov) — kitul nou
 Pentru `video nou <link>` și `lot zilnic` citește `heatgrump-studio/CLAUDE.md` (rotație seturi, hook copiat cu Kling 4.0, clipuri fixe, montaj automat, plan 175/săptămână în `heatgrump-studio/PLAN-175.md`). Ce lipsește: `heatgrump-studio/KIT-NOTES.md`.
+
+## Workflow UGC (10 dec 2026) — kitul folosit de acum
+Pentru videouri de produs citește `workflow-ugc/CLAUDE.md` + `workflow-ugc/reguli/`. Video MEREU cu `seedance_2_5` omni_reference 720p (regula finală 10 dec); mereu personaj nou + fundal nou, foarte realist. Claude propune mereu idei de videouri și le generează direct, fără să aștepte „da”; spune costul în mesaj și totalul după lot.

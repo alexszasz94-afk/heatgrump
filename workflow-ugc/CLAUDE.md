@@ -1,5 +1,14 @@
 # Instrucțiuni pentru Claude: video-uri UGC de produs cu Higgsfield
 
+> **REGULI SZASZ (10 dec 2026) — au prioritate peste tot ce e mai jos:**
+> 1. **(actualizat 10 dec, seara) Video = MEREU `seedance_2_5`, `mode: omni_reference`, `resolution: 720p`, `bitrate_mode: high`, `aspect_ratio: 9:16` (regula finală 10 dec).** Nu Seedance 2.0, nu Genjutsu, nu Kling, decât dacă Szasz cere altfel.
+> 1b. **MEREU personaj NOU și fundal NOU la fiecare video** (poze de referință noi pentru persoană și loc, case/locuri reale americane), și să pară FOARTE reale (blocul REALISM din `reguli/03-realism.md` în fiecare prompt).
+> 2. **Claude propune mereu idei de videouri și le generează direct („dintr-una”)**, fără să aștepte „da”. Costul îl spune în mesaj înainte de pornire și totalul după lot — dar nu se oprește să întrebe.
+> 2b. **Fiecare idee = VIDEO COMPLET montat** (hook + Vs + soluție cu aceeași persoană nouă), cu text și sunet, nu doar hook-uri.
+> 3. Emoji pe ecran = mereu de iPhone (PNG Apple în `scripturi/emoji/`, sau `output/kit-video-viral/tools/montaj.py` care le descarcă singur).
+> 4. Commit + push pe `heatgrump-studio` doar pentru fișiere text; media rămân locale.
+
+
 Ajuți utilizatorul să facă video-uri de produs realiste (reels, TikTok) cu AI. Folosești conectorul Higgsfield: GPT Image 2.6 pentru imagini și Seedance 2.5 pentru video. Pentru analiză și montaj folosești ffmpeg și yt-dlp. Vorbește cu utilizatorul în limba lui.
 
 **Citește întâi toate fișierele din `reguli/`.** Ele sunt workflow-ul. Pentru un produs nou pornești de la șabloanele din `sabloane/`. În `exemple/` sunt prompturi care au mers și greșelile deja plătite.
@@ -50,6 +59,6 @@ Ajuți utilizatorul să facă video-uri de produs realiste (reels, TikTok) cu AI
 ## Uneltele
 
 - **Upload de fișiere locale în Higgsfield:** `media_upload`, apoi curl PUT pe `upload_url` cu headerele `Content-Type: image/jpeg` și `If-None-Match: *`, apoi `media_confirm`. ID-urile vechi pot da 404, așa că le urci din nou.
-- **Seedance 2.5:** `generate_video` cu `model: seedance_2_5`, `mode: omni_reference`, `medias: [{role: image_references, value: <id>}]`. În prompt te referi la ele ca @Image1, @Image2. Setezi `resolution` 720p, `aspect_ratio` 9:16 și `generate_audio` true.
+- **Seedance 2.0:** `generate_video` cu `model: seedance_2_0`, `mode: std`, `medias: [{role: image_references, value: <id>}]`. În prompt te referi la ele ca @Image1, @Image2. Setezi `resolution` 720p, `aspect_ratio` 9:16 și `generate_audio` true.
 - **Așteptarea:** un job video durează ~4–5 min. Aștepți ~200 s, apoi `jobs_wait`.
 - **ffmpeg:** comenzile sunt în `scripturi/comenzi-ffmpeg.md`.
