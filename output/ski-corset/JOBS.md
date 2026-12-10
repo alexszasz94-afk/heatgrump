@@ -95,3 +95,5 @@ Video 15 s (Seedance 2.5 720p): feae5b51-2152-4760-85cf-4b27ee826196 — muzică
 - Refacere „Mom” (mai natural, fișa ca referință separată bf58fd4d-4441-4ce9-b567-b14bdd2946b8, lumină bună): 36eaf9f2-8789-4cbe-8556-fb2d94f208f9 → final/ugc-D2-mom.mp4 (13,8 s, Mariah). Sold 8067,5 → 7920,5 (~147 cr: video + upload).
 - Prelungiri ski (video_extension forward 4 s, regula ski 3–4 s): D2 00523022-b042-49a9-b6f2-3bb71eefe43e · A f4c138f8-f7ee-46ce-96b7-ee010f178193 · B 699e2ffd-048d-41f0-ad8d-7e7950c01727
 - Remontaj cu muzică de Crăciun: A Wham · B Bublé · C Mariah (drop pe soluție) · D2 Mariah
+- FINALE (10 dec): final/snowcinch-D2.mp4 (16,4 s, Mariah) · snowcinch-A.mp4 (12,7 s, Wham!) · snowcinch-B.mp4 (13,0 s, Bublé) · snowcinch-C.mp4 (12,3 s, Mariah). Ski 3,8–4 s la toate (original + prelungire).
+- Cost prelungiri: sold 7920,5 → 7577,5 (343 cr pentru 3 prelungiri de 4 s — video_extension se taxează probabil pe tot clipul sursă + 4 s, ~114 cr bucata). LECȚIE: mai ieftin să generăm ski-ul de 4 s din prima (șablonul nou), nu prelungiri.
