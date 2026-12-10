@@ -80,3 +80,9 @@ Credite: 807 → 584 după Topaz + 6 poze + 6 clipuri trimise.
 - Video 8 s 1080p (fără clip original): ed725904-c909-463a-811b-a6cd08968eb3 (estimare 128)
 - Video 5 gata: final/ski-corset-v5-react.mp4 (16,6 s = durata originalului, sunet v5): reacții 0–7 · „Would you guys buy it? 🥹” atelier 7–10,4 · corset + profil + pârtie din B-roll 10,4–16,6 · text final „Comment "SKI" for yours ⛷️🤍”
 - Cost: 128 (video) + 5,5 (poza). Sold 147 → 13,5 (cashback-ul NU s-a aplicat de data asta).
+
+## 10 dec — workflow UGC (Seedance 2.5 720p, video complet dintr-o bucată, 15 s, 7 planuri)
+Spațiu de lucru nou Higgsfield (8.824 credite). Referințe re-urcate: fata-crop 06768b5b · spate 725fd617-cb3c-4a8d-8f0b-733a12c794e0 · corset c0f1575f-19f2-4a1e-9f53-3776169dc555
+(3 hook-uri Seedance 2.0 trimise înainte de schimbarea regulii: 466c7697 · a5e8c4e2 · c7241005)
+Personaje + locuri noi 4K: brunetă c1bb0bc8 + vestiar Vermont 06c238cc · roșcată a8d89d28 + coadă telescaun Utah 276fa8b1 · afro-americancă c8d10a70 + telecabină Colorado 43995c00
+Video complete 15 s: A „costum de bărbat larg” e3a9e683-cf9a-4a24-b076-89a28be54ae8 · B „zăpadă pe spate la telescaun” f765db24-71a5-4db7-aaa5-ce0f6d3fdbe8 · C „costum de închiriat în telecabină” 96b2a7dd-95ea-4cc2-8dae-11f5c1c044ab
