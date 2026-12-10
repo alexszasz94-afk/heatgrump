@@ -1,0 +1,37 @@
+# Analiza reel 1 — instagram.com/reel/DgtGQpWJd_C (10 dec 2026)
+
+- 10,3 s · 1080x1920 · 60 fps · O SINGURĂ PRIZĂ, fără tăieturi (ffmpeg scene > 0,22 = 0 tăieturi)
+- Cameră FIXĂ pe trepied, frontal, la nivelul blatului. Bucătărie albă reală: faianță metro albă, rafturi de lemn,
+  ghirlandă de brad cu luminițe, espressor inox, borcane cu cafea, blat de marmură albă, fereastră în stânga.
+- Produs: set de 4 căni ceramice stivuibile pe un suport negru de sârmă; stivuite formează un personaj întreg
+  (de jos în sus: picioare → corp/costum cu curea → piept/guler → cap cu căciulă).
+- Acțiune: o mână intră din stânga și pune câte o cană pe suport, de jos în sus (0,5 · 2,5 · 4,5 · 7,0 s aprox.);
+  la final personajul complet stă singur ~1,5 s. Wow = momentul în care se completează figura.
+- Text ars: „OMG DON'T send this to A GRINCH lover 😂🎄” (sus, alb, font TikTok) — îl scoatem, punem textul nostru.
+- Ideea lui Szasz: ACELAȘI reel, dar cănile formează Trump în loc de Grinch.
+
+# Plan (metoda din workflow-ugc/, cu Seedance 2.0)
+1. Poza master a setului de căni (gpt_image_2 2K high, 7 cr).
+2. Test video: seedance_2_0, 10 s, 480p fast (10 cr) → dacă e ok, 720p std (45 cr).
+
+# Reel 2 — instagram.com/reel/Dgv1302hlqo: NU s-a putut descărca (Instagram rate-limit) → Szasz îl pune în inbox/.
+
+# Reel 3 — instagram.com/reel/Dgt1r8QNQMo (12,8 s, o priză, cameră fixă)
+- Același produs (căni stivuibile Grinch), bucătărie cu blat de lemn, steag american mic în stânga, coroniță de brad.
+- 0–3 s „The idea 😩”: pe suport stă o păpușă de pluș; o mână îi dă jos căciula, alt deget face „nu-nu”.
+- 3–5,5 s „Vs...”: mâna aduce prima cană (picioarele) și o pune jos.
+- 5,5–12,8 s „The result...😭😍”: celelalte 3 căni, figura completă la final.
+- Structura idea → vs → result = cea mai bună pentru noi (problem → solution).
+
+# Generări (10 dec, doar pentru amuzament — nu se postează)
+- fisa-cani.png — gpt_image_2 2K, job 9a42fc77-cd1e-4874-a442-70a4291b35c6 (4 căni caricatură, se leagă într-o figură)
+- bucatarie-start.png — job 597082f6-252e-41f0-96fb-0c083b256316 (bucătărie americană, suport gol, steag)
+- logo-v1/v2.png — „Commander in Coffee”, jobs 9bfb6693 / 1c8bd1ce
+- test video seedance_2_0 std 720p 10 s, job f8b3ba20-3745-41a9-89e1-178fa61b525e (45 cr). Seedance 2.0 = mereu 720p (Szasz).
+
+## Rezultate test (10 dec)
+- test-720p.mp4 (f8b3ba20), test-720p-v2.mp4 (e85eab92), test-720p-v3.mp4 (603ed5d1): TOATE 3 PICĂ — Seedance 2.0 adaugă o a 5-a cană
+  și dublează capul (nu ține numărătoarea într-un clip lung cu 4 acțiuni repetate), chiar cu start frame cu 4 căni înșirate.
+- fisa-cani-v2a.png (d2ec4441) = fișa CORECTĂ (fiecare cană doar felia ei). fisa-cani.png veche = greșită (capul pe 2 căni).
+- start-4cani.png (2cafcb22) = bucătărie cu 4 căni înșirate + suport gol.
+- LECȚIE: acțiuni repetate numărate (4 obiecte) → clipuri scurte separate, câte o acțiune, înlănțuite cu start_image = ultimul cadru.
