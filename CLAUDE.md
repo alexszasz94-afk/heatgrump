@@ -84,3 +84,6 @@ Pentru `video nou <link>` și `lot zilnic` citește `heatgrump-studio/CLAUDE.md`
 
 ## Workflow UGC (10 dec 2026) — kitul folosit de acum
 Pentru videouri de produs citește `workflow-ugc/CLAUDE.md` + `workflow-ugc/reguli/`. Video MEREU cu `seedance_2_5` omni_reference 720p (regula finală 10 dec); mereu personaj nou + fundal nou, foarte realist. Claude propune mereu idei de videouri și le generează direct, fără să aștepte „da”; spune costul în mesaj și totalul după lot.
+
+## Metoda noastră UGC (10 dec 2026, Szasz) — OBLIGATORIU la orice produs nou
+Citește întâi `workflow-ugc/METODA-NOASTRA.md`, apoi `workflow-ugc/CLAUDE.md` + `workflow-ugc/reguli/`. Orice chat de produs nou se pornește cu textul din `workflow-ugc/PROMPT-CHAT-PRODUS-NOU.md`. Exemplu complet: `output/ugc-trump-reel/`.
