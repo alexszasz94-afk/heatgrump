@@ -36,3 +36,9 @@
 - start-4cani.png (2cafcb22) = bucătărie cu 4 căni înșirate + suport gol.
 - LECȚIE: acțiuni repetate numărate (4 obiecte) → clipuri scurte separate, câte o acțiune, înlănțuite cu start_image = ultimul cadru.
 - test-s25.mp4 — seedance_2_5 omni_reference 720p 10 s, start 4792a42f + end 218e28e8 + fișa d2ec4441, job 0f3f9077-7980-4777-a242-a3d2d6155a00 (70 cr): OK — 4 căni, un cap, figura se leagă.
+
+## Hook store reveal + montaj (10 dec)
+- magazin-descoperit-v2.png (eea191be) = raft realist (1 stivă demo sus + cutii identice + etichete preț); magazin-acoperit-v2.png (1d71301e) = pânză doar peste stiva demo.
+- hook-v1.mp4 — seedance_2_5 omni_reference 5 s 720p, job c7569f71-5b71-4044-85a2-170012a31366 (35 cr). Tăietură la 2,29 s. Text fals pe capacul cutiilor în partea 2 → scos cu crop (600x1066 sus, scalat la 720x1280).
+- montaj/FINAL-cani-trump.mp4 (15,1 s): hook (audio propriu) + test-s25 cu muzica reel-ului original; texte TikTok Sans 600 + emoji Apple:
+  „3, 2, 1... 👀” → „Walmart x MAGA?! 😳🇺🇸” → „Wait for the hair... 😭” → „I NEED this 😂☕”. DOAR PENTRU AMUZAMENT, nu se postează (colaborare inventată).
