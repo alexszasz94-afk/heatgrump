@@ -1,0 +1,25 @@
+ȘABLON: hook de 5 s într-un singur clip, cu 2 părți (formatul aprobat)
+Model: Seedance 2.5, omni_reference, 5 s, 720p, 9:16, generate_audio true (~35 cr)
+Referințe: @Image1 = fața persoanei (tăiată strâns, fără accesorii de marcă), @Image2 = camera/decorul, opțional @Image3 = produsul
+
+---
+@Image1 is the woman's face. @Image2 is the room. [@Image3 is the product.]
+A real, fast vertical 9:16 TikTok hook filmed on an iPhone in a real [room], 5 seconds, exactly TWO shots from two very different handheld angles, one hard cut at 2.2 s. Real person, real clothes, genuine phone footage, never AI, CGI, a render or an advert. One woman alone in the room from @Image2. No music, no speech, no added text.
+
+Her outfit / the product, the same in both shots: [descriere exactă; dacă e ceva mulat, poartă-l PESTE un pulover gros pe gât, ca să treacă filtrul NSFW].
+
+SHOT 1, 0.0–2.2 s, [unghi neobișnuit: from BEHIND, the phone low at hip height a little to her right, close, tilted slightly]: [acțiunea rapidă cu produsul]. Fast, real, slightly clumsy hands, [textura produsului] sharp.
+
+SHOT 2, 2.2–5.0 s, hard cut, [alt unghi neobișnuit: from the FRONT, the phone held low at her waist height about 1.2 m away and tilted slightly upward, framing her from above her head to her knees, her whole face visible]: [acțiunea 2.2–3.2 s]. [PRODUSUL] stays clearly visible the whole time. Then (3.2–5.0 s) she stands completely still, [privirea], then looks up into the lens with a flat, tired, [emoție] deadpan face, and blinks once slowly. Her lips stay relaxed and closed. NOT a pout, NOT pursed or duck lips, no smile, nothing exaggerated.
+
+[Dacă apare o marcă reală:] THE [OBIECT] is a real [marcă model], exactly like the real one: [descriere]. The ONLY logo is one small [descriere exactă a logo-ului] on [poziție], small, flat and crisp, correctly spelled, never warped, never moving or melting. No logo anywhere else.
+
+THE WOMAN has exactly the face from @Image1, clearly recognisable: [vârstă, păr exact, piele, ochi, sprâncene, machiaj, buze]. Light everyday makeup, matte skin. Bare ears with NO earrings.
+
+THE ROOM is exactly the room from @Image2: [pereți, tavan, fereastra pe STÂNGA, podea, mobilă, plante].
+
+LIGHT only from this room: [lumina de la fereastră], the walls bouncing a soft warm light; the window side brighter, the other side in soft natural shade. No studio light, no ring light.
+
+REALISM, real iPhone footage: visible pores, faint natural redness on her cheeks and nose, a few tiny freckles, a few fine baby hairs at her hairline; real eyes, not oversized; matte real skin, no smoothing, no beauty filter, no waxy look. Real fabric texture. Handheld micro-shake, phone autofocus, light compression, mild grain in the shadows, the window slightly blown out. True-to-life phone colours, no slow motion, no morphing, hands always correct with five fingers.
+
+SOUND: quiet room tone, [sunetele acțiunii], one small sigh at the end. No music, no talking.
