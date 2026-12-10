@@ -41,3 +41,7 @@ Higgsfield blochează unele rezultate cu mesajul „Output may contain sensitive
 
 ## Statistica unui hook (ca să știi la ce să te aștepți)
 Primul hook aprobat a avut nevoie de 8 generări (252 cr, din care 4 au fost blocate și returnate). Cu regulile de mai sus ar trebui să iasă din 1–2 încercări.
+
+## Vocea inventată (10 dec, căni)
+- Seedance 2.5 a pus vorbe fără sens în loc de „Three, two, one… let's see what comes out!” când promptul avea doar replica. Fix: blocul SOUND pe 3 straturi (VOICE cu fiecare cuvânt pe secunda lui + „She says ONLY these words…”, ACTION SOUNDS, BACKGROUND, cu „ABSOLUTELY NO MUSIC” primul). Verifici MEREU cu Whisper înainte de montaj.
+- Textul pe ecran: copiezi stilul reel-ului original (mărime, contur, poziție, rânduri), nu stilul implicit al scriptului.
