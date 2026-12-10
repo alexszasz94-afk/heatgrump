@@ -86,3 +86,4 @@ Spațiu de lucru nou Higgsfield (8.824 credite). Referințe re-urcate: fata-crop
 (3 hook-uri Seedance 2.0 trimise înainte de schimbarea regulii: 466c7697 · a5e8c4e2 · c7241005)
 Personaje + locuri noi 4K: brunetă c1bb0bc8 + vestiar Vermont 06c238cc · roșcată a8d89d28 + coadă telescaun Utah 276fa8b1 · afro-americancă c8d10a70 + telecabină Colorado 43995c00
 Video complete 15 s: A „costum de bărbat larg” e3a9e683-cf9a-4a24-b076-89a28be54ae8 · B „zăpadă pe spate la telescaun” f765db24-71a5-4db7-aaa5-ce0f6d3fdbe8 · C „costum de închiriat în telecabină” 96b2a7dd-95ea-4cc2-8dae-11f5c1c044ab
+- Montaj fără pauze: final/ugc-A.mp4 (10,6 s) · ugc-B.mp4 (11,2 s) · ugc-C.mp4 (12,3 s), sunet nativ Seedance normalizat. Sold 8824 → 8254,5.
