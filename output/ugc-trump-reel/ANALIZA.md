@@ -28,3 +28,10 @@
 - bucatarie-start.png — job 597082f6-252e-41f0-96fb-0c083b256316 (bucătărie americană, suport gol, steag)
 - logo-v1/v2.png — „Commander in Coffee”, jobs 9bfb6693 / 1c8bd1ce
 - test video seedance_2_0 std 720p 10 s, job f8b3ba20-3745-41a9-89e1-178fa61b525e (45 cr). Seedance 2.0 = mereu 720p (Szasz).
+
+## Rezultate test (10 dec)
+- test-720p.mp4 (f8b3ba20), test-720p-v2.mp4 (e85eab92), test-720p-v3.mp4 (603ed5d1): TOATE 3 PICĂ — Seedance 2.0 adaugă o a 5-a cană
+  și dublează capul (nu ține numărătoarea într-un clip lung cu 4 acțiuni repetate), chiar cu start frame cu 4 căni înșirate.
+- fisa-cani-v2a.png (d2ec4441) = fișa CORECTĂ (fiecare cană doar felia ei). fisa-cani.png veche = greșită (capul pe 2 căni).
+- start-4cani.png (2cafcb22) = bucătărie cu 4 căni înșirate + suport gol.
+- LECȚIE: acțiuni repetate numărate (4 obiecte) → clipuri scurte separate, câte o acțiune, înlănțuite cu start_image = ultimul cadru.
