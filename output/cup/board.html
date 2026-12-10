@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ro"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cup Board</title>
+<style>
+:root{--bg:#faf7f4;--card:#fff;--ink:#1f1a17;--muted:#6b625c;--accent:#e8590c;--line:#eadfd6}
+@media (prefers-color-scheme:dark){:root{--bg:#171412;--card:#221e1b;--ink:#f3ede8;--muted:#a89d95;--accent:#ff8a3d;--line:#3a332e}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 system-ui,-apple-system,Segoe UI,sans-serif}
+header{padding:20px 16px 8px;max-width:1300px;margin:auto}h1{margin:0 0 4px;font-size:22px}header p{margin:0;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px;padding:16px;max-width:1300px;margin:auto}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+video{width:100%;aspect-ratio:9/16;background:#000;display:block}
+.body{padding:12px;display:flex;flex-direction:column;gap:8px;flex:1}
+.tag{font-size:12px;font-weight:600;color:var(--accent);text-transform:uppercase;letter-spacing:.04em}
+.hook{font-weight:600}
+pre{white-space:pre-wrap;margin:0;font:inherit;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px;flex:1}
+button{border:0;border-radius:10px;padding:9px;background:var(--accent);color:#fff;font-weight:600;cursor:pointer}
+</style></head><body>
+<header><h1>Cup — 5 videouri + descrieri</h1><p>Cana care încălzește sau răcește băutura. Apasă „Copiază” și lipește descrierea la postare.</p></header>
+<div class="grid" id="g"></div>
+<script>
+const items=[
+{f:"e1",t:"E1 · Banner magazin · Diet Coke",h:"„Do NOT show this to a … girlie”",c:`Hot coffee in the morning, ice-cold soda by lunch — same cup ☕🥤
+It heats OR cools your drink right in your cup holder 🔥❄️
+Comment "CUP" and I'll send you the link 💌
+#coffeelover #cupholder #cargadgets #giftsforher #christmasgift #coffeetok #usa`},
+{f:"e2",t:"E2 · Idea vs result · Sprite",h:"„The idea… vs the result”",c:`The idea: a bag of ice in the cup holder 😅
+The result: a cup that keeps my soda ice-cold AND my coffee hot 🥶☕
+Which one are YOU? 👇
+Comment "CUP" if you want the link 🔗
+#cargadgets #coffeelover #icedcoffee #giftideas #winterdrive #usa`},
+{f:"e3",t:"E3 · Unboxing · Fanta",h:"„Every … girlie needs this…”",c:`Every coffee girlie needs this… 😍
+Unboxing the cup that heats my latte and chills my soda in seconds ☕❄️
+Hot or cold — what are you putting in it first? 👇
+Comment "CUP" and I'll send you the link 💌
+#unboxing #coffeegirlie #giftsforher #christmasgift #cargadgets #usa`},
+{f:"e4",t:"E4 · Echipa în magazin · Mtn Dew",h:"„… finally dropped THIS?!”",c:`They finally dropped THIS 😱
+One cup for your cup holder: hot coffee or ice-cold soda, you choose 🔥❄️
+Tag the friend who basically lives in their car 👇
+Comment "cup" if you want this 🎁
+#cargadgets #coffeelover #giftsforhim #giftsforher #christmasgift #usa`},
+{f:"e5",t:"E5 · Imagined vs got · Coke Zero",h:"„What I imagined… vs what I got”",c:`What I imagined: bringing a kettle in my car 😂
+What I got: a cup that warms my coffee and chills my soda on the go ☕❄️
+Would you use it hot or cold? 👇
+Comment "CUP" if you want the link 🔗
+#cargadgets #coffeetok #wintermorning #giftideas #christmasgift #usa`}];
+const g=document.getElementById('g');
+items.forEach(i=>{const d=document.createElement('div');d.className='card';
+d.innerHTML=`<video src="vids/${i.f}.mp4" controls playsinline preload="metadata"></video><div class="body"><div class="tag">${i.t}</div><div class="hook">Text pe ecran: ${i.h}</div><pre>${i.c}</pre><button>Copiază descrierea</button></div>`;
+d.querySelector('button').onclick=e=>{navigator.clipboard.writeText(i.c).then(()=>{e.target.textContent='Copiat ✓';setTimeout(()=>e.target.textContent='Copiază descrierea',1500)})};
+g.appendChild(d)});
+</script></body></html>

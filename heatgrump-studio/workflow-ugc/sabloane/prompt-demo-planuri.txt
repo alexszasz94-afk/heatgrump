@@ -1,0 +1,25 @@
+ȘABLON: demo / video pe planuri, după un reel de referință
+Model: Seedance 2.5, omni_reference, 720p, 9:16 (5 s = 35 cr, 8 s = 56 cr, 14 s = 98 cr)
+Referințe: @Image1 = poza master a produsului, @Image2 = produsul în acțiune / aprins / purtat, @Image3 = persoana sau animalul, @Image4 = decorul
+
+Sfat: Seedance încetinește acțiunile rapide într-un clip lung cu multe planuri. Pentru momentele rapide fă clipuri de 5 s separate, apoi lipește-le.
+
+---
+@Image1 is the product. [@Image2 … @Image4 …]
+A real, fast-paced vertical 9:16 [TikTok/Reels] video filmed on an iPhone in a real [home/place], [N] seconds, exactly [K] shots, hard cuts at [t1], [t2], … s, a new unusual handheld angle on every cut. Genuine phone footage, never AI, CGI or an advert. No added text.
+
+THE PRODUCT, identical in every shot: [descriere exactă, la fel ca la poza master]. The very same product, not a similar one.
+
+SHOT 1, 0.0–[t1] s, [unghi + încadrare + mișcare cameră]: [acțiunea exactă, ce se vede din produs, momentul wow].
+SHOT 2, [t1]–[t2] s, [unghi]: […]
+…
+
+[PERSOANA / ANIMALUL]: [descriere exactă din referință]. Hands always correct with five fingers, real nails.
+THE PLACE: [decor real, trăit, cu detalii: brad, copii, TV, dezordine reală].
+LIGHT only from this place: [sursa de lumină și partea]. No studio light.
+REALISM: [blocul din reguli/03-realism.md].
+SOUND: [doar sunete reale ale locului și ale produsului], no music, no talking.
+
+---
+Corecturi la regenerare (exemple): „camera at the product's own eye level, not from above”; „the [obiect] is already there from the first frame, it never pops in”; „sprints at full speed, not walking”; „fully THREE-DIMENSIONAL, real volume, NOT a flat line outline”.
+Ca să refaci doar un plan cu continuitate: start_image = primul cadru al planului vechi.
