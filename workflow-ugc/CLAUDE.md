@@ -1,7 +1,8 @@
 # Instrucțiuni pentru Claude: video-uri UGC de produs cu Higgsfield
 
 > **REGULI SZASZ (10 dec 2026) — au prioritate peste tot ce e mai jos:**
-> 1. **Video = DOAR `seedance_2_0`, `mode: std`, `resolution: 720p`, `aspect_ratio: 9:16`** (~4,5 cr/s: 5 s = 22,5 cr, 12 s = 54 cr). Nu Seedance 2.5, nu Genjutsu, nu Kling, decât dacă Szasz cere altfel. Max 9 imagini de referință (start_image + image_references), video_references max 3 (2–15 s).
+> 1. **(actualizat 10 dec, seara) Video = `seedance_2_5`, `mode: omni_reference`, `resolution: 1080p`, `bitrate_mode: high`, `aspect_ratio: 9:16` — calitate TOP.** Nu Seedance 2.0, nu Genjutsu, nu Kling, decât dacă Szasz cere altfel.
+> 1b. **MEREU personaj NOU și fundal NOU la fiecare video** (poze de referință noi pentru persoană și loc, case/locuri reale americane), și să pară FOARTE reale (blocul REALISM din `reguli/03-realism.md` în fiecare prompt).
 > 2. **Claude propune mereu idei de videouri și le generează direct („dintr-una”)**, fără să aștepte „da”. Costul îl spune în mesaj înainte de pornire și totalul după lot — dar nu se oprește să întrebe.
 > 3. Emoji pe ecran = mereu de iPhone (PNG Apple în `scripturi/emoji/`, sau `output/kit-video-viral/tools/montaj.py` care le descarcă singur).
 > 4. Commit + push pe `heatgrump-studio` doar pentru fișiere text; media rămân locale.
