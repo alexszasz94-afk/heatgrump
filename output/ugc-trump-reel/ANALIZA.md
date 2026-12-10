@@ -35,3 +35,4 @@
 - fisa-cani-v2a.png (d2ec4441) = fișa CORECTĂ (fiecare cană doar felia ei). fisa-cani.png veche = greșită (capul pe 2 căni).
 - start-4cani.png (2cafcb22) = bucătărie cu 4 căni înșirate + suport gol.
 - LECȚIE: acțiuni repetate numărate (4 obiecte) → clipuri scurte separate, câte o acțiune, înlănțuite cu start_image = ultimul cadru.
+- test-s25.mp4 — seedance_2_5 omni_reference 720p 10 s, start 4792a42f + end 218e28e8 + fișa d2ec4441, job 0f3f9077-7980-4777-a242-a3d2d6155a00 (70 cr): OK — 4 căni, un cap, figura se leagă.
