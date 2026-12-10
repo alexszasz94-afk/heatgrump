@@ -13,3 +13,12 @@
 # Plan (metoda din workflow-ugc/, cu Seedance 2.0)
 1. Poza master a setului de căni (gpt_image_2 2K high, 7 cr).
 2. Test video: seedance_2_0, 10 s, 480p fast (10 cr) → dacă e ok, 720p std (45 cr).
+
+# Reel 2 — instagram.com/reel/Dgv1302hlqo: NU s-a putut descărca (Instagram rate-limit) → Szasz îl pune în inbox/.
+
+# Reel 3 — instagram.com/reel/Dgt1r8QNQMo (12,8 s, o priză, cameră fixă)
+- Același produs (căni stivuibile Grinch), bucătărie cu blat de lemn, steag american mic în stânga, coroniță de brad.
+- 0–3 s „The idea 😩”: pe suport stă o păpușă de pluș; o mână îi dă jos căciula, alt deget face „nu-nu”.
+- 3–5,5 s „Vs...”: mâna aduce prima cană (picioarele) și o pune jos.
+- 5,5–12,8 s „The result...😭😍”: celelalte 3 căni, figura completă la final.
+- Structura idea → vs → result = cea mai bună pentru noi (problem → solution).
