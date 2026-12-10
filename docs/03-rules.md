@@ -177,3 +177,4 @@ Sursa: memoria Cowork + sesiunea 16–29 sept. Regula mai nouă bate regula mai 
 - (10 dec 2026) Szasz: fiecare idee = VIDEO COMPLET montat (hook 5 s + „Vs..” + soluție cu aceeași persoană nouă: îmbrăcat + corset strâns + pârtie), cu text (emoji iPhone) și sunet — nu doar hook-uri separate.
 - (10 dec 2026) Szasz: tot videoul DINTR-O BUCATĂ, un singur prompt pe planuri (șablonul prompt-demo-planuri), Seedance 2.5 720p, 15 s: hook 2 planuri → Vs atelier 2 planuri → soluție 3 planuri. Textul se pune la montaj.
 - (10 dec 2026) Szasz: la montaj tăiem ORICE pauză inutilă (cadre statice, priviri lungi, schițe care stau) — păstrăm doar mișcarea și momentul-cheie din fiecare plan.
+- (10 dec 2026) Szasz: de acum fiecare video are TRY-ON (își ia costumul pe ea, apoi se dă pe ski) ca B-roll; mișcări mereu mai naturale; prompturi excelente. Șablon: workflow-ugc/sabloane/prompt-video-complet-tryon.txt.
