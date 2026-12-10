@@ -4,6 +4,7 @@
 > 1. **(actualizat 10 dec, seara) Video = MEREU `seedance_2_5`, `mode: omni_reference`, `resolution: 720p`, `bitrate_mode: high`, `aspect_ratio: 9:16` (regula finală 10 dec).** Nu Seedance 2.0, nu Genjutsu, nu Kling, decât dacă Szasz cere altfel.
 > 1b. **MEREU personaj NOU și fundal NOU la fiecare video** (poze de referință noi pentru persoană și loc, case/locuri reale americane), și să pară FOARTE reale (blocul REALISM din `reguli/03-realism.md` în fiecare prompt).
 > 2. **Claude propune mereu idei de videouri și le generează direct („dintr-una”)**, fără să aștepte „da”. Costul îl spune în mesaj înainte de pornire și totalul după lot — dar nu se oprește să întrebe.
+> 2b. **Fiecare idee = VIDEO COMPLET montat** (hook + Vs + soluție cu aceeași persoană nouă), cu text și sunet, nu doar hook-uri.
 > 3. Emoji pe ecran = mereu de iPhone (PNG Apple în `scripturi/emoji/`, sau `output/kit-video-viral/tools/montaj.py` care le descarcă singur).
 > 4. Commit + push pe `heatgrump-studio` doar pentru fișiere text; media rămân locale.
 
