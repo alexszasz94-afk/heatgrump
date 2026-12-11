@@ -10,7 +10,7 @@
 ## Ce merge / ce nu merge
 | Data | ✅/❌ | Ce a fost | Motiv Szasz | Formulare |
 |---|---|---|---|---|
-| 11 dec | ✅? | video1 v1: reel refăcut Target → F-150, LED albastru / 140 roșu / abur | (aștept) | prompt video1/prompt-v1.txt, doar image_references master + cutie |
+| 11 dec | ✅ | video1 v1: reel refăcut Target → F-150, LED albastru / 140 roșu / abur | „iese super” | prompt video1/prompt-v1.txt, doar image_references master + cutie |
 
 ## Costuri (11 dec)
 - master + 2 logo-uri: 21 cr · cutie: 7 cr · video1 v1 (15 s 720p): 105 cr
