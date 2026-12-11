@@ -1,0 +1,7 @@
+cont Higgsfield NOU user_3KruLczXEaDdxXMPN7yM90lxNjF (7052 cr la 11 dec) - ID-urile vechi nu mai merg
+ref A instagram Dgyu1qvh3Dm (princess problem pe strada NYC) ; ref B DgyTW1xpjby (rochie galbena, biblioteca)
+crop haina visiniu fata 9bb73e01-e2f9-4e72-a36d-e8a8924c9b5d ; spate 166964be-77d6-4bd9-8cdc-c5b0ea93f6ea
+crop haina lapte fata 1edd5d6b-7f5b-4e63-979e-13c4bcddaefc ; spate ee3e1fa0-6017-4b1a-9c62-78605b5a9101
+MASTER visiniu 3a62170d-0dd2-4599-b551-c9d8d1f3c7dd ; MASTER lapte a70696ba-9852-4814-a5be-9c50b7aef3af
+video1 visiniu "princess problem" seedance 15s 720p a5f2e052-8db1-4d80-b0e8-244f4de29ece (105 cr)
+video2 lapte "winter bride problem" seedance 15s 720p 7843340d-559a-4e9f-9f39-1a5d13608ef8 (105 cr)
