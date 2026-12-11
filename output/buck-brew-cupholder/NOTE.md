@@ -18,8 +18,12 @@
 | 11 dec | ✅ | v4: Bass Pro Shops, scapă cafeaua, „I NEED THIS!” (Whisper corect) | store hook = cele mai bune (Szasz) | „he SHOUTS loudly… ONLY these three words” + semn real scris corect |
 | 11 dec | ⚠️ | v5: Cabela's 3-2-1 sub prelată | semn „CABELLA'S” greșit, angajata lipsă | data viitoare: descrie semnul literă cu literă (C-A-B-E-L-A-'-S) sau ține semnul în afara cadrului |
 | 11 dec | ❌ | v1–v5 ca serie: prea scurte (~10 s), prea puțin product showcase | „trebuie mai bune, concepte mai bune, focusat pe product showcase, să nu se termine așa repede” | de acum: hook despre produs + 15–20 s de showcase (unboxing, montare, ambele moduri, mărimi de pahar), final ~20–25 s |
+| 11 dec | ⚠️ | v6: testul celor 2 cafele + showcase (11,5 s) | (aștept) | aburul trece și peste paharul rece; cifrele sar (198/147) → arată doar „140” steady |
+| 11 dec | ⚠️ | v7 showcase: produsul a ieșit pe bord | AI-ul pune produsul unde vrea | „WHERE THE PRODUCT IS: … centre console cupholder between the front seats… NEVER on the dashboard” |
+| 11 dec | ✅? | v7: hook cadou de Crăciun „No way… babe!” + cerb la răsărit | (aștept) | unghi de cadou acum în decembrie |
 
 ## Costuri (11 dec)
 - master + 2 logo-uri: 21 cr · cutie: 7 cr · video1 v1 (15 s 720p): 105 cr · video2: 105 + 35 (hook ratat) + 35 (final) · video3: 105 → total 11 dec: 418 cr
 
 - 11 dec după-amiază: video4 105 + video5 105 + Topaz 4K (3×14 + 2×14) = 280 cr
+- 11 dec seara: video6 119 cr; video7 35+70+70 = 175 cr
