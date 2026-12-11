@@ -11,6 +11,10 @@
 | Data | ✅/❌ | Ce a fost | Motiv Szasz | Formulare |
 |---|---|---|---|---|
 | 11 dec | ✅ | video1 v1: reel refăcut Target → F-150, LED albastru / 140 roșu / abur | „iese super” | prompt video1/prompt-v1.txt, doar image_references master + cutie |
+| 11 dec | ❌ | v2: „cafea înghețată, paharul întors, nimic nu cade” (2 încercări) | Seedance o face să curgă mereu | „FROZEN SOLID… not a single drop” NU merge; merge: paharul deja întors, ținut în față, deadpan |
+| 11 dec | ⚠️ | v2 final: produsul să rămână în cadru când bea | prima versiune l-a scos din cadru | „THE PRODUCT … fills the lower half of the frame the whole time” |
+| 11 dec | ✅? | v3: 3-2-1 sub pătură fleece în garaj, voce „Three, two, one” corectă (Whisper) | (aștept) | blocul VOICE + „He says ONLY these three words” |
+| 11 dec | ⚠️ | textul la poziția originalului acoperă fața în cadre cu persoană | regula: nu acoperi fața | text urcat sus (top 70–80/1920) doar pe cadrele cu fața |
 
 ## Costuri (11 dec)
-- master + 2 logo-uri: 21 cr · cutie: 7 cr · video1 v1 (15 s 720p): 105 cr
+- master + 2 logo-uri: 21 cr · cutie: 7 cr · video1 v1 (15 s 720p): 105 cr · video2: 105 + 35 (hook ratat) + 35 (final) · video3: 105 → total 11 dec: 418 cr
