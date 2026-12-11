@@ -44,7 +44,11 @@
 - video1 v2 (3 × 5 s): ~105 cr
 - test video_reference (7 s): ~49 cr
 - video2 Corgi: 4 clipuri × 35 + A refăcut 35 + dintr-o bucată 12 s 84 = ~259 cr
-- TOTAL produs: ~555 cr
+- upscale Topaz 4K (job 724544fa)
+- TOTAL produs: ~555 cr + upscale
+
+## FINAL de postat
+- `montaj/FINAL-corgi-4K.mp4` (2160x3840, 11,6 s, text + Mariah) + `montaj/caption_corgi.txt`
 
 ## Fișiere
 - `montaj/FINAL-video1-brad.mp4` (10,7 s, text identic original, Mariah drop 53,4 s pe tăietura spre brad)
