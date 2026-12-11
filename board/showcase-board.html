@@ -1,5 +1,5 @@
 <title>Mug showcase downloads</title>
-<meta name="claude:search" content="A download board for two vertical 4K showcase videos of stackable caricature coffee mugs. Each video plays inline with a download button and a ready-to-post English caption with a copy button. Looks like a dark poster-style posting kit with two phone-shaped video cards.">
+<meta name="claude:search" content="A download board for vertical videos of stackable caricature coffee mugs: two 4K showcase videos and two funny skits. Each video plays inline with a download button and a ready-to-post English caption with a copy button. Looks like a dark poster-style posting kit with phone-shaped video cards.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,800&family=Archivo:wght@400;600&display=swap" rel="stylesheet">
@@ -37,7 +37,7 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.5 Archivo;background
 
 <div class="band">
   <h1>Mug showcase downloads</h1>
-  <p class="sub">Two 4K videos (2160×3840, 60 fps) with Free Bird on the drop. Download a video, copy its caption, post.</p>
+  <p class="sub">Two 4K showcase videos (2160×3840, 60 fps, Free Bird on the drop) and two funny skits (720p, Christmas music). Download a video, copy its caption, post.</p>
   <div class="grid" id="grid"></div>
   <p class="foot">If a download button doesn't work in your app, use “Open video” and save it from there, or grab the file from GitHub: output/ugc-trump-reel/showcase/4k/.</p>
 </div>
@@ -48,14 +48,18 @@ const V=[
  {id:"trump",title:"Which Trump would you gift?",meta:"16.6 s · hook + Golf, Uncle Sam, Cowboy, Santa",file:"Trump-Showcase-4K.mp4",src:"/_blob/ece89d875603072d066d45afc6149d09",poster:"/_blob/435fbeb9a81c561ba7bc342d0b652289",
   cap:"Santa, Uncle Sam, Cowboy or Golfer? 🤩🇺🇸 Pick ONE in the comments 👇\nComment \"STACK\" and I'll send you the link before Christmas 🎁\n\n#christmasgift #giftfordad #funnygifts #coffeemug #maga #trump #gaggift #fyp"},
  {id:"pres",title:"What's your favorite President?",meta:"16.8 s · Washington, Lincoln, Roosevelt, Reagan, Trump",file:"Presidents-Showcase-4K.mp4",src:"/_blob/55ea65b09ad50bd9443040302e181ed4",poster:"/_blob/528b40c4f6dce9c9c04b8d39d634c016",
-  cap:"Which one are you buying? 🤩🇺🇸 Drop your favorite President in the comments 👇\nComment \"STACK\" and I'll send you the link before Christmas 🎁\n\n#christmasgift #giftfordad #funnygifts #coffeemug #presidents #america #gaggift #fyp"}
+  cap:"Which one are you buying? 🤩🇺🇸 Drop your favorite President in the comments 👇\nComment \"STACK\" and I'll send you the link before Christmas 🎁\n\n#christmasgift #giftfordad #funnygifts #coffeemug #presidents #america #gaggift #fyp"},
+ {id:"grandma",title:"Grandma assembled it herself",meta:"10.6 s · 720p · head at the bottom, grandpa fixes it",file:"Grandma-Assembled-It.mp4",dlabel:"Download",src:"/_blob/0589606187e02788dd7136a7b7665799",poster:"/_blob/68128bb322bb88a8a1d6c4a342968eca",
+  cap:"Grandma said she \"figured it out\" 😭🇺🇸 Is your grandma like this? Tell me below 👇\nComment \"STACK\" and I'll send you the link before Christmas 🎁\n\n#grandma #christmasgift #funnygifts #coffeemug #giftforgrandpa #maga #familyfunny #fyp"},
+ {id:"elephant",title:"White Elephant got out of hand",meta:"10.8 s · 720p · stolen at the gift exchange",file:"White-Elephant.mp4",dlabel:"Download",src:"/_blob/176726585ea870c575c9554c01765160",poster:"/_blob/4d3290f197d51e581e786d54a1d9e9c6",
+  cap:"This got stolen 4 times at White Elephant 😭🇺🇸 Would you steal it? Be honest 👇\nComment \"STACK\" and I'll send you the link before your gift exchange 🎁\n\n#whiteelephant #giftexchange #christmasparty #funnygifts #coffeemug #maga #uglysweater #fyp"}
 ];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const grid=document.getElementById("grid");
 grid.innerHTML=V.map(v=>`<article class="card" id="${v.id}">
  <h2>${esc(v.title)}</h2><p class="meta">${esc(v.meta)}</p>
  <div class="vid"><video controls playsinline preload="metadata" poster="${esc(v.poster)}" src="${esc(v.src)}"></video></div>
- <div class="btns"><button class="dl" data-id="${v.id}">Download 4K</button><a class="lnk" href="${esc(v.src)}">Open video</a></div>
+ <div class="btns"><button class="dl" data-id="${v.id}">${esc(v.dlabel||"Download 4K")}</button><a class="lnk" href="${esc(v.src)}">Open video</a></div>
  <p class="st" id="st-${v.id}"></p>
  <pre id="cap-${v.id}">${esc(v.cap)}</pre>
  <div class="btns"><button class="cp" data-cap="${v.id}">Copy caption</button></div>
@@ -68,7 +72,7 @@ grid.addEventListener("click",async e=>{
   try{await navigator.clipboard.writeText(v.cap);s.textContent="Caption copied."}catch(err){s.textContent="Copy blocked here: select the caption text and copy it."}return}
  const v=V.find(x=>x.id===b.dataset.id);const s=document.getElementById("st-"+v.id);
  if(!dl){s.textContent="Downloads aren't available in this view. Use “Open video”.";return}
- b.disabled=true;s.textContent="Getting the 4K file (about 27 MB)…";
+ b.disabled=true;s.textContent="Getting the file…";
  try{const r=await fetch(v.src);if(!r.ok)throw new Error("fetch");const blob=await r.blob();
   s.textContent="Confirm the download…";await dl.save({filename:v.file,data:blob});s.textContent="Saved."}
  catch(err){s.textContent=err&&err.code==="declined"?"Download cancelled.":"Couldn't download here. Use “Open video”."}
