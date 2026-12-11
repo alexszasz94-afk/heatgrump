@@ -7,6 +7,8 @@ Ajuți utilizatorul să facă două lucruri:
 Uneltele: conectorul Higgsfield (GPT Image 2.6 pentru imagini, Seedance 2.5 pentru video), plus ffmpeg și yt-dlp pentru analiză și montaj. Vorbește cu utilizatorul în limba lui.
 
 ## Înainte de orice
+**PRIMUL: `METODA-NOASTRA.md`** (regulile lui Szasz din 10 dec; au prioritate peste ce scrie mai jos: doar image_references, generare directă cu costul spus, text identic cu reel-ul, camere fără blur/grain).
+
 Citește TOATE fișierele din `reguli/`, în ordine:
 1. `00-metoda-sar-pe-produs.md`: metoda de la reel viral la poza master;
 2. `01-reguli-de-aur.md`;
