@@ -19,3 +19,8 @@
 ## Rețeta aprobată
 - Format: hook 6 s (reveal 3-2-1) + căni stivuite 10 s; text „OMG DON’T send this to / A TRUMP lover 😭🇺🇸”; muzică All I Want for Christmas, drop 53,4 s pe tăietură.
 - Brand: (în lucru) Covfefe Co. / Make Mugs Great Again.
+| 11 dec | ✅ | showcase președinți + Trump (stil reel DgyHAL9JZa9), 4K60, Free Bird Moonlight drop 128,56 s pe prima tăietură | | clipuri 5 s „Count in rack: 1/2/3/4”, accelerate 1,5x |
+| 11 dec | ❌ | master Trump cu burger | NSFW Higgsfield (de 2 ori) | nu mai folosi burger/fries |
+| 11 dec | ✅ | „Grandma assembled it herself” (job 10317307) — stivă în ordine greșită (master cbbac7d2) | | 2 referințe: greșit + corect |
+| 11 dec | ✅ | „White Elephant got out of hand” (job 6bc8773b) | | text urcat la 0.11 ca să nu acopere fața |
+Board: https://claude.ai/artifact/VnywDwmB2fcBnWW6gFagCX (copie în board/showcase-board.html)

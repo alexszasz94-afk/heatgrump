@@ -99,3 +99,7 @@ Video 15 s (Seedance 2.5 720p): feae5b51-2152-4760-85cf-4b27ee826196 — muzică
 - Cost prelungiri: sold 7920,5 → 7577,5 (343 cr pentru 3 prelungiri de 4 s — video_extension se taxează probabil pe tot clipul sursă + 4 s, ~114 cr bucata). LECȚIE: mai ieftin să generăm ski-ul de 4 s din prima (șablonul nou), nu prelungiri.
 - 11 dec — video test „Hold onto the bedpost” (cerut prin sesiunea părinte): latino 678eb379 + cabană A-frame 1e69375c → bb3eb405-7d4a-4645-80c9-df2a0f52990d (15 s, Seedance 2.5 720p, ~105 cr)
 - Montaj: final/snowcinch-E.mp4 (13,7 s, Wham!), ski doar 2,3 s (Seedance a mutat tăieturile; nu am prelungit, ar costa ~114). Sold 7577,5 → 5342,5 — din care ~105 acest video; restul ~2.130 consumat de alte sesiuni din spațiul comun.
+
+## 11 dec — E în 4K
+- clean E 8ad295df-b7c7-44e7-94d4-bd4040db6452 → Topaz 2160p c2be6f75-07da-4a26-a256-501a3090fbb3 → final/snowcinch-E-4k.mp4 (text 4K + sunetul din snowcinch-E)
+- Sold înainte: 4893.3
