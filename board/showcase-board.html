@@ -1,0 +1,82 @@
+<title>Mug showcase downloads</title>
+<meta name="claude:search" content="A download board for vertical videos of stackable caricature coffee mugs: two 4K showcase videos and two funny skits. Each video plays inline with a download button and a ready-to-post English caption with a copy button. Looks like a dark poster-style posting kit with phone-shaped video cards.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,800&family=Archivo:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday posting kit
+   IDEA a printed posting sheet: two phone screens with their captions, ready to go
+   PICTURE the two videos themselves, large, side by side
+   COLOUR deep navy ground, white ink, flag red accent, cream text panels
+   TYPE Archivo wide 800 display + Archivo text
+   LAYOUT laptop: title row then two equal columns (video over caption); phone: one column */
+:root{color-scheme:light dark;--bg:light-dark(#f4f1ea,#0d1530);--ink:light-dark(#121a33,#f3f1ec);--card:light-dark(#ffffff,#16204a);--line:light-dark(#d9d3c6,#2a3670);--red:#c8102e;--muted:light-dark(#5a6178,#aab3d6)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(24px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px));max-width:1240px;margin:0 auto}
+h1{font:800 clamp(32px,5vw,48px)/1.05 Archivo;font-stretch:112%;letter-spacing:-.02em;margin:0 0 8px}
+.sub{color:var(--muted);margin:0 0 28px;max-width:60ch}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,3vw,32px)}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:14px}
+.card h2{font:800 22px/1.15 Archivo;font-stretch:112%;margin:0}
+.meta{color:var(--muted);font-size:14px;margin:0}
+.vid{position:relative;aspect-ratio:9/16;max-height:72vh;margin:0 auto;width:100%;max-width:420px;border-radius:14px;overflow:hidden;background:#000}
+.vid video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+button,.lnk{font:600 15px Archivo;border-radius:999px;padding:12px 18px;min-height:44px;cursor:pointer;border:2px solid var(--red);text-decoration:none;display:inline-flex;align-items:center}
+.dl{background:var(--red);color:#fff}
+.cp{background:transparent;color:var(--ink)}
+.lnk{border-color:var(--line);color:var(--ink);background:transparent}
+button:focus-visible,.lnk:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.5 Archivo;background:light-dark(#faf8f3,#0f1838);border:1px solid var(--line);border-radius:12px;padding:14px;margin:0}
+.st{font-size:14px;color:var(--muted);min-height:1.2em;margin:0}
+.foot{color:var(--muted);font-size:14px;margin-top:28px}
+</style>
+
+<div class="band">
+  <h1>Mug showcase downloads</h1>
+  <p class="sub">Two 4K showcase videos (2160×3840, 60 fps, Free Bird on the drop) and two funny skits (720p, Christmas music). Download a video, copy its caption, post.</p>
+  <div class="grid" id="grid"></div>
+  <p class="foot">If a download button doesn't work in your app, use “Open video” and save it from there, or grab the file from GitHub: output/ugc-trump-reel/showcase/4k/.</p>
+</div>
+
+<script>
+{
+const V=[
+ {id:"trump",title:"Which Trump would you gift?",meta:"16.6 s · hook + Golf, Uncle Sam, Cowboy, Santa",file:"Trump-Showcase-4K.mp4",src:"/_blob/ece89d875603072d066d45afc6149d09",poster:"/_blob/435fbeb9a81c561ba7bc342d0b652289",
+  cap:"Santa, Uncle Sam, Cowboy or Golfer? 🤩🇺🇸 Pick ONE in the comments 👇\nComment \"STACK\" and I'll send you the link before Christmas 🎁\n\n#christmasgift #giftfordad #funnygifts #coffeemug #maga #trump #gaggift #fyp"},
+ {id:"pres",title:"What's your favorite President?",meta:"16.8 s · Washington, Lincoln, Roosevelt, Reagan, Trump",file:"Presidents-Showcase-4K.mp4",src:"/_blob/55ea65b09ad50bd9443040302e181ed4",poster:"/_blob/528b40c4f6dce9c9c04b8d39d634c016",
+  cap:"Which one are you buying? 🤩🇺🇸 Drop your favorite President in the comments 👇\nComment \"STACK\" and I'll send you the link before Christmas 🎁\n\n#christmasgift #giftfordad #funnygifts #coffeemug #presidents #america #gaggift #fyp"},
+ {id:"grandma",title:"Grandma assembled it herself",meta:"10.6 s · 720p · head at the bottom, grandpa fixes it",file:"Grandma-Assembled-It.mp4",dlabel:"Download",src:"/_blob/0589606187e02788dd7136a7b7665799",poster:"/_blob/68128bb322bb88a8a1d6c4a342968eca",
+  cap:"Grandma said she \"figured it out\" 😭🇺🇸 Is your grandma like this? Tell me below 👇\nComment \"STACK\" and I'll send you the link before Christmas 🎁\n\n#grandma #christmasgift #funnygifts #coffeemug #giftforgrandpa #maga #familyfunny #fyp"},
+ {id:"elephant",title:"White Elephant got out of hand",meta:"10.8 s · 720p · stolen at the gift exchange",file:"White-Elephant.mp4",dlabel:"Download",src:"/_blob/176726585ea870c575c9554c01765160",poster:"/_blob/4d3290f197d51e581e786d54a1d9e9c6",
+  cap:"This got stolen 4 times at White Elephant 😭🇺🇸 Would you steal it? Be honest 👇\nComment \"STACK\" and I'll send you the link before your gift exchange 🎁\n\n#whiteelephant #giftexchange #christmasparty #funnygifts #coffeemug #maga #uglysweater #fyp"}
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const grid=document.getElementById("grid");
+grid.innerHTML=V.map(v=>`<article class="card" id="${v.id}">
+ <h2>${esc(v.title)}</h2><p class="meta">${esc(v.meta)}</p>
+ <div class="vid"><video controls playsinline preload="metadata" poster="${esc(v.poster)}" src="${esc(v.src)}"></video></div>
+ <div class="btns"><button class="dl" data-id="${v.id}">${esc(v.dlabel||"Download 4K")}</button><a class="lnk" href="${esc(v.src)}">Open video</a></div>
+ <p class="st" id="st-${v.id}"></p>
+ <pre id="cap-${v.id}">${esc(v.cap)}</pre>
+ <div class="btns"><button class="cp" data-cap="${v.id}">Copy caption</button></div>
+ <p class="st" id="cst-${v.id}"></p></article>`).join("");
+let dl=null;
+(async()=>{try{dl=await window.claude?.use?.("downloads")}catch(e){dl=null}})();
+grid.addEventListener("click",async e=>{
+ const b=e.target.closest("button");if(!b)return;
+ if(b.dataset.cap){const v=V.find(x=>x.id===b.dataset.cap);const s=document.getElementById("cst-"+v.id);
+  try{await navigator.clipboard.writeText(v.cap);s.textContent="Caption copied."}catch(err){s.textContent="Copy blocked here: select the caption text and copy it."}return}
+ const v=V.find(x=>x.id===b.dataset.id);const s=document.getElementById("st-"+v.id);
+ if(!dl){s.textContent="Downloads aren't available in this view. Use “Open video”.";return}
+ b.disabled=true;s.textContent="Getting the file…";
+ try{const r=await fetch(v.src);if(!r.ok)throw new Error("fetch");const blob=await r.blob();
+  s.textContent="Confirm the download…";await dl.save({filename:v.file,data:blob});s.textContent="Saved."}
+ catch(err){s.textContent=err&&err.code==="declined"?"Download cancelled.":"Couldn't download here. Use “Open video”."}
+ finally{b.disabled=false}
+});
+}
+</script>
