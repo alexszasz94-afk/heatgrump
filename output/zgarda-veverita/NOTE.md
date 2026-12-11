@@ -1,0 +1,37 @@
+# NOTE: Zgardă cu veveriță proiectată (11 dec 2026)
+
+## Produsul
+- Reel referință: instagram.com/reel/DgwjYOkvRID (WoofBeam / beamwoof.shop, ~1,7K like, 35 comentarii), 10,2 s, fără voce (doar muzică/ambient).
+- Zgardă silicon bleu deschis, cataramă bleu, inel argintiu; pandantiv rotund alb lucios (ca o bilă), labă bleu în față + lentilă neagră mică dedesubt. Proiectează o veveriță albastră pe podea.
+- Master (doar produs, gri): job `9ee60149-49dc-4382-814d-888af0817be9` → `product/master.png`. Referință crop-uri: media `66151846`.
+- ⚠️ Produsul real proiectează o imagine de lumină care se mișcă odată cu zgarda; în video veverița e 3D (formula aprobată la PawJoy). De verificat la furnizor ce face exact.
+
+## Analiza reel-ului original
+- 0–3,8 s: Jack Russell desface singur cadoul pe podea lângă brad, scoate zgarda cu gura.
+- 3,8–5 s: zgarda pe el, se aprinde, apare veverița albastră pe podea.
+- 5–8 s: plan frontal, latră/se joacă cu veverița, ea fuge.
+- 8–10,2 s: urmărire prin living (canapea bej, podea lemn închis).
+- Text (tot timpul, sus): „I accidentally just found every / dogs favourite gift...😭🐶”.
+- Caption lor: „The perfect Christmas gift for your dog! 😂🎄”.
+
+## Direcția (Szasz, 11 dec)
+- MEREU videouri amuzante: câinele dărâmă bradul, haos prin casă etc. Claude alege ideile.
+
+## Ce merge / ce nu merge
+| Data | ✅/❌ | Ce a fost | Motiv Szasz | Formulare |
+|---|---|---|---|---|
+| 11 dec | ✅ | poza master gpt_image_2 din 3 crop-uri ale reel-ului | identică cu produsul | prompt în `product/` (vezi job) |
+| 11 dec | ❌ | video1 v1 plan 3: bradul cade în clipul lung de 15 s | bradul s-a strâns într-un tufiș (morphing) | „topples sideways onto the floor” în clip cu 5 planuri |
+| 11 dec | ✅ | bradul refăcut separat 5 s, cameră laterală | cade dintr-o bucată | „the WHOLE tree, as ONE rigid solid object with a straight trunk, tips over to the RIGHT like a falling plank… never shrinks, never melts, never turns into a bush” |
+| 11 dec | ❌ | rază de lanternă din lentilă la aprindere (v1 1,4 s) | regulă PawJoy | „a faint fine haze of blue light” nu a fost destul → de scris „NO cone, NO beam” și în planul 1 |
+| 11 dec | ⚠️ | al 2-lea câine (pluș) apare în clipul brad după 3,3 s | tăiat la montaj | de adăugat „no toy dogs, no dog figurines” |
+| 11 dec | ✅ | plan beteală pe cap + alunecă pe parchet + stă „nevinovat” | amuzant | planurile 4-5 din prompt_v1 |
+
+## Costuri
+- master: ~2 cr
+- video1 v1 (15 s, 720p): ~105 cr
+- video1 brad refăcut (5 s): ~35 cr
+- TOTAL video1: ~142 cr
+
+## Fișiere
+- `montaj/FINAL-video1-brad.mp4` (10,7 s, text identic original, Mariah drop 53,4 s pe tăietura spre brad)
