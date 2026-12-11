@@ -21,6 +21,7 @@
 | 11 dec | ⚠️ | v6: testul celor 2 cafele + showcase (11,5 s) | (aștept) | aburul trece și peste paharul rece; cifrele sar (198/147) → arată doar „140” steady |
 | 11 dec | ⚠️ | v7 showcase: produsul a ieșit pe bord | AI-ul pune produsul unde vrea | „WHERE THE PRODUCT IS: … centre console cupholder between the front seats… NEVER on the dashboard” |
 | 11 dec | ✅? | v7: hook cadou de Crăciun „No way… babe!” + cerb la răsărit | (aștept) | unghi de cadou acum în decembrie |
+| 11 dec | 📌 | REGULĂ Szasz: camioneta e MEREU Ford (F-150), ce folosesc vânătorii | „mașina să fie Ford mereu, din alea care folosesc ei la vânătoare” | „a real Ford F-150 pickup… the blue Ford oval crisp, never warped” |
 
 ## Costuri (11 dec)
 - master + 2 logo-uri: 21 cr · cutie: 7 cr · video1 v1 (15 s 720p): 105 cr · video2: 105 + 35 (hook ratat) + 35 (final) · video3: 105 → total 11 dec: 418 cr
