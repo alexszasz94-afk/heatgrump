@@ -66,3 +66,8 @@ Asta e metoda la care am ajuns după multe încercări, pe 4 produse. **Nu o scu
 - Dacă un cuvânt e neclar (ex. „unboxing”), **întrebi la ce plan se referă** înainte să cheltui credite.
 - Dacă zice „nu e bun” fără motiv, analizezi singur de ce. Spui ce crezi că e greșit și propui fix-ul.
 - **Dacă ideile noi sunt respinse de mai multe ori, revii la formatele dovedite** care au fost aprobate. Userul: „fa ceva ce am mai facut si e dovedit”.
+
+## Efectul trebuie să aibă sens fizic (Szasz, 11 dec, zgarda cu veveriță)
+- Un efect proiectat de produs stă acolo unde îl poate pune produsul: veverița din zgardă e mereu pe podea la 0,4–1 m în fața pieptului câinelui și se mișcă odată cu el. Scrie un bloc „THE X AND WHERE IT IS (most important)” cu distanța și ce NU face (nu urcă, nu fuge departe, nu ajunge în spatele lui).
+- Analizează competitorul cadru cu cadru (6 fps + zoom) ca să vezi exact distanța, mărimea și lumina efectului înainte de prompt.
+- Efectele luminoase se văd mult mai bine seara (lămpi calde, podea închisă lucioasă cu reflexie), nu ziua.

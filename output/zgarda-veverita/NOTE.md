@@ -26,12 +26,15 @@
 | 11 dec | ❌ | rază de lanternă din lentilă la aprindere (v1 1,4 s) | regulă PawJoy | „a faint fine haze of blue light” nu a fost destul → de scris „NO cone, NO beam” și în planul 1 |
 | 11 dec | ⚠️ | al 2-lea câine (pluș) apare în clipul brad după 3,3 s | tăiat la montaj | de adăugat „no toy dogs, no dog figurines” |
 | 11 dec | ✅ | plan beteală pe cap + alunecă pe parchet + stă „nevinovat” | amuzant | planurile 4-5 din prompt_v1 |
+| 11 dec | ❌ | video1 v1 întreg: veverița urcă în brad / stă în vârful bradului / departe de câine | „animația să aibă sens, să nu se îndepărteze foarte tare de el, accent că fuge după ea” | „darts UP into its lower branches”, „sits on a lower branch” |
+| 11 dec | ⏳ | v2: 3 clipuri a câte 5 s, seara, veverița mereu la 0,4–1 m în fața pieptului | — | blocul „THE SQUIRREL AND WHERE IT IS (most important)” din video1-v2/common.txt |
 
 ## Costuri
 - master: ~2 cr
 - video1 v1 (15 s, 720p): ~105 cr
 - video1 brad refăcut (5 s): ~35 cr
 - TOTAL video1: ~142 cr
+- video1 v2 (3 × 5 s): ~105 cr
 
 ## Fișiere
 - `montaj/FINAL-video1-brad.mp4` (10,7 s, text identic original, Mariah drop 53,4 s pe tăietura spre brad)
