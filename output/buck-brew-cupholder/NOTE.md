@@ -15,6 +15,10 @@
 | 11 dec | ⚠️ | v2 final: produsul să rămână în cadru când bea | prima versiune l-a scos din cadru | „THE PRODUCT … fills the lower half of the frame the whole time” |
 | 11 dec | ✅? | v3: 3-2-1 sub pătură fleece în garaj, voce „Three, two, one” corectă (Whisper) | (aștept) | blocul VOICE + „He says ONLY these three words” |
 | 11 dec | ⚠️ | textul la poziția originalului acoperă fața în cadre cu persoană | regula: nu acoperi fața | text urcat sus (top 70–80/1920) doar pe cadrele cu fața |
+| 11 dec | ✅ | v4: Bass Pro Shops, scapă cafeaua, „I NEED THIS!” (Whisper corect) | store hook = cele mai bune (Szasz) | „he SHOUTS loudly… ONLY these three words” + semn real scris corect |
+| 11 dec | ⚠️ | v5: Cabela's 3-2-1 sub prelată | semn „CABELLA'S” greșit, angajata lipsă | data viitoare: descrie semnul literă cu literă (C-A-B-E-L-A-'-S) sau ține semnul în afara cadrului |
 
 ## Costuri (11 dec)
 - master + 2 logo-uri: 21 cr · cutie: 7 cr · video1 v1 (15 s 720p): 105 cr · video2: 105 + 35 (hook ratat) + 35 (final) · video3: 105 → total 11 dec: 418 cr
+
+- 11 dec după-amiază: video4 105 + video5 105 + Topaz 4K (3×14 + 2×14) = 280 cr
