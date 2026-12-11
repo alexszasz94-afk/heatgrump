@@ -9,10 +9,15 @@
 - B „Christmas” (roșu + blăniță albă + pompon alb pe manșetă): job 5f0b0c41-66cf-40fb-b476-40b5961a42ce → product/master-B-craciun.png
 - Descriere fixă pentru prompturi (A): "warm CHESTNUT tan brushed suede upper, thick fluffy CREAM sheepskin-style fleece folding over the top as a plush cuff, raised suede seam front and back, ONE wide chestnut suede hook-and-loop strap around the ankle with a cream fleece edge, thin flexible dark brown rubber sole with paw-print tread"
 
+## Pe câine (11 dec, 2 cr fiecare, master ca image_references)
+- A pe Pomeranian, living cu brad + steag: job aa617695 → product/pe-caine-A-pomeranian.png
+- B pe Bulldog francez, șemineu + cadouri: job f337c5a0 → product/pe-caine-B-frenchie.png
+- Formulare care a mers: "wearing ALL FOUR boots from @Image1 on its four paws, one boot on each paw, the very same boots, not similar ones … Exactly one dog, exactly four boots."
+
 ## Ce merge / ce nu merge
 | Data | ✅/❌ | Ce a fost | Motiv Szasz | Formulare |
 |---|---|---|---|---|
 | 11 dec | ⏳ | design A și B | aștept alegerea | vezi mai sus |
 
 ## Costuri
-- 11 dec: 2 poze master = 4 cr.
+- 11 dec: 2 poze master = 4 cr; 2 poze pe câine = 4 cr. Total 8 cr.
