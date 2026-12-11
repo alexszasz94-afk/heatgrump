@@ -28,3 +28,4 @@
 - 11 dec după-amiază: video4 105 + video5 105 + Topaz 4K (3×14 + 2×14) = 280 cr
 - 11 dec seara: video6 119 cr; video7 35+70+70 = 175 cr
 - video7 Topaz 4K: 14 cr
+- video8: 112 cr + Topaz 4K 14 cr
