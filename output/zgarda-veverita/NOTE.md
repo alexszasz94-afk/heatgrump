@@ -29,12 +29,16 @@
 | 11 dec | ❌ | video1 v1 întreg: veverița urcă în brad / stă în vârful bradului / departe de câine | „animația să aibă sens, să nu se îndepărteze foarte tare de el, accent că fuge după ea” | „darts UP into its lower branches”, „sits on a lower branch” |
 | 11 dec | ⏳ | v2: 3 clipuri a câte 5 s, seara, veverița mereu la 0,4–1 m în fața pieptului | — | blocul „THE SQUIRREL AND WHERE IT IS (most important)” din video1-v2/common.txt |
 
+| 11 dec | 🧪 | TEST: reel-ul competitorului (3,6–10,2 s, fără text, fără sunet) ca video_references + master, Corgi, cameră nouă, 7 s | veverița iese ca la ei (mare, 3D realistă, reflexie, aproape de bot) | „@Video1 is ONLY a reference for… HOW THE GLOWING SQUIRREL LOOKS AND BEHAVES… Do NOT copy the dog breed, the room…” |
+| 11 dec | ⚠️ | același test: pandantivul nu se vede (doar lumină sub bot), morphing 2,2–2,6 s, pată albastră pe podea copiată, mișcările camerei copiate prea fidel | — | de adăugat „the white pendant ball clearly visible on his chest in every shot” |
+
 ## Costuri
 - master: ~2 cr
 - video1 v1 (15 s, 720p): ~105 cr
 - video1 brad refăcut (5 s): ~35 cr
 - TOTAL video1: ~142 cr
 - video1 v2 (3 × 5 s): ~105 cr
+- test video_reference (7 s): ~49 cr
 
 ## Fișiere
 - `montaj/FINAL-video1-brad.mp4` (10,7 s, text identic original, Mariah drop 53,4 s pe tăietura spre brad)
