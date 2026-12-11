@@ -97,3 +97,4 @@ Video 15 s (Seedance 2.5 720p): feae5b51-2152-4760-85cf-4b27ee826196 — muzică
 - Remontaj cu muzică de Crăciun: A Wham · B Bublé · C Mariah (drop pe soluție) · D2 Mariah
 - FINALE (10 dec): final/snowcinch-D2.mp4 (16,4 s, Mariah) · snowcinch-A.mp4 (12,7 s, Wham!) · snowcinch-B.mp4 (13,0 s, Bublé) · snowcinch-C.mp4 (12,3 s, Mariah). Ski 3,8–4 s la toate (original + prelungire).
 - Cost prelungiri: sold 7920,5 → 7577,5 (343 cr pentru 3 prelungiri de 4 s — video_extension se taxează probabil pe tot clipul sursă + 4 s, ~114 cr bucata). LECȚIE: mai ieftin să generăm ski-ul de 4 s din prima (șablonul nou), nu prelungiri.
+- 11 dec — video test „Hold onto the bedpost” (cerut prin sesiunea părinte): latino 678eb379 + cabană A-frame 1e69375c → bb3eb405-7d4a-4645-80c9-df2a0f52990d (15 s, Seedance 2.5 720p, ~105 cr)
