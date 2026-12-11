@@ -1,0 +1,118 @@
+{
+ "keys": [
+  "washington",
+  "lincoln",
+  "roosevelt",
+  "reagan",
+  "golf",
+  "unclesam",
+  "cowboy",
+  "burger"
+ ],
+ "requests": [
+  {
+   "index": 0,
+   "params": {
+    "model": "gpt_image_2",
+    "aspect_ratio": "9:16",
+    "quality": "high",
+    "resolution": "2k",
+    "prompt": "Clean realistic product MASTER photo, shot on iPhone 16 Pro: a set of EXACTLY 4 identical-size glossy ceramic mugs with cream-white handles on the LEFT, stacked in a short black wire mug rack (round base ring, three thin vertical rods, top ring), together forming ONE full-body cartoon caricature figure in raised 3D relief, sliced across the 4 mugs exactly like a stackable character mug set: TOP mug = ONLY the head of George Washington: white powdered colonial wig tied back, stern face, black tricorn hat; 2nd mug = ONLY the neck, collar and shoulders/upper chest: white lace cravat, navy blue colonial coat with buff lapels and gold buttons; 3rd mug = ONLY the lower torso, arms and the two hands: navy coat with buff waistcoat, one hand holding a rolled parchment; BOTTOM mug = ONLY the legs and the feet: buff breeches, white stockings and black buckled shoes. Every line of the clothes continues exactly across the joins, ONE head only. Mug background colour: deep navy blue. Front view, the stack alone in the center on a plain seamless light grey background, soft natural daylight from the left, soft real shadow. ONLY the product: no person, no hands, no decor. Glossy hand-painted ceramic, real relief depth, tack-sharp, no text, no letters, no logo, no watermark."
+   }
+  },
+  {
+   "index": 1,
+   "params": {
+    "model": "gpt_image_2",
+    "aspect_ratio": "9:16",
+    "quality": "high",
+    "resolution": "2k",
+    "prompt": "Clean realistic product MASTER photo, shot on iPhone 16 Pro: a set of EXACTLY 4 identical-size glossy ceramic mugs with cream-white handles on the LEFT, stacked in a short black wire mug rack (round base ring, three thin vertical rods, top ring), together forming ONE full-body cartoon caricature figure in raised 3D relief, sliced across the 4 mugs exactly like a stackable character mug set: TOP mug = ONLY the head of Abraham Lincoln: tall black stovepipe top hat, chin beard without moustache, kind tired face; 2nd mug = ONLY the neck, collar and shoulders/upper chest: white high collar, black bow tie, black frock coat lapels; 3rd mug = ONLY the lower torso, arms and the two hands: long black frock coat with buttons, hands at the sides; BOTTOM mug = ONLY the legs and the feet: black trousers and black boots. Every line of the clothes continues exactly across the joins, ONE head only. Mug background colour: burgundy red. Front view, the stack alone in the center on a plain seamless light grey background, soft natural daylight from the left, soft real shadow. ONLY the product: no person, no hands, no decor. Glossy hand-painted ceramic, real relief depth, tack-sharp, no text, no letters, no logo, no watermark."
+   }
+  },
+  {
+   "index": 2,
+   "params": {
+    "model": "gpt_image_2",
+    "aspect_ratio": "9:16",
+    "quality": "high",
+    "resolution": "2k",
+    "prompt": "Clean realistic product MASTER photo, shot on iPhone 16 Pro: a set of EXACTLY 4 identical-size glossy ceramic mugs with cream-white handles on the LEFT, stacked in a short black wire mug rack (round base ring, three thin vertical rods, top ring), together forming ONE full-body cartoon caricature figure in raised 3D relief, sliced across the 4 mugs exactly like a stackable character mug set: TOP mug = ONLY the head of Theodore Roosevelt: round wire glasses, big bushy moustache, wide grin, tan slouch campaign hat; 2nd mug = ONLY the neck, collar and shoulders/upper chest: khaki Rough Rider uniform collar, blue neckerchief; 3rd mug = ONLY the lower torso, arms and the two hands: khaki uniform tunic with belt and pockets, hands at the sides; BOTTOM mug = ONLY the legs and the feet: khaki riding breeches and tall brown leather boots. Every line of the clothes continues exactly across the joins, ONE head only. Mug background colour: forest green. Front view, the stack alone in the center on a plain seamless light grey background, soft natural daylight from the left, soft real shadow. ONLY the product: no person, no hands, no decor. Glossy hand-painted ceramic, real relief depth, tack-sharp, no text, no letters, no logo, no watermark."
+   }
+  },
+  {
+   "index": 3,
+   "params": {
+    "model": "gpt_image_2",
+    "aspect_ratio": "9:16",
+    "quality": "high",
+    "resolution": "2k",
+    "prompt": "Clean realistic product MASTER photo, shot on iPhone 16 Pro: a set of EXACTLY 4 identical-size glossy ceramic mugs with cream-white handles on the LEFT, stacked in a short black wire mug rack (round base ring, three thin vertical rods, top ring), together forming ONE full-body cartoon caricature figure in raised 3D relief, sliced across the 4 mugs exactly like a stackable character mug set: TOP mug = ONLY the head of Ronald Reagan: dark brown pompadour hair, warm smile, rosy cheeks; 2nd mug = ONLY the neck, collar and shoulders/upper chest: white shirt collar, red-and-navy striped tie knot, dark navy suit lapels with a small flag pin; 3rd mug = ONLY the lower torso, arms and the two hands: navy suit jacket, a small jar of colourful jelly beans in one hand; BOTTOM mug = ONLY the legs and the feet: navy trousers and polished cowboy boots. Every line of the clothes continues exactly across the joins, ONE head only. Mug background colour: sky blue. Front view, the stack alone in the center on a plain seamless light grey background, soft natural daylight from the left, soft real shadow. ONLY the product: no person, no hands, no decor. Glossy hand-painted ceramic, real relief depth, tack-sharp, no text, no letters, no logo, no watermark."
+   }
+  },
+  {
+   "index": 4,
+   "params": {
+    "model": "gpt_image_2",
+    "aspect_ratio": "9:16",
+    "quality": "high",
+    "resolution": "2k",
+    "prompt": "The reference image shows the original Santa set: keep the SAME caricature face, the SAME mug shape, handles, rack and slicing style. Clean realistic product MASTER photo, shot on iPhone 16 Pro: a set of EXACTLY 4 identical-size glossy ceramic mugs with cream-white handles on the LEFT, stacked in a short black wire mug rack (round base ring, three thin vertical rods, top ring), together forming ONE full-body cartoon caricature figure in raised 3D relief, sliced across the 4 mugs exactly like a stackable character mug set: TOP mug = ONLY the head of the same blond-swoop caricature president as on the Santa set, wearing a plain white golf cap with no text; 2nd mug = ONLY the neck, collar and shoulders/upper chest: white golf polo collar; 3rd mug = ONLY the lower torso, arms and the two hands: white golf polo shirt, one hand holding a golf club, a white golf glove; BOTTOM mug = ONLY the legs and the feet: navy golf trousers and white golf shoes. Every line of the clothes continues exactly across the joins, ONE head only. Mug background colour: grass green. Front view, the stack alone in the center on a plain seamless light grey background, soft natural daylight from the left, soft real shadow. ONLY the product: no person, no hands, no decor. Glossy hand-painted ceramic, real relief depth, tack-sharp, no text, no letters, no logo, no watermark.",
+    "medias": [
+     {
+      "role": "image",
+      "value": "eb097779-2a60-4363-adb2-223e680d2325"
+     }
+    ]
+   }
+  },
+  {
+   "index": 5,
+   "params": {
+    "model": "gpt_image_2",
+    "aspect_ratio": "9:16",
+    "quality": "high",
+    "resolution": "2k",
+    "prompt": "The reference image shows the original Santa set: keep the SAME caricature face, the SAME mug shape, handles, rack and slicing style. Clean realistic product MASTER photo, shot on iPhone 16 Pro: a set of EXACTLY 4 identical-size glossy ceramic mugs with cream-white handles on the LEFT, stacked in a short black wire mug rack (round base ring, three thin vertical rods, top ring), together forming ONE full-body cartoon caricature figure in raised 3D relief, sliced across the 4 mugs exactly like a stackable character mug set: TOP mug = ONLY the head of the same blond-swoop caricature president dressed as Uncle Sam: tall white top hat with a blue star band and red-white stripes; 2nd mug = ONLY the neck, collar and shoulders/upper chest: white collar, red bow tie, blue tailcoat lapels with white stars; 3rd mug = ONLY the lower torso, arms and the two hands: blue tailcoat, red-and-white striped waistcoat, one hand pointing forward; BOTTOM mug = ONLY the legs and the feet: red-and-white striped trousers and black shoes. Every line of the clothes continues exactly across the joins, ONE head only. Mug background colour: white. Front view, the stack alone in the center on a plain seamless light grey background, soft natural daylight from the left, soft real shadow. ONLY the product: no person, no hands, no decor. Glossy hand-painted ceramic, real relief depth, tack-sharp, no text, no letters, no logo, no watermark.",
+    "medias": [
+     {
+      "role": "image",
+      "value": "eb097779-2a60-4363-adb2-223e680d2325"
+     }
+    ]
+   }
+  },
+  {
+   "index": 6,
+   "params": {
+    "model": "gpt_image_2",
+    "aspect_ratio": "9:16",
+    "quality": "high",
+    "resolution": "2k",
+    "prompt": "The reference image shows the original Santa set: keep the SAME caricature face, the SAME mug shape, handles, rack and slicing style. Clean realistic product MASTER photo, shot on iPhone 16 Pro: a set of EXACTLY 4 identical-size glossy ceramic mugs with cream-white handles on the LEFT, stacked in a short black wire mug rack (round base ring, three thin vertical rods, top ring), together forming ONE full-body cartoon caricature figure in raised 3D relief, sliced across the 4 mugs exactly like a stackable character mug set: TOP mug = ONLY the head of the same blond-swoop caricature president as a cowboy: tan cowboy hat; 2nd mug = ONLY the neck, collar and shoulders/upper chest: red bandana around the neck, denim shirt collar; 3rd mug = ONLY the lower torso, arms and the two hands: denim western shirt, big silver belt buckle with no text, thumbs in the belt; BOTTOM mug = ONLY the legs and the feet: blue jeans and brown cowboy boots with spurs. Every line of the clothes continues exactly across the joins, ONE head only. Mug background colour: desert orange-tan. Front view, the stack alone in the center on a plain seamless light grey background, soft natural daylight from the left, soft real shadow. ONLY the product: no person, no hands, no decor. Glossy hand-painted ceramic, real relief depth, tack-sharp, no text, no letters, no logo, no watermark.",
+    "medias": [
+     {
+      "role": "image",
+      "value": "eb097779-2a60-4363-adb2-223e680d2325"
+     }
+    ]
+   }
+  },
+  {
+   "index": 7,
+   "params": {
+    "model": "gpt_image_2",
+    "aspect_ratio": "9:16",
+    "quality": "high",
+    "resolution": "2k",
+    "prompt": "The reference image shows the original Santa set: keep the SAME caricature face, the SAME mug shape, handles, rack and slicing style. Clean realistic product MASTER photo, shot on iPhone 16 Pro: a set of EXACTLY 4 identical-size glossy ceramic mugs with cream-white handles on the LEFT, stacked in a short black wire mug rack (round base ring, three thin vertical rods, top ring), together forming ONE full-body cartoon caricature figure in raised 3D relief, sliced across the 4 mugs exactly like a stackable character mug set: TOP mug = ONLY the head of the same blond-swoop caricature president, happy, eyes closed; 2nd mug = ONLY the neck, collar and shoulders/upper chest: white shirt collar, long red tie knot, navy suit lapels with a small flag pin; 3rd mug = ONLY the lower torso, arms and the two hands: navy suit, one hand holding a big cheeseburger, the other a small carton of fries with no text; BOTTOM mug = ONLY the legs and the feet: navy trousers and black shoes. Every line of the clothes continues exactly across the joins, ONE head only. Mug background colour: bright yellow. Front view, the stack alone in the center on a plain seamless light grey background, soft natural daylight from the left, soft real shadow. ONLY the product: no person, no hands, no decor. Glossy hand-painted ceramic, real relief depth, tack-sharp, no text, no letters, no logo, no watermark.",
+    "medias": [
+     {
+      "role": "image",
+      "value": "eb097779-2a60-4363-adb2-223e680d2325"
+     }
+    ]
+   }
+  }
+ ]
+}
