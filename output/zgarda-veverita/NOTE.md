@@ -32,6 +32,10 @@
 | 11 dec | 🧪 | TEST: reel-ul competitorului (3,6–10,2 s, fără text, fără sunet) ca video_references + master, Corgi, cameră nouă, 7 s | veverița iese ca la ei (mare, 3D realistă, reflexie, aproape de bot) | „@Video1 is ONLY a reference for… HOW THE GLOWING SQUIRREL LOOKS AND BEHAVES… Do NOT copy the dog breed, the room…” |
 | 11 dec | ⚠️ | același test: pandantivul nu se vede (doar lumină sub bot), morphing 2,2–2,6 s, pată albastră pe podea copiată, mișcările camerei copiate prea fidel | — | de adăugat „the white pendant ball clearly visible on his chest in every shot” |
 
+| 11 dec | ❌ | video2 clip A cu referința competitorului pe 5 s | a copiat câinele lor (Jack Russell în loc de Corgi) | — |
+| 11 dec | ⚠️ | video2 din 4 clipuri separate | parchetul și camera se schimbă între clipuri; veverița fără referință iese „fantomă” albă | — |
+| 11 dec | ✅ | **video2 DINTR-O BUCATĂ, 12 s, 5 planuri, referința competitorului (fără text, fără sunet) + master** | același Corgi și aceeași cameră peste tot, pandantivul perfect în prim-plan, veverița realistă lângă bot, bradul cade, voci exacte (Whisper) | `video2-corgi/` prompt job e40dfbf1 + blocurile THE PENDANT / THE SQUIRREL AND WHERE IT IS |
+
 ## Costuri
 - master: ~2 cr
 - video1 v1 (15 s, 720p): ~105 cr
@@ -39,6 +43,8 @@
 - TOTAL video1: ~142 cr
 - video1 v2 (3 × 5 s): ~105 cr
 - test video_reference (7 s): ~49 cr
+- video2 Corgi: 4 clipuri × 35 + A refăcut 35 + dintr-o bucată 12 s 84 = ~259 cr
+- TOTAL produs: ~555 cr
 
 ## Fișiere
 - `montaj/FINAL-video1-brad.mp4` (10,7 s, text identic original, Mariah drop 53,4 s pe tăietura spre brad)
