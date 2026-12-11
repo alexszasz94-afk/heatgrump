@@ -17,6 +17,7 @@
 | 11 dec | ⚠️ | textul la poziția originalului acoperă fața în cadre cu persoană | regula: nu acoperi fața | text urcat sus (top 70–80/1920) doar pe cadrele cu fața |
 | 11 dec | ✅ | v4: Bass Pro Shops, scapă cafeaua, „I NEED THIS!” (Whisper corect) | store hook = cele mai bune (Szasz) | „he SHOUTS loudly… ONLY these three words” + semn real scris corect |
 | 11 dec | ⚠️ | v5: Cabela's 3-2-1 sub prelată | semn „CABELLA'S” greșit, angajata lipsă | data viitoare: descrie semnul literă cu literă (C-A-B-E-L-A-'-S) sau ține semnul în afara cadrului |
+| 11 dec | ❌ | v1–v5 ca serie: prea scurte (~10 s), prea puțin product showcase | „trebuie mai bune, concepte mai bune, focusat pe product showcase, să nu se termine așa repede” | de acum: hook despre produs + 15–20 s de showcase (unboxing, montare, ambele moduri, mărimi de pahar), final ~20–25 s |
 
 ## Costuri (11 dec)
 - master + 2 logo-uri: 21 cr · cutie: 7 cr · video1 v1 (15 s 720p): 105 cr · video2: 105 + 35 (hook ratat) + 35 (final) · video3: 105 → total 11 dec: 418 cr
