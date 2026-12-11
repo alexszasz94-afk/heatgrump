@@ -1,0 +1,8 @@
+cont Higgsfield user_3KruLczXEaDdxXMPN7yM90lxNjF
+ales de Szasz: b-roll 01 broll-negru, 09 s3-gri-fata25, 03 broll-visiniu
+TEST 1: b-roll 03 broll-visiniu (bruneta, pijama smarald, camera verde)
+  fata d7eb793a-7983-4c7c-a19b-a3398e34f43f ; camera 602f609c-0f58-4c11-975b-8cab561cbb8a ; master visiniu 3a62170d-0dd2-4599-b551-c9d8d1f3c7dd
+  hook cadou 5s seedance 047853f1-85e9-4887-88ca-93c57c097d2e (35 cr)
+  text: "He asked what I wanted for Christmas… so I sent him a screenshot 😳"
+01 negru: fata 7d669ce3-41fe-470a-929a-7a358cab7f8b camera 3c8e178b-0ada-4e7b-ba5c-61a279854378 ; hook 5 geci negre ef77005f-dea2-4c0d-96e3-6cc1b150058b
+09 gri: fata 24511005-90e5-42a1-a199-54587b28e082 camera d8303611-3a01-4605-af9e-ba4747d1aae0 ; hook viscol cabana 9f5e8f6a-c0eb-48bb-9589-bd65f5c5aed3
