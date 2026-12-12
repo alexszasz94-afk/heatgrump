@@ -36,3 +36,5 @@
 - Fizica: fumul trebuie legat de sursă („only from the red tip, never floating where the toy is not in frame”).
 - Mâini: în planul 3 am scris ce face fiecare mână → a ieșit corect. Păstrez.
 - Testele noi de concept: întâi la 480p (regula 12 dec).
+
+- 12 dec (decizia finală Szasz): videouri cu **Wan 3.0 Prime 480p** (wan3_0_prime, 9:16, audio, enable_thinking true, doar image_references) ≈ 1,25 cr/s. Înlocuiește Happy Wan.
