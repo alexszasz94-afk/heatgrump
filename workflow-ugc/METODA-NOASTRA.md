@@ -9,10 +9,10 @@ Se citește ÎNAINTE de orice generare, în orice chat de produs. Completează `
 - Folder: `output/<produs>/` cu `product/`, `video1/`, `video2/`…, `NOTE.md` (Ce merge / ce nu merge — citit înainte de fiecare prompt nou).
 
 ## 2. Generarea video
-- **MODEL NOU (12 dec 2026, Szasz): Happy Wan** — `model: "happy_wan"`, `mode: "generate"`, **720p**, `aspect_ratio: "9:16"`, `generate_audio: true`, durată 2–45 s. Cost ≈ 2 cr/s la 720p (10 s = 20 cr), față de 7 cr/s la Seedance. `happy_wan_prime` (≈ 3 cr/s) doar dacă Happy Wan simplu iese slab pe un plan anume. Seedance 2.5 NU se mai folosește pentru videouri noi.
-- Happy Wan are și `mode: "video_edit"` (repari o bucată dintr-un video: o singură `video_references`) și `video_extend` (continui un clip).
-- **TOT ce dai e DOAR `image_references`** (poza master, fișa; max 50). **NICIODATĂ `start_image` / `end_image`** (la Happy Wan nici nu se pot combina cu referințe). Acțiunea vine din prompt.
-- Testele noi de prompt/concept: întâi la 480p, apoi 720p pentru varianta bună.
+- **MODEL VIDEO (12 dec 2026, Szasz — ultima decizie): Wan 3.0 Prime la 480p, cât mai ieftin.** `model: "wan3_0_prime"`, **`resolution: "480p"`**, `aspect_ratio: "9:16"`, `generate_audio: true`, **`enable_thinking: true`** (respectă mai bine promptul, același preț), durată 2–30 s. Cost ≈ **1,25 cr/s** (10 s = 12,5 cr; la 720p ar fi 27,5 cr — nu se folosește). Fără upscale, fără 720p/1080p dacă Szasz nu cere explicit.
+- Happy Wan și Seedance 2.5 NU se mai folosesc pentru videouri noi.
+- Referințe: **DOAR `image_references`** (poza master, fișa; max 10) și, unde rețeta produsului o cere, `video_references` (max 5). **NICIODATĂ `start_image` / `end_image`** (la Wan 3.0 nici nu se pot combina cu referințele). Acțiunea vine din prompt.
+- Ieftin înseamnă și: un singur clip pe concept, fără variante în plus; refaci doar planul greșit (4–5 s), nu tot videoul; promptul verificat bine ÎNAINTE (§2b), ca să nu plătești de două ori.
 
 ## 2b. Cum scriem prompturile (12 dec — „fii atent la fiecare detaliu”)
 Promptul e jumătate din calitate. Înainte să trimiți, scrie-l complet în `videoN/prompt.txt` și verifică-l punct cu punct:

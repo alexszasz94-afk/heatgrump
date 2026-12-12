@@ -4,7 +4,7 @@ Ajuți utilizatorul să facă două lucruri:
 - să „sară” pe produse care au mers deja, cu o variantă proprie (altă nișă, alt design);
 - să facă pentru ele video-uri realiste (reels, TikTok) cu AI.
 
-Uneltele: conectorul Higgsfield (GPT Image 2.6 pentru imagini, Happy Wan pentru video (din 12 dec; Seedance 2.5 doar istoric)), plus ffmpeg și yt-dlp pentru analiză și montaj. Vorbește cu utilizatorul în limba lui.
+Uneltele: conectorul Higgsfield (GPT Image 2.6 pentru imagini, Wan 3.0 Prime 480p pentru video (din 12 dec; Happy Wan/Seedance doar istoric)), plus ffmpeg și yt-dlp pentru analiză și montaj. Vorbește cu utilizatorul în limba lui.
 
 ## Înainte de orice
 **PRIMUL: `METODA-NOASTRA.md`** (regulile lui Szasz din 10 dec; au prioritate peste ce scrie mai jos: doar image_references, generare directă cu costul spus, text identic cu reel-ul, camere fără blur/grain).
@@ -29,7 +29,7 @@ Dacă există `NOTE.md` în folderul produsului, citește-l înainte de fiecare 
    - Ce propui tu, întrebi întâi.
    - Dacă ideile noi sunt respinse, revii la formatele dovedite.
 3. **Poza master a produsului** e doar produsul, pe fundal simplu. E singura referință de imagine din toate video-urile. Designul îl descrii la fel în fiecare prompt.
-4. **Rețeta video:** un clip Happy Wan descris în text, cu planuri și timpi.
+4. **Rețeta video:** un clip Wan 3.0 Prime (480p) descris în text, cu planuri și timpi.
    - Oamenii îi descrii doar în text.
    - Momentele-cheie le faci separat, câte 4 s.
    - Un plan respins îl refaci separat.
@@ -56,9 +56,9 @@ Dacă există `NOTE.md` în folderul produsului, citește-l înainte de fiecare 
   2. curl PUT pe `upload_url`, cu headerele `Content-Type` și `If-None-Match: *`;
   3. `media_confirm`.
   ID-urile vechi pot da 404: le urci din nou.
-- **Happy Wan (model video din 12 dec):** `generate_video` cu `model: happy_wan`, `mode: generate`, `medias: [{role: image_references, value: <id>}]`. În prompt îi spui @Image1. Folosești `resolution` 720p, `aspect_ratio` 9:16, `generate_audio` true. Promptul îl scrii după `METODA-NOASTRA.md` §2b (fiecare detaliu).
-  - Costă ≈ 2 cr/s la 720p: 5 s = 10, 10 s = 20, 15 s = 30. `happy_wan_prime` ≈ 3 cr/s.
-  - (Seedance 2.5, 7 cr/s, nu se mai folosește pentru videouri noi.)
+- **Wan 3.0 Prime (model video din 12 dec, ultima decizie):** `generate_video` cu `model: wan3_0_prime`, `medias: [{role: image_references, value: <id>}]`. În prompt îi spui @Image1. Folosești `resolution` **480p**, `aspect_ratio` 9:16, `generate_audio` true, `enable_thinking` true. Promptul îl scrii după `METODA-NOASTRA.md` §2b (fiecare detaliu).
+  - Costă ≈ 1,25 cr/s la 480p: 5 s = 6,25, 10 s = 12,5, 15 s = 18,75.
+  - (Happy Wan și Seedance 2.5 nu se mai folosesc pentru videouri noi.)
 - **GPT Image 2.6:** 2K, calitate high, ~2 cr. Verifici prețul cu `estimate_image_cost`.
 - **Upscale final:** `upscale_video`, ByteDance 4K, 60 fps, preset aigc, ~1,5 cr/s. Pentru un montaj editat, urci întâi video-ul.
 - **Așteptarea:** un job video durează ~3–5 min. Folosești `jobs_wait`.

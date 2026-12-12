@@ -83,7 +83,7 @@ Nu e nimic de instalat local; `setup-cloud.sh` a rulat deja (ffmpeg, yt-dlp). To
 Pentru `video nou <link>` și `lot zilnic` citește `heatgrump-studio/CLAUDE.md` (rotație seturi, hook copiat cu Kling 4.0, clipuri fixe, montaj automat, plan 175/săptămână în `heatgrump-studio/PLAN-175.md`). Ce lipsește: `heatgrump-studio/KIT-NOTES.md`.
 
 ## Workflow UGC (10 dec 2026) — kitul folosit de acum
-Pentru videouri de produs citește `workflow-ugc/CLAUDE.md` + `workflow-ugc/reguli/`. Video MEREU cu `happy_wan` (mode generate) 720p (regula 12 dec, înlocuiește Seedance), prompturi scrise detaliu cu detaliu (`workflow-ugc/METODA-NOASTRA.md` §2b); mereu personaj nou + fundal nou, foarte realist. Claude propune mereu idei de videouri și le generează direct, fără să aștepte „da”; spune costul în mesaj și totalul după lot.
+Pentru videouri de produs citește `workflow-ugc/CLAUDE.md` + `workflow-ugc/reguli/`. Video MEREU cu `wan3_0_prime` la 480p, enable_thinking true (regula 12 dec, cât mai ieftin; înlocuiește Happy Wan și Seedance), prompturi scrise detaliu cu detaliu (`workflow-ugc/METODA-NOASTRA.md` §2b); mereu personaj nou + fundal nou, foarte realist. Claude propune mereu idei de videouri și le generează direct, fără să aștepte „da”; spune costul în mesaj și totalul după lot.
 
 ## Metoda noastră UGC (10 dec 2026, Szasz) — OBLIGATORIU la orice produs nou
 Citește întâi `workflow-ugc/METODA-NOASTRA.md`, apoi `workflow-ugc/CLAUDE.md` + `workflow-ugc/reguli/`. Orice chat de produs nou se pornește cu textul din `workflow-ugc/PROMPT-CHAT-PRODUS-NOU.md`. Exemplu complet: `output/ugc-trump-reel/`.
