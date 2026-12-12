@@ -46,3 +46,11 @@
 | 12 dec | ✅ | text coborât pe piept când e prim-plan pe față | | montaj/text_top_low.png |
 - Fișiere: video3/FINAL-bunica-seedance.mp4, video4/FINAL-curier-seedance.mp4. Script montaj: montaj/monteaza.py.
 - Total lot Seedance: 90 cr. Total produs până acum: 171 cr.
+
+## 12 dec — video5 masa de Crăciun (ideea lui Szasz + scaunul gol, Seedance 2.5 480p)
+| 12 dec | ✅ | câinele sare pe scaunul gol de lângă bunic, stă ca invitat | | „hops onto the EMPTY chair right next to grandpa… sits upright like a dinner guest” + „NEVER on the table” |
+| 12 dec | ❌ | câinele „struts past behind grandpa's chair” | a mers pe masă, uriaș | nu mai scrie „behind the chair” fără „on the floor” |
+| 12 dec | ✅ | fumul s-a văzut la masă (seara, lumânări) | | fumul iese mai bine seara, pe fundal închis |
+| 12 dec | ❌ | Seedance schimbă replica lungă | „never been in a bowl” | replica luată din alt clip la montaj; data viitoare replică scurtă |
+| 12 dec | ❌ | „from above … toy across its front paws” | jucăria a ieșit pe capul câinelui | de evitat cadrul de sus cu câini mari |
+- Cost video5: 90 cr. Total produs: 261 cr.

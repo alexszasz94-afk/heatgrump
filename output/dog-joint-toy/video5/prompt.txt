@@ -1,0 +1,11 @@
+# Seedance 2.5 omni_reference 480p 9:16 10 s, audio, bitrate high; image_references = master RAW f032dd63
+# Clip A = job 943f0866 (hook masă) | Clip B = job bfbd1cf4 (showcase)
+## CLIP A
+SHOTS: 1) 0-3.5 s masa întreagă din capătul mesei, bunicul cu paharul ridicat: "...and NOBODY in this family has ever touched that stuff." 2) 3.5-6.5 s mai aproape pe bunic: pit bull albastru-gri cu lanț gros de aur (costum) + jucăria în gură + fum trece agale prin spatele scaunului, de la stânga la dreapta; ceilalți îl urmăresc cu privirea, înghețați. 3) 6.5-10 s toată masa: 1 s tăcere, bunicul se întoarce, apoi toți râd (adolescentul își acoperă fața, mama se sprijină de tata, bunica cu șervețelul, bunicul clatină din cap și râde).
+FAMILIA: bunic ~75 flanel roșu-negru, mustață albă, ochelari; bunica ~72 pulover verde; mama ~45 pulover crem, coadă; tata ~48 quarter-zip bleumarin; adolescent ~16 hanorac gri.
+PLACE: sufragerie americană seara, masă de lemn închis, lambriu alb, vitrină cu steag mic, brad prin ușă. LIGHT: candelabru + 2 lumânări + brad.
++ blocurile THE PRODUCT / THE SMOKE / CAMERA (headroom) / REALISM / FORBIDDEN din prompts/common_v2.txt (adaptate: ONE toy and ONE dog).
+SOUND: NO MUSIC; doar bunicul 0.5-3.2 s; râs de la 7.5 s; gheare + clinchet lanț, tacâmuri; foc în șemineu.
+## CLIP B (showcase)
+1) 0-2.5 s mâna (bărbat, inel argint, manșetă bleumarin) ține jucăria orizontal în fața bradului, o rotește: RAW, corp, paiete; fum. 2) 2.5-5 s prim-plan: degetul mare strânge mijlocul → scârțâit, plușul revine. 3) 5-7.5 s sub masă, între picioarele scaunelor: pit bull-ul culcat o roade, lanțul pe podea. 4) 7.5-10 s de sus: câinele cu limba afară, lanțul, jucăria pe labe cu RAW drept (never mirrored); fum.
+SOUND: fără voce; un scârțâit la 3.5 s; mestecat; clinchet lanț; gâfâit; familie râzând departe.
