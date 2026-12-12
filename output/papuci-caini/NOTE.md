@@ -32,5 +32,5 @@
 ## Costuri
 - 11 dec: 2 poze master = 4 cr; 2 poze pe câine = 4 cr. Varianta C 2+2 cr, D 2+2 cr. Total 16 cr.
 
-## Regulă 12 dec
-- Video de acum cu Happy Wan (happy_wan, generate, 720p, 9:16, audio, doar image_references), ~2 cr/s; teste noi la 480p. Prompt complet în videoN/prompt.txt, verificat punct cu punct (METODA §2b).
+## Regulă 12 dec (finală)
+- Video de acum cu Wan 3.0 Prime (wan3_0_prime, 480p, 9:16, generate_audio, enable_thinking, doar image_references), ~1,25 cr/s (10 s = 12,5 cr). Fără 720p/upscale dacă Szasz nu cere. Un clip pe concept, refaci doar planul greșit. Prompt complet în videoN/prompt.txt, verificat punct cu punct (METODA §2b).
