@@ -28,6 +28,7 @@
 | 12 dec | ✅ (test) | video5 variantă familie mare care râde, text SUS (15b673ee) | Szasz: „mai mulți din familie, să râdă, text mai sus” | „TOP FIFTH of the frame shows only the wall… no faces there” + listă cu fiecare persoană și ce face când râde |
 | 12 dec | ✅ (test) | video6 săritură + tumbă reale, logică strictă (cd1acf34) | Szasz: „să sară și să se dea peste cap, grijă la logică” | „SHOTS (strict cause and effect, one action at a time)” + beep → mișcare, „only AFTER it lands the whole family bursts out laughing” |
 | 12 dec | ✅ (test) | video7 = video6 cu „Come on, it can't even do anything.” + săritură urmată imediat de tumbă (b043ad05) | Szasz: „să sară și să dea o tumbă, mai șocant”; video4 „era tare rău” | „WITHOUT stopping, straight out of the landing… one fast combo” + „Grandpa's jaw drops” |
+| 12 dec | ✅ (test) | video8 hook stil video4 (tumba prima acțiune) + showcase prin casă (merge, laba, vorbește robotic, dansează) | Szasz: „în stilul video 4, tumba direct, ei râd, apoi showcase” | dans: motion_dance.mp4 ca video_references; „voice comes from a small speaker… no mouth, only the blue smile pulses” |
 
 ## Lecții
 - Seedance: video_references trebuie să aibă 2–30 s (săritura de 1,65 s a fost prelungită cu ultimul cadru, tpad).
