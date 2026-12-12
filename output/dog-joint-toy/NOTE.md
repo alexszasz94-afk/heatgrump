@@ -38,3 +38,11 @@
 - Testele noi de concept: întâi la 480p (regula 12 dec).
 
 - 12 dec (decizia finală Szasz): videouri cu **Wan 3.0 Prime 480p** (wan3_0_prime, 9:16, audio, enable_thinking true, doar image_references) ≈ 1,25 cr/s. Înlocuiește Happy Wan.
+
+## 12 dec — refacere pe Seedance 2.5 480p (cerut de Szasz: „refă ideile mai bine cu seedance 2.5 480p”)
+| 12 dec | ✅ | Seedance 2.5 480p (45 cr/15 s): mult mai realist decât Happy Wan, curierul om obișnuit | | „an ordinary, slightly overweight American guy with a tired face” |
+| 12 dec | ❌ | fum „clearly visible thin ribbon … ONLY from the red sequin tip” | nici Seedance, nici Happy Wan nu-l fac | de încercat: plan separat 4 s cu fumul + jucăria în prim-plan |
+| 12 dec | ⚠️ | Seedance a adăugat „What's that?” după replică | — | tăiat la montaj; „says ONLY these words” nu e suficient |
+| 12 dec | ✅ | text coborât pe piept când e prim-plan pe față | | montaj/text_top_low.png |
+- Fișiere: video3/FINAL-bunica-seedance.mp4, video4/FINAL-curier-seedance.mp4. Script montaj: montaj/monteaza.py.
+- Total lot Seedance: 90 cr. Total produs până acum: 171 cr.
