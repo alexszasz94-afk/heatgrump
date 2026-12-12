@@ -52,3 +52,8 @@
 
 ## Fișiere
 - `montaj/FINAL-video1-brad.mp4` (10,7 s, text identic original, Mariah drop 53,4 s pe tăietura spre brad)
+
+## Regula 12 dec (Szasz, prin chatul master)
+- De acum videourile noi pentru produsul ăsta: **Happy Wan** (`happy_wan`, mode generate, 720p, 9:16, generate_audio true, doar image_references, ≈2 cr/s; teste noi întâi la 480p). Seedance 2.5 nu se mai folosește.
+- Prompt complet în `videoN/prompt.txt`, verificat punct cu punct (METODA §2b); după generare notez aici ce a lipsit.
+- De testat: dacă Happy Wan redă veverița la fel de bine fără referința video a competitorului (la Seedance referința video a făcut diferența).
