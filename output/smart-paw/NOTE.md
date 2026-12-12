@@ -25,8 +25,10 @@
 | 12 dec | ✅ (test) | video1 montat fără momentul „pipi”: text „Grandpa wasn't ready for / the new family member 😭🎄” | | Wham Last Christmas |
 
 | 12 dec | ✅ (test) | video4 tumbă reală, Seedance 2.5 omni 480p cu clipul furnizorului (00:30) ca video_references (58e37194) | | „@Video1 shows ONLY how this toy really moves… ignore its pink lights, dark stage” + „body VERTICAL, balancing upside down on its two front legs like a handstand” |
+| 12 dec | ✅ (test) | video5 variantă familie mare care râde, text SUS (15b673ee) | Szasz: „mai mulți din familie, să râdă, text mai sus” | „TOP FIFTH of the frame shows only the wall… no faces there” + listă cu fiecare persoană și ce face când râde |
 
 ## Lecții
+- Text sus: cere în prompt ca partea de sus a cadrului să fie doar perete/tavan, fețele la mijloc.
 - Mișcările reale ies corect cu Seedance + fragment din clipul furnizorului (decupat fără textul chinezesc) ca video_references.
 - Produsul real face „pipi” ridicând piciorul din spate ÎN SUS ȘI ÎNAPOI (nu lateral) — scrie așa în prompt.
 - Steagul SUA cerut ca obiect mic (magnet, steag în cană) nu se vede la 480p: de cerut mai mare / mai aproape de cameră.
