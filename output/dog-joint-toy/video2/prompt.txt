@@ -1,0 +1,2 @@
+# Happy Wan, generate, 720p, 9:16, 15 s, audio; image_references = master RAW (job f032dd63). Job 4112ba08.
+Aceeași structură ca video1/prompt.txt: 5 planuri (ușa deschisă, curier cu cutie, bulldog francez brindle se așază cu jucăria → prim-plan curier „Bro... is he okay?” → scârțâit + curierul râde ghemuit → câinele o roade pe covor lângă brad → de sus, RAW spre cameră). PLACE: verandă americană cu coroniță, steag pe stâlp, zăpadă. Blocurile din prompts/common.txt.

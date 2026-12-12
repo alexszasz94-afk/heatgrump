@@ -1,0 +1,15 @@
+# Happy Wan, generate, 720p, 9:16, 15 s, audio; image_references = master RAW (job f032dd63). Job 5701c72a.
+@Image1 is THE PRODUCT, a plush squeaky dog toy shaped like a big rolled cone. A real, funny vertical 9:16 TikTok video filmed on an iPhone by the grandson in a real American family living room in December, 15 seconds, exactly FIVE handheld shots with hard cuts. Real people, a real dog, genuine phone footage, never AI, CGI, a render or an advert.
+
+SHOT 1, 0.0-2.5 s, phone held LOW at floor level in the hallway: a young golden retriever trots proudly straight toward the lens, head high, tail wagging, carrying THE PRODUCT crosswise in its mouth, gripped by the middle, red sequin tip on one side, RAW filter tip on the other. The faint wisp of smoke curls from the red tip and trails behind as it walks.
+
+SHOT 2, 2.5-6.0 s, hard cut, medium shot from beside the couch at seated height: GRANDMA, about 72, ordinary American grandmother, short curly silver hair, reading glasses, a red cardigan over a cream turtleneck, sits on the beige couch holding a white coffee mug. The retriever walks in and gently drops THE PRODUCT on the rug right at her slippers, sits and looks up at her, proud. The faint wisp of smoke still curls from the red tip. Grandma looks down, freezes with the mug halfway to her mouth, slowly lowers her reading glasses with one finger, stares at the toy, then turns her head to the person filming with a flat, stunned, deadpan face and says: "Who gave him THAT?" A real, understated reaction, mouth natural, not a cartoon gasp.
+
+SHOT 3, 6.0-9.0 s, hard cut, close shot at her lap: grandma picks THE PRODUCT up with both hands and squeezes the middle, it gives a loud squeak and the plush squishes softly; she flinches, then bursts into real laughter, shoulders shaking, eyes squinting, one hand over her mouth. No smoke in this shot.
+
+SHOT 4, 9.0-12.0 s, hard cut, phone low on the floor at the dog's eye level, side angle: the retriever lies on the rug in front of the Christmas tree chewing THE PRODUCT held between both front paws, the plush bending and squishing, tail thumping. No smoke.
+
+SHOT 5, 12.0-15.0 s, hard cut, phone held above looking straight down: the retriever lies on the oak floor looking up into the lens, mouth open, tongue out, happy, with THE PRODUCT lying between its front paws, the RAW filter tip facing the camera and readable. It stays still and happy. No smoke.
+
+[+ blocurile THE PRODUCT / THE SMOKE / PLACE / LIGHT / REALISM din prompts/common.txt, apoi:]
+SOUND: ABSOLUTELY NO MUSIC. VOICE: grandma says ONLY these words, at 4.5 s: "Who gave him THAT?", then at 7.0 s real laughter; nobody else speaks. ACTION SOUNDS: dog paws clicking on the wood floor, the toy dropping softly on the rug, one loud rubber squeak at 6.5 s, chewing and squeaking in shot 4. BACKGROUND: quiet living room tone.

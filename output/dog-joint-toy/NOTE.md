@@ -29,3 +29,10 @@
 - Text: montaj/text_top.png (txt_ig_classic.py, top 306, pitch 66, lățime 812) + montaj/text_linkinbio.png (top 1516, lățime 495) — aliniate peste reel-ul original.
 
 ## Total lot 12 dec: 81 cr (3 imagini × 7 + 2 videouri × 30)
+
+## Verificare punct cu punct (§2b, 12 dec) — ce a lipsit din prompturile video1/video2
+- Interdicții: lipseau explicit „no other brand logos, no extra fingers, no blur/grain”. Le adaug de acum.
+- Oamenii: la curier n-am scris „ordinary, not a model” → a ieșit prea frumos. De acum scriu și corpul și imperfecțiunile.
+- Fizica: fumul trebuie legat de sursă („only from the red tip, never floating where the toy is not in frame”).
+- Mâini: în planul 3 am scris ce face fiecare mână → a ieșit corect. Păstrez.
+- Testele noi de concept: întâi la 480p (regula 12 dec).
