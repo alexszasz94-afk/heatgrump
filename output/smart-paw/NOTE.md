@@ -31,8 +31,14 @@
 | 12 dec | ✅ (test) | video8 hook stil video4 (tumba prima acțiune) + showcase prin casă (merge, laba, vorbește robotic, dansează) | Szasz: „în stilul video 4, tumba direct, ei râd, apoi showcase” | dans: motion_dance.mp4 ca video_references; „voice comes from a small speaker… no mouth, only the blue smile pulses” |
 | 12 dec | ❌ | video8: tumba doar se ridica și revenea; dansul sărea în altă poziție | Szasz | cauza: tăietură de scenă în clipul de referință (30,12 s) |
 | 12 dec | ✅ (test) | video9 „crazy”: 3 tumbe complete spre bunica cu popcorn + „pipi” + dans pe loc, 5 din familie (5b2d5784 + 8a3b280c) | Szasz: „mai crazy, mai amuzant, mai mulți din familie” | „back end swings UP and all the way OVER its head… comes down on the OTHER side” + „popcorn bowl flies up” |
+| 12 dec | ❌ | video9: toți se uită în cameră la start; bolul se umple la loc; showcase în ALTĂ cameră; „pipi” la piciorul unui străin; pată albastră pe podea | Szasz: „ei nu se uită la robot la start” | vezi video9/analiza_v2_greseli.md |
+| 12 dec | ✅ (test) | video10: hook 6 s + showcase 7 s (Szasz: hook max 6 s, showcase ~7 s) | | „From the very first frame EVERYONE is looking DOWN AT THE ROBOT… nobody ever looks at the camera” + „ONE SINGLE UNINTERRUPTED TAKE” + ultimul cadru din hook ca @Image2 pentru showcase |
 
 ## Lecții
+- Seedance taie singur în mai multe cadre la acțiuni multe: scrie „ONE SINGLE UNINTERRUPTED TAKE… no close-ups, no inserts, no second angle”.
+- Continuitate între clipuri: ultimul cadru din clipul anterior ca image_reference („SAME SCENE: @Image2 is the exact room, people, clothes”).
+- Mereu: „everyone looks at the robot, nobody looks at the camera”.
+- Format Szasz: hook max 6 s + showcase ~7 s.
 - ÎNAINTE de a folosi un fragment ca video_reference: verifică tăieturile cu ffmpeg scene (select gt(scene,0.15)); o tăietură în referință strică mișcarea.
 - Seedance: video_references trebuie să aibă 2–30 s (săritura de 1,65 s a fost prelungită cu ultimul cadru, tpad).
 - Logica: o acțiune pe plan, fiecare mișcare după un „beep”, reacția abia după aterizare, toți se uită la robot.
