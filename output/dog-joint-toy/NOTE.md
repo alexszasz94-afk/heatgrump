@@ -12,10 +12,20 @@
 - 12 dec: logo-ul RAW rămâne pe filtru (ca produsul real). Risc: RAW = marcă reală de foițe → posibilă reclamație pe Meta/TikTok.
 
 ## Costuri
-- Master: 3 × gpt_image_2 2K (~2 cr fiecare).
+- Master: 3 × gpt_image_2 2K = 21 cr (7 cr/buc! data viitoare gpt_image_2_6 = 2 cr).
 - Happy Wan 15 s 720p = 30 cr.
 
 ## Ce merge / ce nu merge
 | Data | ✅/❌ | Ce a fost | Motiv Szasz | Formulare |
 |---|---|---|---|---|
 | 12 dec | ✅ | master identic cu produsul, din cadrul reel-ului | | „THE PRODUCT, exactly: … red sequin ember cap … cream-white felt filter tip” |
+| 12 dec | ✅ | video1 bunica (Happy Wan, job 5701c72a): planuri exacte, voce exactă, produs identic | (aștept Szasz) | prompt în video1/analiza_v1.md + blocurile din prompts/common.txt |
+| 12 dec | ⚠️ | fum „thin, soft, faint wisp” | iese aproape invizibil | data viitoare: „clearly visible thin ribbon of smoke” |
+| 12 dec | ✅/⚠️ | video2 curier (job 4112ba08): voce exactă, câine bun; curierul prea „model”, fum fără sursă în planul 2 | (aștept Szasz) | descrie omul „ordinary, slightly overweight, tired” |
+
+## Fișiere finale
+- video1/FINAL-bunica-v1.mp4 + caption_video1.txt
+- video2/FINAL-curier-v1.mp4 + caption_video2.txt
+- Text: montaj/text_top.png (txt_ig_classic.py, top 306, pitch 66, lățime 812) + montaj/text_linkinbio.png (top 1516, lățime 495) — aliniate peste reel-ul original.
+
+## Total lot 12 dec: 81 cr (3 imagini × 7 + 2 videouri × 30)
