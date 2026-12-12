@@ -9,8 +9,23 @@ Se citește ÎNAINTE de orice generare, în orice chat de produs. Completează `
 - Folder: `output/<produs>/` cu `product/`, `video1/`, `video2/`…, `NOTE.md` (Ce merge / ce nu merge — citit înainte de fiecare prompt nou).
 
 ## 2. Generarea video
-- **Seedance 2.5**, `mode: omni_reference`, **720p**, 9:16, `bitrate_mode: high`, `generate_audio: true`.
-- **TOT ce dai e DOAR `image_references`** (poza master, fișa). **NICIODATĂ `start_image` / `end_image`.** Acțiunea vine din prompt.
+- **MODEL NOU (12 dec 2026, Szasz): Happy Wan** — `model: "happy_wan"`, `mode: "generate"`, **720p**, `aspect_ratio: "9:16"`, `generate_audio: true`, durată 2–45 s. Cost ≈ 2 cr/s la 720p (10 s = 20 cr), față de 7 cr/s la Seedance. `happy_wan_prime` (≈ 3 cr/s) doar dacă Happy Wan simplu iese slab pe un plan anume. Seedance 2.5 NU se mai folosește pentru videouri noi.
+- Happy Wan are și `mode: "video_edit"` (repari o bucată dintr-un video: o singură `video_references`) și `video_extend` (continui un clip).
+- **TOT ce dai e DOAR `image_references`** (poza master, fișa; max 50). **NICIODATĂ `start_image` / `end_image`** (la Happy Wan nici nu se pot combina cu referințe). Acțiunea vine din prompt.
+- Testele noi de prompt/concept: întâi la 480p, apoi 720p pentru varianta bună.
+
+## 2b. Cum scriem prompturile (12 dec — „fii atent la fiecare detaliu”)
+Promptul e jumătate din calitate. Înainte să trimiți, scrie-l complet în `videoN/prompt.txt` și verifică-l punct cu punct:
+1. **Produsul exact:** formă, culori, material, mărime față de mână/corp, ce face (lumini, afișaj, temperatură), cum se ține/folosește corect. „Exactly the product from the reference image, same shape, colors, logo placement; never change it.”
+2. **Oamenii:** vârstă, etnie, păr, haine (culoare + tip), expresie discretă, ce face fiecare mână. Oameni obișnuiți din SUA, nu modele.
+3. **Locul:** cameră/mașină/curte americană concretă, obiecte din jur, lumină (oră din zi, sursă), steag american natural.
+4. **Camera:** cine filmează (selfie, prieten, trepied, cameră de supraveghere), unghi, distanță, mișcare. Fără zoom dacă nu e cerut.
+5. **Planurile pe secunde:** „0–2 s: …, 2–5 s: …” cu o singură acțiune clară pe plan; cauză → efect (apasă butonul → se aprinde afișajul).
+6. **Fizica și numărul de obiecte:** ce intră unde, ce rămâne pe loc, câte obiecte sunt („Count: 2”), nimic nu apare/dispare.
+7. **Sunetul:** blocul SOUND pe 3 straturi (voce cu cuvintele exacte pe secunde / sunete de acțiune / fundal), „ABSOLUTELY NO MUSIC”.
+8. **Interdicții la final:** no on-screen text, no captions, no watermark, no other brand logos, no extra fingers, no morphing, no blur/grain, tack-sharp.
+9. **Verificare de realism:** ar filma cineva asta în realitate? Dacă un detaliu e neclar, îl precizezi, nu-l lași la voia modelului.
+După generare, compari rezultatul cu fiecare punct de mai sus și notezi în `NOTE.md` ce detaliu din prompt a lipsit sau a fost interpretat greșit.
 - **Oamenii și camerele le descrii în TEXT**, nu cu avatare generate. Oameni obișnuiți din SUA, case americane reale, steag american natural în cadru.
 - **Camerele mereu TOP:** clare, „tack-sharp, crisp, every detail in focus, no blur, no grain”. Nu mai scrii „grain/compression/blurred background”.
 - Un clip de 10–15 s cu planuri și timpi exacți (7 cr/s). Momentele-cheie sau planurile respinse se refac SEPARAT (4–5 s) și se lipesc.

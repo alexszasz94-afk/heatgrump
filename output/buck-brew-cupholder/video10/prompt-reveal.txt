@@ -1,0 +1,30 @@
+@Image1 is THE PRODUCT (camo cup holder). @Image2 is THE BOX it is sold in. Both must look exactly like the reference images: same shape, colors, print and logo placement; never change them.
+
+FORMAT: a real vertical 9:16 phone video, 6 seconds, ONE continuous handheld shot, no cuts, no zoom. Real people in a real store, genuine iPhone footage, never AI, CGI, a render or an advert.
+
+CAMERA: filmed by a customer holding an iPhone at chest height, standing about 2.5 m in front of the display, framing the employee from the knees up with the whole display beside her. Slight natural hand shake, the camera does not move closer.
+
+PLACE: inside a real American Walmart supercenter on a December morning: a wide shiny grey concrete floor, long bright fluorescent light rows on a high white ceiling, the end of a sporting-goods aisle with racks of blaze-orange and camo hunting clothes behind, a small American flag hanging from the top of one clothing rack. Big store signs are OUT of frame (no readable signs anywhere).
+
+PEOPLE:
+- THE EMPLOYEE (always in frame, standing to the LEFT of the display): an ordinary American woman about 35, brown hair in a ponytail, a navy-blue Walmart-style employee vest with NO readable text and a blank white name tag, grey long-sleeve shirt, jeans. Both her hands grip one edge of the tarp.
+- TWO HUNTERS waiting on the RIGHT edge of the frame: ordinary bearded American men about 40, blaze-orange knit beanies with no logo, brown camo jackets. Exactly TWO, no other people.
+
+THE DISPLAY: a waist-high wooden pallet in the middle of the frame, completely hidden under ONE big camo-pattern tarp. Under the tarp: a neat pyramid of exactly 12 identical boxes from @Image2 (bottom row 6, middle row 4, top row 2), all with the BUCK BREW CO. badge facing the camera; on top of the pyramid stands exactly ONE unboxed PRODUCT from @Image1 as the demo unit, its round chrome knob glowing RED.
+
+TIMELINE (cause -> effect, one action per beat):
+0.0-2.0 s: the employee holds the tarp edge and counts out loud toward the customers: "Three... two... one!"
+2.0-2.8 s: on "one!" she pulls the whole tarp off to her left in one big sweep; the tarp slides fully off the display and falls to the floor beside her.
+2.8-4.0 s: the box pyramid and the demo PRODUCT are revealed, fully visible, nothing moves on the pyramid.
+4.0-6.0 s: the two hunters step in laughing, each takes exactly ONE box from the bottom row, the employee smiles. The demo PRODUCT stays on top, untouched.
+
+THE PRODUCT (exactly @Image1): a short upright cylinder; thick polished chrome rim around the open top with a matte black inner well; thin chrome ring at the base; ONE round polished chrome knob on the front in the upper third with a small round black glass display (glowing RED); body wrapped in matte woodland oak-leaf camouflage (olive, tan, dark brown, charcoal) with a tan buck head with an 8-point antler rack and a thin blaze-orange outline below the knob. No text on the product.
+THE BOX (exactly @Image2): dark forest green, the round cream BUCK BREW CO. badge with buck antlers on the front, a camo band along the bottom, logo crisp and never warped.
+
+SOUND: ABSOLUTELY NO MUSIC.
+VOICE: her clear, playful female voice: "Three..." at 0.3 s, "two..." at 1.0 s, "one!" at 1.8 s. She says ONLY these three words. After that only natural laughter, no other words.
+ACTION SOUNDS: the tarp whooshing off at 2.0 s, cardboard boxes sliding.
+BACKGROUND: quiet store ambience, a distant checkout beep.
+
+REALISM: real iPhone footage, tack-sharp, crisp, clean, every detail in focus, real skin with pores, real fabric, tarp and cardboard textures, true-to-life colours under store lighting. Natural human motion at real speed, no slow motion.
+FORBIDDEN: no on-screen text, no captions, no watermark, no readable signs, no other brand logos, no extra people, no extra fingers, no morphing, no objects appearing or disappearing, no blur, no grain.
