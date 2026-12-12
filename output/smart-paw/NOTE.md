@@ -24,8 +24,28 @@
 | 12 dec | ❌ | refacere cu referință de poză din clipul furnizorului (pose_pee.png, 63ebc5fe, job 01c303ed) „exactly the pose of @Image2 … ignore its pink color” | robotul doar se lasă pe spate, piciorul nu se vede; bunicul apare în blugi | — |
 | 12 dec | ✅ (test) | video1 montat fără momentul „pipi”: text „Grandpa wasn't ready for / the new family member 😭🎄” | | Wham Last Christmas |
 
+| 12 dec | ✅ (test) | video4 tumbă reală, Seedance 2.5 omni 480p cu clipul furnizorului (00:30) ca video_references (58e37194) | | „@Video1 shows ONLY how this toy really moves… ignore its pink lights, dark stage” + „body VERTICAL, balancing upside down on its two front legs like a handstand” |
+
 ## Lecții
+- Mișcările reale ies corect cu Seedance + fragment din clipul furnizorului (decupat fără textul chinezesc) ca video_references.
 - Produsul real face „pipi” ridicând piciorul din spate ÎN SUS ȘI ÎNAPOI (nu lateral) — scrie așa în prompt.
 - Steagul SUA cerut ca obiect mic (magnet, steag în cană) nu se vede la 480p: de cerut mai mare / mai aproape de cameră.
 - Whisper: toate replicile au ieșit exact (fără cuvinte în plus).
 - Wan 3.0 Prime NU face poza „câine care face pipi” (3 încercări: lateral, cameră jos, cu referință de poză). Pentru hook-ul ăsta: alt model (Kling/Seedance) sau Genjutsu pe clipul furnizorului (00:46).
+
+## Mișcările REALE (analiză cadru cu cadru, clipul furnizorului, 12 dec)
+- Înainte/înapoi (00:23): merge PAS CU PAS, nu alunecă pe roți. Viraj stânga/dreapta pe loc (00:25–00:28).
+- Tumbling stunt / „Lightning Flip” (00:30–00:33): îndoaie labele din față, ridică spatele până stă VERTICAL pe labele din față (ca o stare în mâini), apoi se dă peste cap înainte și aterizează pe 4 picioare. Clip de mișcare: product/aliexpress/motion_flip.mp4 (Higgsfield 178e9688).
+- Frog jump (00:34–00:36): se ghemuiește și sare scurt înainte, jos.
+- Side roll (00:38–00:43): se culcă pe o parte, se rostogolește lateral și se ridică.
+- Whistle / mark territory (00:45–00:48): ridică un picior din spate ÎN SUS ȘI ÎNAPOI.
+- Exercise (00:50–00:54): stă culcat jos cu picioarele îndoite (nu se vede clar ca flotări).
+- Sing & dance (00:55–00:59): se lasă pe labele din față, dă din laba din față, se leagănă.
+- Say hello: ridică o labă din față. Demo mode: le face pe rând.
+
+## Idei noi (12 dec) — doar pe mișcări reale
+1. ✅ FĂCUT (video4, Seedance 2.5 480p, 36 cr): „It's a forty dollar toy. What's it gonna do?” → tumbă dublă în stare în mâini → „Okay. I take it back.”
+2. Bunica îl crede câine adevărat și îi dă un biscuit → robotul face „say hello” cu laba, apoi tumbă; bunica scapă biscuitul.
+3. „POV: your little brother's new dog is better trained than yours” — câinele adevărat stă culcat, robotul face pe rând: înainte, viraj, side roll, dă laba.
+4. Pisica pe canapea vs robotul care face frog jump spre ea → pisica sare de pe canapea.
+5. Hook „pipi” (mark territory) lângă bradul de Crăciun, cu clipul de mișcare de la 00:45 ca video_reference (Wan a picat de 3 ori fără el).
