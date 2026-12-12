@@ -23,6 +23,7 @@
 | 11 dec | ✅? | v7: hook cadou de Crăciun „No way… babe!” + cerb la răsărit | (aștept) | unghi de cadou acum în decembrie |
 | 11 dec | 📌 | REGULĂ Szasz: camioneta e MEREU Ford (F-150), ce folosesc vânătorii | „mașina să fie Ford mereu, din alea care folosesc ei la vânătoare” | „a real Ford F-150 pickup… the blue Ford oval crisp, never warped” |
 | 12 dec | ✅ | v9 hook „cafea pe băț”: blocul înghețat scos cu bastonașul | ideea lui v2 (merge pe FB), dar mai clar | „frozen SOLID like a popsicle… pulls the wooden stir stick… WHOLE frozen coffee comes out in ONE solid piece” |
+| 12 dec | 🧪 | Wan 3.0 1080p vs Seedance: Wan = showcase excelent și ieftin, hook-ul cu gag ratat (înghețată de magazin) | test cerut de Szasz | propunere: hook Seedance + showcase Wan (65 cr/video) |
 
 ## Costuri (11 dec)
 - master + 2 logo-uri: 21 cr · cutie: 7 cr · video1 v1 (15 s 720p): 105 cr · video2: 105 + 35 (hook ratat) + 35 (final) · video3: 105 → total 11 dec: 418 cr
@@ -32,3 +33,4 @@
 - video7 Topaz 4K: 14 cr
 - video8: 112 cr + Topaz 4K 14 cr
 - 12 dec: video9 35 + 70 + 70 (Ford, rezervă) = 175 cr
+- 12 dec: test Wan 3.0 1080p 45 cr
