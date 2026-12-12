@@ -1,0 +1,189 @@
+[{
+  "productId": "1005013643565945",
+  "url": "https://www.aliexpress.com/item/1005013643565945.html",
+  "status": "ok",
+  "title": "Smart AI RC Robot Dog Voice Control Programmable Stunt Robot Dog Cool Light Music Dance Auto Demo Electronic Pet Gift For Kids",
+  "currency": "USD",
+  "price": {
+    "min": 15.29,
+    "max": 29.09
+  },
+  "originalPrice": {
+    "min": 49.82,
+    "max": 74.57
+  },
+  "discountPercent": 69,
+  "isNewShopperPrice": true,
+  "rating": 5,
+  "reviewCount": 7,
+  "sold": "342 sold",
+  "soldCount": 342,
+  "wishlistCount": 246,
+  "totalStock": 4,
+  "images": [
+    "https://ae-pic-a1.aliexpress-media.com/kf/S112ff60a19e741b38dea71c096fd40faS.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S06e318450f1947499bae14db4d7d7e6dM.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S19c13eefd65e4a3c9c2f6bd15712a7a0M.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S79bb9eff912a42098f9e270825873fb9c.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S95757bc1cdbb4991844a0c53b73ed4d3u.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S96e99c709c184ed9951637ccd8a22522v.jpg"
+  ],
+  "video": "https://video.aliexpress-media.com/play/u/ae_sg_item/3001777845635/p/1/e/6/t/10301/5000670622131.mp4",
+  "categoryId": "200003580",
+  "categoryPath": "26/200001385/200003580",
+  "attributes": [
+    {
+      "name": "High-concerned chemical",
+      "value": "None"
+    },
+    {
+      "name": "Is Batteries Included",
+      "value": "Yes"
+    },
+    {
+      "name": "Is Electric",
+      "value": "Lithium battery"
+    },
+    {
+      "name": "Barcode",
+      "value": "Yes"
+    },
+    {
+      "name": "State of Assembly",
+      "value": "Ready-to-Go"
+    },
+    {
+      "name": "Power Source",
+      "value": "Electric"
+    },
+    {
+      "name": "Charging Voltage",
+      "value": "3.7V1200mah"
+    },
+    {
+      "name": "Brand Name",
+      "value": "BAANFU"
+    },
+    {
+      "name": "Recommend Age",
+      "value": "14+y,6-12Y"
+    },
+    {
+      "name": "Origin",
+      "value": "Mainland China"
+    },
+    {
+      "name": "Design",
+      "value": "Dog"
+    },
+    {
+      "name": "Intelligent AI RC Robot Dog with Voice Commands",
+      "value": "This RC Mechanical Dog features advanced AI technology that responds to voice commands, offering an interactive experience. Perfect for tech enthusiasts and kids aged 14+, it brings futuristic fun to your home."
+    },
+    {
+      "name": "Programmable Singing and Dancing Features",
+      "value": "The programmable robot dog can sing and dance on command, making it a unique entertainment companion. With customizable movements, it delivers dynamic performances that captivate audiences of all ages"
+    },
+    {
+      "name": "Ready-to-Go Assembly & Wireless Control",
+      "value": "As a ready-to-go robot, it requires no assembly and is fully functional upon unboxing. Equipped with wireless function, it ensures smooth remote control without any cables or setup hassles."
+    },
+    {
+      "name": "Available in Multiple Color Options",
+      "value": "Choose from four stylish color variants: D903 Grey English, D903 Grey Russian, D903 Pink English, D903 Pink Russian. Each color offers a distinct look, allowing users to pick their favorite style for personal expression"
+    },
+    {
+      "name": "Compact Design with Lightweight Build",
+      "value": "Measuring 25 x 15 x 10 cm and weighing only 0.650 kg, this robot dog is compact and lightweight. Its small size makes it easy to carry, store, and display anywhere."
+    }
+  ],
+  "skuProperties": [
+    {
+      "id": 14,
+      "name": "Color",
+      "values": [
+        {
+          "id": 175,
+          "name": "D903 Grey 1B",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S0f2a4ce36ccc4145b886784e3e159a6bu.jpg",
+          "color": "#007000"
+        },
+        {
+          "id": 1254,
+          "name": "D903 Grey English",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sc609a2e5b9c14e0db8afefd4d8d7cb34k.jpg",
+          "color": "#1EDDFF"
+        }
+      ]
+    }
+  ],
+  "skus": [
+    {
+      "skuId": "12000061798038300",
+      "attributes": {
+        "Color": "D903 Grey English"
+      },
+      "price": 29.09,
+      "originalPrice": 74.57,
+      "isNewShopperPrice": true,
+      "stock": 0,
+      "maxBuyCount": 0,
+      "available": false
+    },
+    {
+      "skuId": "12000061798038299",
+      "attributes": {
+        "Color": "D903 Grey 1B"
+      },
+      "price": 15.29,
+      "originalPrice": 49.82,
+      "isNewShopperPrice": true,
+      "stock": 4,
+      "maxBuyCount": 1,
+      "available": true
+    }
+  ],
+  "shipping": [
+    {
+      "method": "AliExpress Selection Standard Shipping",
+      "code": "CAINIAO_FULFILLMENT_STD",
+      "fee": 1.99,
+      "freeShipping": false,
+      "shipFrom": "China",
+      "shipTo": "US",
+      "deliveryDaysMin": 8,
+      "deliveryDaysMax": 16,
+      "estimatedDelivery": "Dec. 20 – Dec. 28",
+      "tracking": true,
+      "deliverable": true
+    }
+  ],
+  "shippingAvailable": true,
+  "shippingUnavailableReason": null,
+  "descriptionUrl": "https://pdp.aliexpress-media.com/product/description/pc/v2/en_US/desc.htm?productId=1005013643565945&key=S42c1f287feaa4fb39773cadb42ef2cd3a.zip&token=7852a373052143e055b3a5254e1095e1&sellerId=6718547800",
+  "documents": [
+    {
+      "type": "PDF",
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sca884b602319482bafe6173a2371e043Z.pdf"
+    }
+  ],
+  "coupons": [
+    "$2.00 off on $15.00"
+  ],
+  "store": {
+    "id": "1105893606",
+    "name": "Shop1105886722 Store",
+    "url": "https://www.aliexpress.com/store/1105893606",
+    "sellerId": "6718547800",
+    "rating": null,
+    "positiveRate": "96.2%",
+    "soldLast180Days": "900+",
+    "country": "Hong Kong,China",
+    "openedAt": "2026-10-13 02:25:15",
+    "topRatedSeller": false,
+    "followers": 21,
+    "feedbackScore": 38
+  },
+  "shipTo": "US",
+  "scrapedAt": "2026-12-12T17:07:53.256Z"
+}]
