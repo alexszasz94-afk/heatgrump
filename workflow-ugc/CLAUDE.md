@@ -22,7 +22,7 @@ Dacă există `NOTE.md` în folderul produsului, citește-l înainte de fiecare 
 
 ## Reguli care nu se negociază
 1. **Credite:** spui costul exact înainte de ORICE apel care consumă credite și aștepți un „da” explicit.
-   - Testele le faci la 720p, upscale-ul doar pe varianta aprobată.
+   - Toate videourile la 480p (Wan 3.0 Prime, 12 dec); 720p/upscale doar dacă Szasz cere.
    - Cheltuiala o numeri din `transactions`. Joburile blocate NSFW sunt returnate.
 2. **Ideea e a utilizatorului.**
    - Analizezi referința, apoi scrii un prompt precis după ideea LUI.
