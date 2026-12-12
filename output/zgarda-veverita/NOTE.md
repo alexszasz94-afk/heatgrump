@@ -57,3 +57,7 @@
 - De acum videourile noi pentru produsul ăsta: **Happy Wan** (`happy_wan`, mode generate, 720p, 9:16, generate_audio true, doar image_references, ≈2 cr/s; teste noi întâi la 480p). Seedance 2.5 nu se mai folosește.
 - Prompt complet în `videoN/prompt.txt`, verificat punct cu punct (METODA §2b); după generare notez aici ce a lipsit.
 - Happy Wan ARE `video_references` (max 10 clipuri, 45 s în total) alături de `image_references` (verificat cu models_explore, 12 dec) → rețeta câștigătoare se păstrează: reel-ul competitorului (fără text, fără sunet) ca video_references + master ca image_references, video dintr-o bucată. Test întâi la 480p.
+
+## Regula finală 12 dec (înlocuiește Happy Wan)
+- Video: **Wan 3.0 Prime** (`wan3_0_prime`), **480p**, 9:16, generate_audio true, enable_thinking true, ≈1,25 cr/s (12 s ≈ 15 cr). Fără 720p/1080p/upscale dacă Szasz nu cere.
+- Acceptă image_references (max 10) + video_references (max 5) — verificat cu models_explore → rețeta zgărzii rămâne: reel competitor (fără text/sunet) + master, un singur clip pe concept.
