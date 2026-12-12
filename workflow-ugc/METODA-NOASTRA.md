@@ -53,3 +53,6 @@ După generare, compari rezultatul cu fiecare punct de mai sus și notezi în `N
 
 ## 7. Exemplu complet
 `output/ugc-trump-reel/` (NOTE.md, product/, video1/, video2/, montaj/).
+
+## 8. Personajele lui Szasz (12 dec)
+50 de personaje (creatorii lui Szasz) sunt urcate în Higgsfield; lista `personaj_NN → media_id` e în `output/afnska/creatori/ids.json` (pozele nu sunt pe GitHub). Când Szasz cere „personajele” sau „cele 50 de personaje”, le folosești de aici ca `image_references` (un personaj pe video, rotit între videouri), lângă poza master a produsului.
