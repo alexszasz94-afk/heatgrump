@@ -56,4 +56,4 @@
 ## Regula 12 dec (Szasz, prin chatul master)
 - De acum videourile noi pentru produsul ăsta: **Happy Wan** (`happy_wan`, mode generate, 720p, 9:16, generate_audio true, doar image_references, ≈2 cr/s; teste noi întâi la 480p). Seedance 2.5 nu se mai folosește.
 - Prompt complet în `videoN/prompt.txt`, verificat punct cu punct (METODA §2b); după generare notez aici ce a lipsit.
-- De testat: dacă Happy Wan redă veverița la fel de bine fără referința video a competitorului (la Seedance referința video a făcut diferența).
+- Happy Wan ARE `video_references` (max 10 clipuri, 45 s în total) alături de `image_references` (verificat cu models_explore, 12 dec) → rețeta câștigătoare se păstrează: reel-ul competitorului (fără text, fără sunet) ca video_references + master ca image_references, video dintr-o bucată. Test întâi la 480p.
