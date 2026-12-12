@@ -10,3 +10,5 @@ haina neagra: fata f9c3eab5 (crop site negru-03), spate d197d9fd (crop schita si
 08 c28 negru bb9fabfc-6d3e-4537-bec4-2fff7d4af1ca  cabana din lemn
 09 c30 negru ea62ad98-c9a4-4f92-9974-cbc3f07f45dc  ferma blue hour felinare
 10 c37 negru 1e3fe48a-28e4-432d-8b8d-511353e3e9ce  craftsman piatra, amurg
+--- negru reluat (doar master negru 8678f4d2, primele au picat): 06 c19 e36615d5-e594-4c5e-8fe5-109d68d017d0 | 07 c24 86869caf-510a-490d-9ea9-d767de9723fa | 08 c28 465ac852-30ca-481f-8acb-89618d4d0378 | 09 c30 347f8f57-6f5d-437a-9cfa-904114bda661 | 10 c37 747ade97-b7dd-4568-b732-f6fe4c120abb
+--- VISINIU (cerut de Szasz, in loc de lapte; lapte facute din greseala, raman bonus): 11 c17 1cc9579b-c6a2-4b45-bfe4-2d9b54087ca9 | 12 c20 69ca5b8e-3e60-4cce-a125-7da58b411d03 | 13 c25 aac867b4-867c-46b0-a043-28ea730ed0a2 | 14 c32 2f1477e3-1311-43ef-ba27-c379586505bd | 15 c21 ada89b8b-651a-494c-b276-60ca4f54098d
