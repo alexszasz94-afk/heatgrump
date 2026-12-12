@@ -10,3 +10,6 @@ Husă din material elastic imprimat, trasă peste ușa de interior, cu fantă t�
 ## Ce merge / ce nu merge
 | Data | ✅/❌ | Ce a fost | Motiv Szasz | Formulare |
 |---|---|---|---|---|
+- Credință A: product/credinta-A-verset.png (job cfadcbe8) — verset „As for me and my house, we will serve the Lord / Joshua 24:15”, text verificat corect.
+- Credință B: product/credinta-B-capela.png (job d92f9c58) — ușă de capelă arcuită, vitraliu cu cruce, coroniță trandafiri albi.
+- Câine: product/caine-golden.png (job e40eb78a) — golden retriever la ușă olandeză de fermă. Mic defect: jumătatea de sus pare prinsă în balamale pe stânga, cea de jos pe dreapta.
