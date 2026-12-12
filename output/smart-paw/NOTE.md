@@ -17,3 +17,15 @@
 ## Ce merge / ce nu merge
 | Data | ✅/❌ | Ce a fost | Motiv Szasz | Formulare |
 |---|---|---|---|---|
+| 12 dec | ✅ (test) | video2 câine adevărat vs robot (b1d88545) | | play-bow + „Buddy, be nice!”, „robot's back reaches only up to the golden retriever's elbows” |
+| 12 dec | ✅ (test) | video3 unboxing copil (c0de2667) | | cutie maro „no printing”, apasă telecomanda → „screen face lights up with the glowing blue smile line” |
+| 12 dec | ❌ | video1 bunic: „lifts ONE back leg high to the side” | Wan nu face poza, iese doar mers | — |
+| 12 dec | ❌ | refacere plan picior lateral, cameră jos (5a7d7f47) | piciorul ascuns după pantof | — |
+| 12 dec | ❌ | refacere cu referință de poză din clipul furnizorului (pose_pee.png, 63ebc5fe, job 01c303ed) „exactly the pose of @Image2 … ignore its pink color” | robotul doar se lasă pe spate, piciorul nu se vede; bunicul apare în blugi | — |
+| 12 dec | ✅ (test) | video1 montat fără momentul „pipi”: text „Grandpa wasn't ready for / the new family member 😭🎄” | | Wham Last Christmas |
+
+## Lecții
+- Produsul real face „pipi” ridicând piciorul din spate ÎN SUS ȘI ÎNAPOI (nu lateral) — scrie așa în prompt.
+- Steagul SUA cerut ca obiect mic (magnet, steag în cană) nu se vede la 480p: de cerut mai mare / mai aproape de cameră.
+- Whisper: toate replicile au ieșit exact (fără cuvinte în plus).
+- Wan 3.0 Prime NU face poza „câine care face pipi” (3 încercări: lateral, cameră jos, cu referință de poză). Pentru hook-ul ăsta: alt model (Kling/Seedance) sau Genjutsu pe clipul furnizorului (00:46).
