@@ -26,8 +26,11 @@
 
 | 12 dec | ✅ (test) | video4 tumbă reală, Seedance 2.5 omni 480p cu clipul furnizorului (00:30) ca video_references (58e37194) | | „@Video1 shows ONLY how this toy really moves… ignore its pink lights, dark stage” + „body VERTICAL, balancing upside down on its two front legs like a handstand” |
 | 12 dec | ✅ (test) | video5 variantă familie mare care râde, text SUS (15b673ee) | Szasz: „mai mulți din familie, să râdă, text mai sus” | „TOP FIFTH of the frame shows only the wall… no faces there” + listă cu fiecare persoană și ce face când râde |
+| 12 dec | ✅ (test) | video6 săritură + tumbă reale, logică strictă (cd1acf34) | Szasz: „să sară și să se dea peste cap, grijă la logică” | „SHOTS (strict cause and effect, one action at a time)” + beep → mișcare, „only AFTER it lands the whole family bursts out laughing” |
 
 ## Lecții
+- Seedance: video_references trebuie să aibă 2–30 s (săritura de 1,65 s a fost prelungită cu ultimul cadru, tpad).
+- Logica: o acțiune pe plan, fiecare mișcare după un „beep”, reacția abia după aterizare, toți se uită la robot.
 - Text sus: cere în prompt ca partea de sus a cadrului să fie doar perete/tavan, fețele la mijloc.
 - Mișcările reale ies corect cu Seedance + fragment din clipul furnizorului (decupat fără textul chinezesc) ca video_references.
 - Produsul real face „pipi” ridicând piciorul din spate ÎN SUS ȘI ÎNAPOI (nu lateral) — scrie așa în prompt.
