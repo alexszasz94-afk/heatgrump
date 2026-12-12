@@ -54,3 +54,6 @@
 | 12 dec | ❌ | Seedance schimbă replica lungă | „never been in a bowl” | replica luată din alt clip la montaj; data viitoare replică scurtă |
 | 12 dec | ❌ | „from above … toy across its front paws” | jucăria a ieșit pe capul câinelui | de evitat cadrul de sus cu câini mari |
 - Cost video5: 90 cr. Total produs: 261 cr.
+| 12 dec | ✅ | replica refăcută separat (5 s) cu un cadru din clipul bun ca image_reference | | „every word clearly articulated with matching lip movements” + „says ONLY these exact words, from 0.4 s to 3.6 s” |
+| 12 dec | ✅ | muzica intră pe punctul culminant (Boombastic 78,30 s → „Mr. Boom-boom-boom-bastic”) pe apariția câinelui, liniște sub replică | cerut de Szasz | |
+- Cost refacere: 30 cr (2 × 15). Total produs: 291 cr.

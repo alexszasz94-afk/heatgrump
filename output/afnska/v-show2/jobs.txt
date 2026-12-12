@@ -1,0 +1,12 @@
+reteta = v-show1/video3 (cea mai buna): creatoare + master/fata haina + spate crop + video ref d84b0534, 4 actiuni calme, Wan 3.0 Prime 480p 15s thinking
+haina neagra: fata f9c3eab5 (crop site negru-03), spate d197d9fd (crop schita site), master 8678f4d2 (in coada)
+01 c17 lapte fabff62f-db7a-41c3-9500-0515c3fbc706  ferma alba
+02 c20 lapte 843869b3-f8e4-46af-99b7-4d1a23f7f391  colonial caramida
+03 c25 lapte 9bd3f197-3017-4797-94c0-cd2369e3237f  Cape Cod bleumarin
+04 c32 lapte 0dc83cf9-a488-4716-8d78-d722f9f834f7  usa verde salvie
+05 c21 lapte ec9a866d-890d-41dc-ac29-e04ef973a1c3  veranda balansoare, brad in geam
+06 c19 negru 46555a8b-b722-4578-93e7-e77ff68f1948  victorian gri
+07 c24 negru 71c44d32-3fa6-44c7-b2cd-9b3aa8201712  townhouse Boston
+08 c28 negru bb9fabfc-6d3e-4537-bec4-2fff7d4af1ca  cabana din lemn
+09 c30 negru ea62ad98-c9a4-4f92-9974-cbc3f07f45dc  ferma blue hour felinare
+10 c37 negru 1e3fe48a-28e4-432d-8b8d-511353e3e9ce  craftsman piatra, amurg
