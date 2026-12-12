@@ -29,8 +29,11 @@
 | 12 dec | ✅ (test) | video6 săritură + tumbă reale, logică strictă (cd1acf34) | Szasz: „să sară și să se dea peste cap, grijă la logică” | „SHOTS (strict cause and effect, one action at a time)” + beep → mișcare, „only AFTER it lands the whole family bursts out laughing” |
 | 12 dec | ✅ (test) | video7 = video6 cu „Come on, it can't even do anything.” + săritură urmată imediat de tumbă (b043ad05) | Szasz: „să sară și să dea o tumbă, mai șocant”; video4 „era tare rău” | „WITHOUT stopping, straight out of the landing… one fast combo” + „Grandpa's jaw drops” |
 | 12 dec | ✅ (test) | video8 hook stil video4 (tumba prima acțiune) + showcase prin casă (merge, laba, vorbește robotic, dansează) | Szasz: „în stilul video 4, tumba direct, ei râd, apoi showcase” | dans: motion_dance.mp4 ca video_references; „voice comes from a small speaker… no mouth, only the blue smile pulses” |
+| 12 dec | ❌ | video8: tumba doar se ridica și revenea; dansul sărea în altă poziție | Szasz | cauza: tăietură de scenă în clipul de referință (30,12 s) |
+| 12 dec | ✅ (test) | video9 „crazy”: 3 tumbe complete spre bunica cu popcorn + „pipi” + dans pe loc, 5 din familie (5b2d5784 + 8a3b280c) | Szasz: „mai crazy, mai amuzant, mai mulți din familie” | „back end swings UP and all the way OVER its head… comes down on the OTHER side” + „popcorn bowl flies up” |
 
 ## Lecții
+- ÎNAINTE de a folosi un fragment ca video_reference: verifică tăieturile cu ffmpeg scene (select gt(scene,0.15)); o tăietură în referință strică mișcarea.
 - Seedance: video_references trebuie să aibă 2–30 s (săritura de 1,65 s a fost prelungită cu ultimul cadru, tpad).
 - Logica: o acțiune pe plan, fiecare mișcare după un „beep”, reacția abia după aterizare, toți se uită la robot.
 - Text sus: cere în prompt ca partea de sus a cadrului să fie doar perete/tavan, fețele la mijloc.
