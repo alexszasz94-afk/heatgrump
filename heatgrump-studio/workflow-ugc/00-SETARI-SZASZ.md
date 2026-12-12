@@ -1,3 +1,6 @@
+# ÎNLOCUIT (12 dec 2026): modelul video e acum **Happy Wan** (`happy_wan`, mode generate, 720p, 9:16, doar image_references, ≈2 cr/s; teste noi la 480p).
+# Sursa corectă: `workflow-ugc/METODA-NOASTRA.md` §2/§2b și `docs/03-rules.md` (12 dec). Mai jos e doar istoric.
+
 # Setări Szasz pentru workflow-ul UGC (10 dec 2026) — au prioritate peste restul kitului
 
 - **Video: Seedance 2.0** (`model: seedance_2_0`), NU Seedance 2.5.
