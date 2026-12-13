@@ -33,3 +33,10 @@ Szasz (12 dec): „vezi să fie toate cadrele din clipul original” → video3�
 | 12 dec | ✅ | video5 (personaj 08, zellige albastru) | toate cele 10 planuri | ultimul plan (umeri) nu e roșu peste tot, doar discul; scântei mici |
 - Prompt complet cu 10 planuri pe 13 s (video3–5/prompt.txt) a mers din prima la toate 3 — refolosește-l cuvânt cu cuvânt, schimbă doar păr/costum/faianță/mobilier.
 - Montaj: montaj/videoN-montaj.mp4 — 1080x1920 (scalat din 480p), text identic cu reel-ul (txt_original.py, cap 48, cy 0.27): „The problem 🚿” 0,9 s → „vs...” la scoaterea discului → „The solution 😳” la întrerupător; Mariah drop 53,4 s pe „vs...”, volum 0,55.
+
+## 13 dec — upscale 4K + board + brand
+- Upscale ByteDance 4K, 30 fps, aigc pe toate 5 clipurile brute (fără text), apoi text + muzică peste 4K: montaj/RedRitual-videoN-4K.mp4 (2160x3840, ~25–29 MB).
+- Linkuri 4K publice (Higgsfield): v1 077891c5…, v2 32e97f60…, v3 a043f5ee…, v4 b0c0ecab…, v5 87db5323… (d2ol7oe51mr4n9.cloudfront.net/user_…/<id>.mp4).
+- video2 text: „POV: you found a red light / that goes IN the shower 😳” (0,3–5,6 s), vocea ×2,5 peste muzică 0,55 — verificat Whisper. GREȘEALĂ: volume=0 urmat de volume=2.5:enable= dă tot 0 → folosește volume='if(between(t,a,b),2.5,0)':eval=frame.
+- Brand: RedRitual (logo brand/logo.png, texte brand/brand.md, captions brand/captions.json).
+- Board: https://claude.ai/artifact/5c8R71MtWrDMJ18njdXG45 (sursă board/).
