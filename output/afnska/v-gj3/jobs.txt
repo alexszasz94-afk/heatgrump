@@ -5,3 +5,5 @@ Genjutsu 720p:
 02 creatoare 39 + camera2 + NEGRU   b1de9ce3-8c86-41a0-8951-7409ebc57677
 03 creatoare 46 + camera3 + VISINIU 369949e3-f1f8-4531-8d34-e76df7614184
 04 creatoare 36 + camera4 + NEGRU   92fe5f8e-e542-4e64-8195-20836eec5621
+QA v1: 01/02/04 au copiat gulerul mare (sal) din haina din ref, nu gulerul nostru inalt; 03 guler corect dar geanta are logo tip YSL -> refacute toate 4:
+01b ffee8292-49a3-450d-8a2b-84d9ee0f54cd | 02b e0faf6eb-b44b-4b77-8d47-bde8ce828240 | 03b bbd6652b-9ecc-4d00-b448-ccedc1fc107e | 04b a8db30a3-7b3b-4286-b92a-693f85093649
