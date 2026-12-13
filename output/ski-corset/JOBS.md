@@ -103,3 +103,11 @@ Video 15 s (Seedance 2.5 720p): feae5b51-2152-4760-85cf-4b27ee826196 — muzică
 ## 11 dec — E în 4K
 - clean E 8ad295df-b7c7-44e7-94d4-bd4040db6452 → Topaz 2160p c2be6f75-07da-4a26-a256-501a3090fbb3 → final/snowcinch-E-4k.mp4 (text 4K + sunetul din snowcinch-E)
 - Sold înainte: 4893.3
+
+## 12 dec — viral2 (5 reel-uri virale noi), 3 generate Seedance 2.5 480p 15 s (~45 cr/video)
+- Fețe (din personaje_50): 29 fiica 1c58a9ae · 22 mama d13633cb · 26 31e41a91 · 38 0249e0bf · 21 6958c000 · 36 4e6cda50
+- Fundaluri 4K: mudroom 1de6415a · deck Tahoe 9fdda410 · dormitor cabană 548524b4 · deck log 361cf122 · pârtie Vail 3e7a046d · magazin ski cf4c6a61 · verandă cu steag 68bccc4f · atelier eafbe3d7 · parcare stațiune 653475a9
+- v1-ski-mom 46ccd730-fa5f-49b4-b338-f24842267240 · v4-ski-girlie 447fa540-0540-4c1c-a9f2-d9f82c8c7cf7 · v5-princess-parking b922f861-3ddb-44fc-839a-9eba3ec181da
+- v2/v3 doar prompturi (negenerate)
+- v5 prima încercare b922f861 = NSFW (pulover mulat + băiat la talie) → refăcut 82af8e58-d1fb-43fe-80f0-3084108c7def (pulover gros larg, pantaloni largi, prietenă) OK
+- Montate: final/snowcinch-V4.mp4 (Wham!), snowcinch-V1.mp4 (Mariah, drop pe „The solution”), snowcinch-V5.mp4 (Bublé). Sold după lot: 2556.49
