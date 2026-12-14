@@ -23,3 +23,8 @@ Status: **idei din experiență, NEverificate încă** (fără reel-uri virale �
 
 ## Pasul următor
 Research cu Apify pe aceste nișe: reel-uri din ultimele 30 de zile, raport comentarii „link?”, furnizor cu stoc US + preț real. Apoi TOP 5 final.
+
+## Produs trimis de Szasz (14 dec): candelabru cu pene (AliExpress 1005006967106968, citit cu Apify)
+- „Feather Chandelier” LED, Ø60 cm / Ø80 cm, 34 de pene, multe culori. Cost **244–608 $** (Ø80 gri: 288 $). 117 vândute, 52 de recenzii (5★), 1.728 în wishlist. Magazin Tyomi Lighting (din 2024, 4,8).
+- Livrare în SUA: **doar din China, 37–47 de zile, FĂRĂ tracking**. Se asamblează și se montează în tavan (electrician).
+- Verdict: categoria e bună (decor „wow”, arată spectaculos în clip), listarea asta NU e bună pentru dropshipping: livrare de 6 săptămâni fără urmărire, montaj electric, pene fragile, retur imposibil. De căutat: aceeași lampă cu depozit în SUA sau varianta lampă de podea/masă cu priză (fără electrician), 80–200 $ cost.
