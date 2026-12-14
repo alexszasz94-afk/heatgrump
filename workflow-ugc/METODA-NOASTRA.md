@@ -56,3 +56,8 @@ După generare, compari rezultatul cu fiecare punct de mai sus și notezi în `N
 
 ## 8. Personajele lui Szasz (12 dec)
 50 de personaje (creatorii lui Szasz) sunt urcate în Higgsfield; lista `personaj_NN → media_id` e în `output/afnska/creatori/ids.json` (pozele nu sunt pe GitHub). Când Szasz cere „personajele” sau „cele 50 de personaje”, le folosești de aici ca `image_references` (un personaj pe video, rotit între videouri), lângă poza master a produsului.
+
+## 9. Personajele arată ca oameni obișnuiți (14 dec, Szasz)
+- „Mereu faci cu personaje care se vede că fac sală.” NU mai facem oameni atletici, mușchiuloși, cu corp de model sau de influencer fitness.
+- În prompt scrii explicit: „average everyday American, normal untrained body (soft build, a bit of belly is fine), no visible muscle definition, not a model, not a fitness influencer”; vârste variate (25–65), kilograme variate, haine largi de casă.
+- La QA: dacă personajul arată „de sală” (umeri lați, brațe definite, abdomen plat la vedere), se respinge.
