@@ -18,3 +18,16 @@ ATENȚIE: produsul real de la furnizor trebuie să facă exact ce arată videoul
 | 14 dec | ❌ | V3: text fals pe cutia de cereale + al doilea lunchbox în fundal | — | să NU mai cerem cutie de cereale; „no other lunch boxes anywhere in the room” |
 | 14 dec | 📌 | Szasz: produsul nostru trebuie să arate ca cel din reel-ul Dg5ORq2xjs2; concepte „de genul” reel-ului | decizie | — |
 | 14 dec | 📌 | Pentru WarmNest: Seedance 2.5 la 480p (nu Wan), 9:16, audio — 10 s = 30 credite | decizie Szasz | — |
+
+## 15 dec — PRODUSUL REAL (din reel-ul trimis de Szasz) + nișa NURSE
+Reel analizat: referinta/ANALIZA.md (Gymrat, „Comment MACRO”, Poker Face).
+Produs real: bază albă, capac plat gri cu clapetă laterală, afișaj digital touch negru pe colțul capacului, o tavă inox. Lunchbox-ul verde din 14 dec NU mai e valabil.
+Master nurse: product/master-nurse.png — job 5dbfc280-ebd7-46d6-831b-093726cd1da5 (print pastel roz: inimioare, stetoscoape, plasturi, linie EKG).
+Alternativă: product/master-steag.png — job 0dd3a2fc-5283-4339-bc99-4f2c076807ec (steag american vintage, nișa truckers).
+Referință interior (tava deschisă): media 72159d58-2afc-42f7-8e31-bb8d7c84a8f4.
+Video: Seedance 2.5, 480p, omni_reference, 2 × image_references, 10 s = 30 cr.
+Text pe ecran (după reel): „DO NOT show this / to a Nurse… 😭🩺” → „Comment "NURSE" if / you want one! 🤩🛍️”.
+| 15 dec | ✅ (Claude) | Nurse V2 coada la microunde — cel mai bun | în așteptare | — |
+| 15 dec | ❌ | V1: produsul deja în căruț în hook | — | „NO lunch box in the cart” |
+| 15 dec | ❌ | V3: „a bit overweight” iese slab/arătos | — | „clearly overweight, double chin” |
+| 15 dec | ⚠️ | Seedance pune voce chiar dacă ceri „no voices” | — | se scoate sunetul la montaj |
