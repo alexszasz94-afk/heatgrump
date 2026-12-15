@@ -31,3 +31,6 @@ Text pe ecran (după reel): „DO NOT show this / to a Nurse… 😭🩺” → 
 | 15 dec | ❌ | V1: produsul deja în căruț în hook | — | „NO lunch box in the cart” |
 | 15 dec | ❌ | V3: „a bit overweight” iese slab/arătos | — | „clearly overweight, double chin” |
 | 15 dec | ⚠️ | Seedance pune voce chiar dacă ceri „no voices” | — | se scoate sunetul la montaj |
+| 15 dec | 📌 | Szasz: fișă cu logică la deschidere, hook magazin cu cutia pe raft + camera se întoarce, structură hook → showcase, mai complexe, texte sugestive | decizie | — |
+| 15 dec | ✅ (Claude) | Fișa 4 vederi (product/fisa-nurse.png, job ead58861) + cutia (product/cutie-nurse.png, job 945422ee) ca referințe → produs consistent în toate planurile | în așteptare | „The display stays on the base when the lid is open… hinged on the LEFT” |
+| 15 dec | ✅ (Claude) | 15 s hook+showcase, montaj cu text ca în reel (cap 57, cy 0.247, weight 700) + Mariah drop pe tăietură | în așteptare | montaj/mont.sh |
