@@ -34,3 +34,6 @@ Text pe ecran (după reel): „DO NOT show this / to a Nurse… 😭🩺” → 
 | 15 dec | 📌 | Szasz: fișă cu logică la deschidere, hook magazin cu cutia pe raft + camera se întoarce, structură hook → showcase, mai complexe, texte sugestive | decizie | — |
 | 15 dec | ✅ (Claude) | Fișa 4 vederi (product/fisa-nurse.png, job ead58861) + cutia (product/cutie-nurse.png, job 945422ee) ca referințe → produs consistent în toate planurile | în așteptare | „The display stays on the base when the lid is open… hinged on the LEFT” |
 | 15 dec | ✅ (Claude) | 15 s hook+showcase, montaj cu text ca în reel (cap 57, cy 0.247, weight 700) + Mariah drop pe tăietură | în așteptare | montaj/mont.sh |
+| 15 dec | 📌 | V1: tăietură la 4,5 s (1 s după ce camera ajunge pe raft) → showcase de la 7,0 s (montaj/cut_v1.sh) | cerut de Szasz | — |
+| 15 dec | ✅ | Upscale 4K60 (ByteDance aigc) pe clipurile brute, apoi montaj la 2160x3840 (montaj/mont4k.sh) ca textul să rămână clar | cerut de Szasz | — |
+Board: https://claude.ai/artifact/DPwSVvyCrpVHBGrVgkbmNF (copie în board/) — link-uri de descărcare 4K + 1080p pe Higgsfield.
