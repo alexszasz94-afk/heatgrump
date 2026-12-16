@@ -21,3 +21,7 @@ Videourile pot avea „wow” în plus, dar ce se vede trebuie să fie măcar 60
 - Concept v2 (product/concept_in_dus_v2.png) e corect ca montaj: proiectorul e pe peretele lateral, iar imaginea cade pe peretele din spate, cu raza vizibilă în abur. E „100% wow”, adică prea mult: imaginea acoperă tot peretele și e prea luminoasă.
 - Versiunea de 60% pentru videouri: baie cu lumina stinsă, imaginea pe 1/2–2/3 din peretele din spate, fugile faianței vizibile, raza în abur (asta e reală și spectaculoasă), culori vii, dar nu „neon”.
 - Ce NU arătăm: imagine pe tot peretele, imagine clară cu lumina aprinsă, imagine pe sticlă transparentă, video perfect ca la televizor.
+
+## Design v2 (16 dec) — 4 butoane separate (pornire, Bluetooth, play/pause, scenă)
+- product/design_v2_A.png și design_v2_B.png: pietricică/ou crem cu bandă verde-salvie, capul cu lentila rotativ, boxă cu inel de volum, ventuză cu pârghie. Au ieșit direct ca fișe cu toate unghiurile.
+- Problema „cine face duș cu lumina stinsă”: am adăugat lumina Glow de jos (dublă apăsare pe Pornire). Pe pagină scriem cinstit „Best in low light”. Publicul țintă: dușul de seară, de relaxare („everything shower”, self-care), nu dușul grăbit de dimineață.
