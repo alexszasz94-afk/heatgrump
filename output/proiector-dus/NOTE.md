@@ -58,3 +58,9 @@ Videourile pot avea „wow” în plus, dar ce se vede trebuie să fie măcar 60
 - Soluția testată: POV (filmezi tu din duș, privind peretele), fără oameni în rază; proiectorul în colț, lângă peretele din spate. Test nano_banana_3 vs gpt_image_2_6 în in-folosire-v5/.
 - Rezultat v5 (POV): mult mai coerent, fără umbre greșite. nano_banana_3 = mai realist (lumină pe faianță, fugi vizibile); gpt_image_2_6 = mai colorat/„wow”, dar arată mai AI.
 - Greșeala mea în promptul v5: am pus proiectorul „lângă colțul peretelui din spate” — de acolo ar lovi peretele aproape paralel și n-ar umple peretele. Corect: proiectorul pe peretele lateral, APROAPE DE INTRARE (lângă cameră), deci în POV se vede doar la marginea din stânga, iar lentila e întoarsă spre peretele din spate.
+
+## v6 (16 dec) — REZOLVAT: poziția proiectorului spre perete
+- Problema: niciun model nu nimerea orientarea (Szasz: „poziția spre perete nu o nimerește niciunul”). Cauza: dacă lentila e spre peretele din spate și filmăm de la intrare, lentila NU se vede, dar modelele vor mereu s-o arate.
+- Soluția: o poză de REFERINȚĂ DE POZIȚIE, product/REF_cap_intors_spre_perete.png (job 83ffcb74-285b-4a1d-ba0a-eb604b64594c): proiectorul pe faianță, văzut din spate-lateral, capul întors, lentila ascunsă, lumina cade în față pe faianță.
+- În scene: image_references = MASTER + REF poziție, iar în prompt: „EXACTLY like the second reference image, in EXACTLY that pose… LENS IS NOT VISIBLE”. Rezultat in-folosire-v6/: corect la ambele.
+- De acum: pentru orice unghi al proiectorului facem ÎNTÂI referința de poziție, apoi scena (și la video).
