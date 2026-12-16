@@ -36,3 +36,10 @@ Videourile pot avea „wow” în plus, dar ce se vede trebuie să fie măcar 60
 - product/MASTER.png (job 4ec69bf6-a9af-49b9-84ad-4cad26aba732): capul se rotește, întors ~30° spre dreapta. E referința pentru TOATE videourile (image_references).
 - product/FISA_UNGHIURI.png (job f23fba7b-56d9-4f73-969a-76f667a718d9): față, cap rotit stânga/dreapta, înclinat în sus, spate cu ventuza, dedesubt cu Glow + USB-C.
 - Regula lui Szasz: capul TREBUIE să fie rotativ (stânga-dreapta + sus-jos), ca să muți proiecția unde vrei. În videouri arătăm mâna care rotește capul și imaginea care se mută pe perete.
+
+## Poze în folosire (16 dec) — in-folosire/, nano_banana_3 high, ref MASTER
+- 01–06 = varianta realistă (imaginea ~1/3 din perete), 07–11 = varianta „wow” (2/3 din perete, lumina se revarsă pe tot dușul).
+- Cele mai tari: 07 recif (tot dușul devine subacvatic), 08 cascada Bali (apa de la duș se aliniază cu cascada), 09 cer înstelat pe TAVAN (capul înclinat în sus — arată de ce e rotativ).
+- 02 (mâna rotește capul) și 03 (degetul pe Bluetooth, inelul albastru) sunt bune pentru planurile de detaliu din video.
+- Atenție: designul se păstrează bine din MASTER; la 06 și 11 unghiul razei e puțin ciudat (iese aproape paralel cu peretele) — în videouri scriem clar „beam crosses the shower diagonally”.
+- Pentru videouri ținta e între 01 și 07: imaginea pe ~1/2–2/3 din perete (regula de 60%).
