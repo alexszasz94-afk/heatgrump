@@ -25,3 +25,9 @@ Videourile pot avea „wow” în plus, dar ce se vede trebuie să fie măcar 60
 ## Design v2 (16 dec) — 4 butoane separate (pornire, Bluetooth, play/pause, scenă)
 - product/design_v2_A.png și design_v2_B.png: pietricică/ou crem cu bandă verde-salvie, capul cu lentila rotativ, boxă cu inel de volum, ventuză cu pârghie. Au ieșit direct ca fișe cu toate unghiurile.
 - Problema „cine face duș cu lumina stinsă”: am adăugat lumina Glow de jos (dublă apăsare pe Pornire). Pe pagină scriem cinstit „Best in low light”. Publicul țintă: dușul de seară, de relaxare („everything shower”, self-care), nu dușul grăbit de dimineață.
+
+## Design v3 negru (16 dec) — nano_banana_3, thinking_level high, 2k
+- product/negru_A.png (dom de sticlă fumurie complet) și negru_B.png (capul cu lentila încastrat în dom).
+- Merge: 5 butoane exacte cu iconițele corecte (pornire, Bluetooth, play/pause, valuri, bec), lumina Glow de dedesubt, inelul gunmetal, ventuza cu pârghie. Arată premium.
+- Atenție: lentila mare cu inel de lumină tot amintește puțin de o cameră; la poza master se poate face lentila mai lată/ovală.
+- nano_banana_3 cu thinking high respectă mult mai bine numărul de butoane și iconițele decât gpt_image_2_6.

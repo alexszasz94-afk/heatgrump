@@ -9,30 +9,31 @@ Se prinde pe peretele lateral al dușului, sus (cam 1,8–2 m). Proiectează un 
 ## 2. Cum arată (piesele)
 | Piesă | Descriere |
 |---|---|
-| Corp | Capsulă albă mată, cam 12 cm × 9 cm, carcasă etanșă IPX5 (rezistă la stropi și abur, nu se scufundă) |
+| Corp | Capsulă neagră mată soft-touch, cu inel gri-metalic (gunmetal), cap din sticlă fumurie, cam 12 cm × 9 cm, carcasă etanșă IPX5 (rezistă la stropi și abur, nu se scufundă) |
 | Capul cu lentila | Rotund, se rotește stânga-dreapta (340°) și se înclină sus-jos (0–90°), ca să ochești peretele din față |
 | Inel de lumină în jurul lentilei | Arată starea (vezi §4) |
 | Rotița de focalizare | Pe marginea capului, o rotești până imaginea devine clară |
 | Boxa | Grila rotundă din față, 5 W |
 | **Inelul de volum** | Inel rotativ în jurul grilei boxei; îl rotești cu mâna udă (dreapta = mai tare, stânga = mai încet) |
-| 4 butoane mari | Din cauciuc, cu simboluri în relief, se apasă ușor și cu mâinile ude (vezi §3) |
+| 5 butoane mari | Din cauciuc, cu simboluri în relief, se apasă ușor și cu mâinile ude (vezi §3) |
 | Port USB-C | Jos, sub un căpăcel de cauciuc, pentru încărcare |
 | Suport | Ventuză de 10 cm cu pârghie (vacuum) + placă adezivă de rezervă (vezi §6); produsul se prinde în suport cu click și se scoate cu butonul de pe lateral |
 
-## 3. Butoanele — exact ce face fiecare (4 butoane separate, 16 dec)
+## 3. Butoanele — exact ce face fiecare (5 butoane separate, 16 dec)
 | Buton | Apăsare scurtă | Apăsare lungă (2 s) | Dublă apăsare |
 |---|---|---|---|
-| ⏻ **Pornire** | Stinge/aprinde DOAR proiecția (muzica merge mai departe) | Pornește / oprește tot aparatul | Lumina „Glow” de jos: 3 trepte (slab → mediu → oprit) |
+| ⏻ **Pornire** | Stinge/aprinde DOAR proiecția (muzica merge mai departe) | Pornește / oprește tot aparatul | — |
 | ᛒ **Bluetooth** | Arată starea (inelul se aprinde albastru dacă e conectat) | Intră în împerecherea cu telefonul (inelul clipește albastru); dacă era conectat, se deconectează | — |
 | ⏯ **Play / Pause** | Play sau pauză la muzică | — | Melodia următoare (triplă apăsare = melodia anterioară) |
 | ≋ **Scenă** | Peisajul următor | Mod „Auto”: schimbă peisajul singur la 3 min | Pornește/oprește sunetul scenei (valuri, ploaie, păsări) |
+| 💡 **Lumină (Glow)** | Lumina caldă de sub aparat: slab → mediu → tare → oprit | Lumina se potrivește cu culorile scenei (ex. roz la apus) | — |
 
 - **Volumul** se dă din inelul care se rotește în jurul boxei sau din telefon.
 - Butoanele sunt mari, din cauciuc, cu simboluri în relief, ca să le simți și cu ochii închiși sau cu mâna udă.
 - Fără telefon, merge cu sunetul de fundal al scenei (ex. valuri la plajă).
 
 ## 3b. Lumina „Glow” (răspuns la: „cine face duș cu lumina stinsă?”)
-- Sub corp e un LED cald, îndreptat în jos, spre podea (nu spre peretele cu imaginea). Luminează dușul cât să vezi totul (șampon, burete), fără să spele imaginea de pe perete.
+- Are buton separat (al 5-lea). Sub corp e un LED cald, îndreptat în jos, spre podea (nu spre peretele cu imaginea). Luminează dușul cât să vezi totul (șampon, burete), fără să spele imaginea de pe perete.
 - Cum îl folosești: stingi lumina mare din baie, iar dușul rămâne luminat de Glow + de imaginea proiectată (ca o cameră cu televizorul pornit).
 - Cu lumina mare aprinsă, imaginea se vede slab. Cinstit, pe pagină scriem: „Best in low light”.
 - Timerul de 30 min trece în aplicație.
@@ -87,4 +88,4 @@ Proiectorul · suportul cu ventuză · placa adezivă de rezervă · cablul USB-
 
 - **La 300–500 de bucăți** costul ajunge cam la **$36–42 cu transport**. La vânzare cu $89, rămân cam $47–53 pe bucată înainte de reclame.
 - **Investiție la început:** matrița pentru carcasă, cam $3.000–8.000 o singură dată. Ca să pornim fără matriță: căutăm un proiector-capsulă care există deja (ex. rotund, cu cap rotativ, „portable mini projector 360”) și cerem doar etanșare, ventuză și logo.
-- **Ce cerem furnizorului:** modul HY300 cu baterie, carcasă IPX5 cu ventilator în labirint, geam anti-aburire, inel de volum, 4 butoane de cauciuc (pornire, Bluetooth, play/pause, scenă), cele 12 scene încărcate, ventuză cu pârghie + placă VHB, logo-ul nostru.
+- **Ce cerem furnizorului:** modul HY300 cu baterie, carcasă IPX5 cu ventilator în labirint, geam anti-aburire, inel de volum, 5 butoane de cauciuc (pornire, Bluetooth, play/pause, scenă, lumină), cele 12 scene încărcate, ventuză cu pârghie + placă VHB, logo-ul nostru.
