@@ -31,3 +31,8 @@ Videourile pot avea „wow” în plus, dar ce se vede trebuie să fie măcar 60
 - Merge: 5 butoane exacte cu iconițele corecte (pornire, Bluetooth, play/pause, valuri, bec), lumina Glow de dedesubt, inelul gunmetal, ventuza cu pârghie. Arată premium.
 - Atenție: lentila mare cu inel de lumină tot amintește puțin de o cameră; la poza master se poate face lentila mai lată/ovală.
 - nano_banana_3 cu thinking high respectă mult mai bine numărul de butoane și iconițele decât gpt_image_2_6.
+
+## ALES: design negru B (16 dec) — MASTER
+- product/MASTER.png (job 4ec69bf6-a9af-49b9-84ad-4cad26aba732): capul se rotește, întors ~30° spre dreapta. E referința pentru TOATE videourile (image_references).
+- product/FISA_UNGHIURI.png (job f23fba7b-56d9-4f73-969a-76f667a718d9): față, cap rotit stânga/dreapta, înclinat în sus, spate cu ventuza, dedesubt cu Glow + USB-C.
+- Regula lui Szasz: capul TREBUIE să fie rotativ (stânga-dreapta + sus-jos), ca să muți proiecția unde vrei. În videouri arătăm mâna care rotește capul și imaginea care se mută pe perete.
