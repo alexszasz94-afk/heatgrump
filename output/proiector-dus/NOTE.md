@@ -50,3 +50,11 @@ Videourile pot avea „wow” în plus, dar ce se vede trebuie să fie măcar 60
   2. Blocul REALISM: „real unedited iPhone photo… lived-in bathroom”, șampoane în nișă, burete, picături pe ușă, prosop/covoraș; lumină de proiector pe faianță cu fugile vizibile.
 - Rezultat: toate 6 au lentila spre perete și proiecția pe tot peretele din spate. Obiectul negru de lângă proiector din unele poze e REFLEXIA lui în panoul de sticlă (normal), nu un al doilea aparat.
 - Acest bloc GEOMETRY + REALISM se folosește de acum în toate prompturile video.
+
+## v3/v4 (16 dec) — oameni în fața proiecției: NU merge cu AI-ul de imagini
+- Raza corectă (abia vizibilă, colorată) merge când scrii „NO white spotlight cone… faint multicolored rays fading within half a meter”.
+- Mărimea: „15 cm tall, a little bigger than a soda can, two stacked subway tiles tall” → iese corect.
+- Oamenii în fața peretelui proiectat: AI-ul pune umbre duble/greșite și întoarce lentila spre cameră. Szasz: „umbra n-are cum să fie dacă nu sunt în fața proiectorului”.
+- Soluția testată: POV (filmezi tu din duș, privind peretele), fără oameni în rază; proiectorul în colț, lângă peretele din spate. Test nano_banana_3 vs gpt_image_2_6 în in-folosire-v5/.
+- Rezultat v5 (POV): mult mai coerent, fără umbre greșite. nano_banana_3 = mai realist (lumină pe faianță, fugi vizibile); gpt_image_2_6 = mai colorat/„wow”, dar arată mai AI.
+- Greșeala mea în promptul v5: am pus proiectorul „lângă colțul peretelui din spate” — de acolo ar lovi peretele aproape paralel și n-ar umple peretele. Corect: proiectorul pe peretele lateral, APROAPE DE INTRARE (lângă cameră), deci în POV se vede doar la marginea din stânga, iar lentila e întoarsă spre peretele din spate.

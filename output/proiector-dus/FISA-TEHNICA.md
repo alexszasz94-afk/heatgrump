@@ -9,7 +9,7 @@ Se prinde pe peretele lateral al dușului, sus (cam 1,8–2 m). Proiectează un 
 ## 2. Cum arată (piesele)
 | Piesă | Descriere |
 |---|---|
-| Corp | Capsulă neagră mată soft-touch, cu inel gri-metalic (gunmetal), cap din sticlă fumurie, cam 12 cm × 9 cm, carcasă etanșă IPX5 (rezistă la stropi și abur, nu se scufundă) |
+| Corp | Capsulă neagră mată soft-touch, cu inel gri-metalic (gunmetal), cap din sticlă fumurie, cam 15 cm × 9 cm (puțin mai mare decât o doză de suc), carcasă etanșă IPX5 (rezistă la stropi și abur, nu se scufundă) |
 | Capul cu lentila | Rotund, se rotește stânga-dreapta (340°) și se înclină sus-jos (0–90°), ca să ochești peretele din față |
 | Inel de lumină în jurul lentilei | Arată starea (vezi §4) |
 | Rotița de focalizare | Pe marginea capului, o rotești până imaginea devine clară |
