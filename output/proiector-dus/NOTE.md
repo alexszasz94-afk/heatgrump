@@ -43,3 +43,10 @@ Videourile pot avea „wow” în plus, dar ce se vede trebuie să fie măcar 60
 - 02 (mâna rotește capul) și 03 (degetul pe Bluetooth, inelul albastru) sunt bune pentru planurile de detaliu din video.
 - Atenție: designul se păstrează bine din MASTER; la 06 și 11 unghiul razei e puțin ciudat (iese aproape paralel cu peretele) — în videouri scriem clar „beam crosses the shower diagonally”.
 - Pentru videouri ținta e între 01 și 07: imaginea pe ~1/2–2/3 din perete (regula de 60%).
+
+## Poze în folosire v2 (16 dec) — in-folosire-v2/ (cerința lui Szasz: lentila spre perete, proiecție pe TOT peretele, mult mai realist)
+- Prompturile sunt în in-folosire-v2/requests.json. Ce a rezolvat problema:
+  1. Blocul GEOMETRY: camera e în afara ușii și se uită la peretele din spate; proiectorul e pe peretele STÂNG, aproape de cameră, cu capul ROTIT ca lentila să privească peretele din spate (nu spre cameră); raza pornește din lentilă și trece în diagonală.
+  2. Blocul REALISM: „real unedited iPhone photo… lived-in bathroom”, șampoane în nișă, burete, picături pe ușă, prosop/covoraș; lumină de proiector pe faianță cu fugile vizibile.
+- Rezultat: toate 6 au lentila spre perete și proiecția pe tot peretele din spate. Obiectul negru de lângă proiector din unele poze e REFLEXIA lui în panoul de sticlă (normal), nu un al doilea aparat.
+- Acest bloc GEOMETRY + REALISM se folosește de acum în toate prompturile video.
