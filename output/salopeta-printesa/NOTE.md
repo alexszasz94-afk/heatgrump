@@ -18,6 +18,9 @@ Proporții de adult OK (prompt: „ADULT WOMEN'S proportions: long legs”).
 ## Descriere produs (aceeași în fiecare prompt) — de fixat după alegere
 
 ## Ce merge
+- SEEDANCE 2.5 (18 dec, Szasz: „cu seedance 480p, mai mare grijă la logică”): respectă logica MULT mai bine decât Wan 3.0 — pornește cu salopeta la genunchi (colanți gri vizibili), apoi pieptar → bretele pe rând. Cheia: blocuri „STATE AT X s:” după fiecare pas + „each step starts only from the state left by the previous step”. Cost 3 cr/s la 480p (16 s = 48 cr).
+- 3 persoane / 3 culori (video3): 6 image_references (3 fișe + 3 personaje), mapare explicită „LEFT woman = @Image4 wears ... from @Image1” + „only ONE woman moves at a time” → zero amestecări de culori.
+- Muzică Disney (Szasz: „melodie populară de la Disney”): let-it-go.mp3, refrenul „Let it go” la 63,6 s în piesă, pus pe tăietura de după hook. Text cu txt_original.py la cy≈0,09 (deasupra capetelor).
 - video1b (18 dec, Szasz: „refă, atenție la logica mișcărilor, personaj din cele 50”): personaj_05 ca @Image2 lângă fișă = fața păstrată perfect. Logica bretelelor corectă.
 - video1 (Golden Rose): 1 clip Wan 3.0 Prime 15 s, fișa ca image_references, prompt pe secunde (video1/prompt.txt) → bun din prima. Replici exacte, steag, bretele în X la spate.
 - „one step closer to the camera” = apropiere naturală fără zoom (bun pentru detalii).
@@ -25,6 +28,9 @@ Proporții de adult OK (prompt: „ADULT WOMEN'S proportions: long legs”).
 - Prompt master cu fiecare detaliu din reel (bretele stretch cu dungi + cataramă + clips, buzunar cu clapă, 2 fermoare laterale, manșete jogger) → ambele poze au toate detaliile.
 
 ## Ce nu merge
+- „walks up close to the camera” (video2) → fața iese din cadru. Data viitoare: „stops 1.5 m from the camera, framed from head to hips”.
+- Bretelele la spate ies drepte, nu în X, când nu se cere explicit într-un plan separat.
+- ATENȚIE: Let It Go e muzică Disney cu drepturi — pe Facebook/Instagram reelul poate fi mutat sau blocat la promovare; sigur e s-o pui din biblioteca de muzică a Instagram la postare.
 - v1: promptul descria REZULTATUL („snaps the clips”) → bretelele au apărut singure prinse, efect înainte de cauză. Soluție (v1b, merge): STARTING STATE explicit + fiecare mișcare a mâinii pe secunde + „every result happens only AFTER the hand movement that causes it” + „straps never appear or clip by themselves”.
 - v1: trepied la talie + pas spre cameră → cap tăiat. Soluție: trepied la piept, 2,5 m, „head NEVER leaves the frame”.
 - „overalls only pulled up to mid-thighs at 0 s” nu e respectat complet de Wan (pornește aproape de talie).
