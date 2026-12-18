@@ -17,6 +17,9 @@ Proporții de adult OK (prompt: „ADULT WOMEN'S proportions: long legs”).
 
 ## Descriere produs (aceeași în fiecare prompt) — de fixat după alegere
 
+## REȚETA VIDEO (18 dec, Szasz — de acum mereu)
+Pentru FIECARE video: personaj nou + cameră nouă → B-roll NOU (broll/prompt-v2-template.txt, 8 s: se îmbracă de la genunchi → prim-plan clips + broderie → se învârte → glezne) + scena 2 NOUĂ (treburi prin casă, 6 s, B-roll-ul ca @Video1) + HOOK făcut cu ACELAȘI personaj, în aceeași casă. Nu se mai refolosesc B-roll-uri între personaje. Steag discret. Cost ≈ 24 + 18 + 15 = ~57 cr/video (Seedance 480p).
+
 ## Ce merge
 - Concepte cu WTF și fără multe vorbe (Szasz: „concepte mai bune, fără prea mult vorbit”): video4 frig la Rockefeller în rochie → acasă în salopetă (2 planuri într-un clip Seedance, tăietură la 5 s, aceeași persoană); video5 străina din Target („Wait, where did you get those?!”). Ambele cu logica bună din prima.
 - SEEDANCE 2.5 (18 dec, Szasz: „cu seedance 480p, mai mare grijă la logică”): respectă logica MULT mai bine decât Wan 3.0 — pornește cu salopeta la genunchi (colanți gri vizibili), apoi pieptar → bretele pe rând. Cheia: blocuri „STATE AT X s:” după fiecare pas + „each step starts only from the state left by the previous step”. Cost 3 cr/s la 480p (16 s = 48 cr).
@@ -29,6 +32,7 @@ Proporții de adult OK (prompt: „ADULT WOMEN'S proportions: long legs”).
 - Prompt master cu fiecare detaliu din reel (bretele stretch cu dungi + cataramă + clips, buzunar cu clapă, 2 fermoare laterale, manșete jogger) → ambele poze au toate detaliile.
 
 ## Ce nu merge
+- 18 dec (Szasz): steagul american pus prea evident (steag mare pe verandă, 2 steaguri pe șemineu). De acum: „AMERICAN FLAG: subtle only — at most one small flag far in the background, never in the foreground, never centered, never a big flag; barely noticeable”.
 - „walks up close to the camera” (video2) → fața iese din cadru. Data viitoare: „stops 1.5 m from the camera, framed from head to hips”.
 - Bretelele la spate ies drepte, nu în X, când nu se cere explicit într-un plan separat.
 - ATENȚIE: Let It Go e muzică Disney cu drepturi — pe Facebook/Instagram reelul poate fi mutat sau blocat la promovare; sigur e s-o pui din biblioteca de muzică a Instagram la postare.

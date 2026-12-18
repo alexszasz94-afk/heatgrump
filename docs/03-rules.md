@@ -194,3 +194,5 @@ Sursa: memoria Cowork + sesiunea 16–29 sept. Regula mai nouă bate regula mai 
 - 14 dec 2026 — Personajele NU arată de sală/model: oameni obișnuiți din SUA, corp normal neantrenat, vârste și kilograme variate (detalii în workflow-ugc/METODA-NOASTRA.md §9).
 
 - 16 dec 2026: Analizează realismul la ORICE poză/video, înainte de prompt și după generare (fizica luminii, geometrie/orientare, loc locuit, „ar ieși așa pe un telefon real?”). Detalii: workflow-ugc/METODA-NOASTRA.md §10.
+- 18 dec 2026 (Szasz): steagul american DISCRET — cel mult unul mic, departe în fundal, niciodată în prim-plan sau centrat, niciodată mare (în videourile salopetei era „prea evident”).
+- 18 dec 2026 (Szasz): B-roll-ul se face MEREU nou pentru fiecare personaj + cameră (îmbrăcare + prim-planuri + învârtire, apoi scena 2 cu treburi prin casă), iar hook-ul se face cu ACELAȘI personaj. Rețeta: output/salopeta-printesa/NOTE.md + broll/README.md.
