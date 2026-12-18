@@ -22,4 +22,4 @@ Szasz (18 dec): „la un b-roll trebuie să fie 3 scene cu zoom, scenele să fie
 - Unboxing accelerat 1,5x (apăsarea la 3,53 s → muzica „din boxă” la 3,55 s, plin la 4,75 s).
 - Fiecare scenă: 2 s de mers lent accelerat la 1,5 s (apropierea pare mai dinamică).
 - Cascada NU imediat după pornire (pornirea arată deja cascada Bali).
-- Muzica e PROVIZORIE (Mariah). Piesa cerută: ANOTR ft. 54 Ultra – „Talk To You” (YouTube ajUMhpotf8k) — YouTube a blocat descărcarea din cloud; când Szasz pune mp3-ul în heatgrump-studio/music/, se reface mixul.
+- Muzica: ANOTR ft. 54 Ultra – „Talk To You” (heatgrump-studio/music/yt/anotr-talk-to-you.mp3). La apăsare (3,55 s) pornesc 1,2 s din build-up (129,8 s) ca din difuzorul mic; DROP-ul (131,0 s = 2:11, intră basul) cade exact la 4,75 s când muzica se deschide plin.

@@ -116,3 +116,4 @@ Structură (inspirat de RedRitual: hook WTF + produs + showcase la final):
 - Muzica: ANOTR ft. 54 Ultra – „Talk To You” (youtube.com/watch?v=ajUMhpotf8k). YouTube cere „sign in to confirm you're not a bot” din cloud → trebuie mp3-ul de la Szasz.
 - Showcase: MAX 1,5 s per scenă; B-roll rapid (broll/RAPID_*).
 - De acum: planuri mai de aproape CU PERSONAJUL ÎN DUȘ, fără NSFW. Cum: costum de baie întreg închis (ca la RedRitual) sau cadru doar de la umeri în sus/profil, abur, persoana lângă peretele cu proiectorul (în afara razei); NU „bare skin”, NU spate gol mare, NU halat dat jos în cadru. Seedance a respins „bare wet shoulders” (job 693d9dc2).
+- Muzica nouă: heatgrump-studio/music/yt/anotr-talk-to-you.mp3 (de la Szasz). Drop-uri: 14,75 s și 131,0 s (principalul, după pauza 73–112 s). În RAPID_*: build-up 129,8 s „din difuzor” la apăsare, drop la deschiderea plină.
