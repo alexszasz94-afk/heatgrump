@@ -74,3 +74,13 @@ Videourile pot avea „wow” în plus, dar ce se vede trebuie să fie măcar 60
 - Seedance 2.5 480p, 14 s, un singur prompt cu 10 planuri (rețeta RedRitual): a mers din prima, după ce am scos umerii goi (NSFW).
 - Montaj: montaj/video2-montaj.mp4 — 1080x1920, txt_original.py (cap 48, cy 0.27): „The problem 🚿” 0,3–2,95 → „vs...” 3–8,45 → „The solution 😳” din 8,5 s; Mariah drop 53,4 s pe „vs...” (muzica pornește de la 50,4 s), volum 0,55, sunetul original 0,8.
 - Caption: montaj/caption_video2.txt. Analiza: video2/analiza_v2.md.
+
+## video3 = montaj final (18 dec) ✅ — montaj/video3-montaj.mp4 (21,5 s)
+Structură (inspirat de RedRitual: hook WTF + produs + showcase la final):
+- 0–5 s HOOK nou (video3/hook_copil.mp4, job 7c79b024): băiat de 8 ani în pijama cu dinozauri deschide ușa băii, dușul gol e junglă. Voce: Whisper aude „...jungle in the bathroom!” (începutul neclar) → subtitrare pe ecran cu replica întreagă.
+- 5–10,7 s: din video2 (3–8,67 s): unboxing, ventuză, click, rotire cap, întrerupător. Fără muzică, doar sunete.
+- 10,7–14,5 s: din video2 (9,17–13 s): apasă butonul la 11,5 s → cascada Bali.
+- 14,5–21,5 s SHOWCASE (video3/showcase.mp4, job d01efa39): butonul cu valuri: Bali → recif → Santorini, ea în halat lângă perete cu fața luminată, larg de la ușă cu steag american.
+- MUZICA „din boxă”: Mariah pornește EXACT la apăsare (11,55 s, de la 53,35 s = drop-ul). Primele 1,6 s: mono, highpass 300 + lowpass 4500 + ecou de baie = sună ca din difuzorul mic din duș; de la 13,05 s se deschide plin (highpass 120, ecou ușor). Sunetul original scade la 0,25 după apăsare. alimiter la final.
+- Texte (txt_original.py, cap 48, cy 0.27): „My son walked into|the bathroom... 👀” → „"Mom, why is there a|JUNGLE in the bathroom?!" 😭” → „Here's what I installed 👀” → „Bali mode: ON 🔥” → „12 worlds. 1 button. 😳” → „Comment BALI for the link 🔥”.
+- Caption: montaj/caption_video3.txt. Cost lot: hook 15 + showcase 21 = ~36 cr.
