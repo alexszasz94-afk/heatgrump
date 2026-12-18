@@ -17,6 +17,9 @@ Proporții de adult OK (prompt: „ADULT WOMEN'S proportions: long legs”).
 
 ## Descriere produs (aceeași în fiecare prompt) — de fixat după alegere
 
+## REȚETA VIDEO (18 dec, Szasz — de acum mereu)
+Pentru FIECARE video: personaj nou + cameră nouă → B-roll NOU (broll/prompt-v2-template.txt, 8 s: se îmbracă de la genunchi → prim-plan clips + broderie → se învârte → glezne) + scena 2 NOUĂ (treburi prin casă, 6 s, B-roll-ul ca @Video1) + HOOK făcut cu ACELAȘI personaj, în aceeași casă. Nu se mai refolosesc B-roll-uri între personaje. Steag discret. Cost ≈ 24 + 18 + 15 = ~57 cr/video (Seedance 480p).
+
 ## Ce merge
 - Concepte cu WTF și fără multe vorbe (Szasz: „concepte mai bune, fără prea mult vorbit”): video4 frig la Rockefeller în rochie → acasă în salopetă (2 planuri într-un clip Seedance, tăietură la 5 s, aceeași persoană); video5 străina din Target („Wait, where did you get those?!”). Ambele cu logica bună din prima.
 - SEEDANCE 2.5 (18 dec, Szasz: „cu seedance 480p, mai mare grijă la logică”): respectă logica MULT mai bine decât Wan 3.0 — pornește cu salopeta la genunchi (colanți gri vizibili), apoi pieptar → bretele pe rând. Cheia: blocuri „STATE AT X s:” după fiecare pas + „each step starts only from the state left by the previous step”. Cost 3 cr/s la 480p (16 s = 48 cr).
