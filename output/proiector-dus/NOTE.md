@@ -117,3 +117,8 @@ Structură (inspirat de RedRitual: hook WTF + produs + showcase la final):
 - Showcase: MAX 1,5 s per scenă; B-roll rapid (broll/RAPID_*).
 - De acum: planuri mai de aproape CU PERSONAJUL ÎN DUȘ, fără NSFW. Cum: costum de baie întreg închis (ca la RedRitual) sau cadru doar de la umeri în sus/profil, abur, persoana lângă peretele cu proiectorul (în afara razei); NU „bare skin”, NU spate gol mare, NU halat dat jos în cadru. Seedance a respins „bare wet shoulders” (job 693d9dc2).
 - Muzica nouă: heatgrump-studio/music/yt/anotr-talk-to-you.mp3 (de la Szasz). Drop-uri: 14,75 s și 131,0 s (principalul, după pauza 73–112 s). În RAPID_*: build-up 129,8 s „din difuzor” la apăsare, drop la deschiderea plină.
+
+## 18 dec — TEST B-roll cu personaj în duș ✅ (broll/TEST_personaj23.mp4, 10,3 s)
+- Personaj 23 (feae8cac) ca image_reference, costum de baie negru întreg cu bretele late și decolteu închis, cadre de la umeri în sus/profil → NU a fost respins (job 9074c2a1).
+- 3 planuri: profil sub duș cu reciful și țestoasa (lumina se unduiește pe față) · peste umăr spre aurora · întinde mâna spre meduze.
+- Realism: imaginea cade și pe ea (e în rază) dar umbra ei pe perete lipsește. Apa de la duș abia se vede → data viitoare „water clearly pouring over her head and shoulders”.
