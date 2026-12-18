@@ -111,3 +111,8 @@ Structură (inspirat de RedRitual: hook WTF + produs + showcase la final):
 - Fiecare B-roll = unboxing+pornire (comun) + un showcase, cu muzica deja pusă. Vezi broll/README.md.
 - Exagerare acceptată: imaginea curge și pe podea.
 - 18 dec (2): Szasz: „la un b-roll 3 scene cu zoom, animate” → 6 scene noi (5 s, 90 cr) + cele 3 vechi = BROLL_A/B/C (19,2 s fiecare), vezi broll/README.md. Prompt comun: „THE PROJECTED SCENE IS A LIVE MOVING VIDEO, clearly animated the whole time” + mers lent cu paralaxă.
+
+## Reguli noi (18 dec, Szasz)
+- Muzica: ANOTR ft. 54 Ultra – „Talk To You” (youtube.com/watch?v=ajUMhpotf8k). YouTube cere „sign in to confirm you're not a bot” din cloud → trebuie mp3-ul de la Szasz.
+- Showcase: MAX 1,5 s per scenă; B-roll rapid (broll/RAPID_*).
+- De acum: planuri mai de aproape CU PERSONAJUL ÎN DUȘ, fără NSFW. Cum: costum de baie întreg închis (ca la RedRitual) sau cadru doar de la umeri în sus/profil, abur, persoana lângă peretele cu proiectorul (în afara razei); NU „bare skin”, NU spate gol mare, NU halat dat jos în cadru. Seedance a respins „bare wet shoulders” (job 693d9dc2).

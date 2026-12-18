@@ -12,3 +12,14 @@ Szasz (18 dec): „la un b-roll trebuie să fie 3 scene cu zoom, scenele să fie
 - Muzica e DEJA în B-roll: Mariah „din boxă” pornește la 5,3 s (apăsarea), plin de la 6,8 s, fade la final.
 - Unboxing comun: video5/problem_solution.mp4 (job a2ce53db) 3,75–12,4 s.
 - Scene (sc_*.mp4): recif 21e660e8, aurora 76c60b9e, apus 91cdfbe5, cascada 5a57f988, balena 1d444c3e, galaxie 0a0a5794, meduze 0355afec, santorini 50f6d755, hawaii 86d85c5f.
+
+## RAPID (18 dec, Szasz: „max 1,5 s per showcase”, „lucrurile să se miște rapid”) ⭐ de folosit
+| Fișier | Durată | Scene |
+|---|---|---|
+| RAPID_A_recif-aurora-apus.mp4 | 10,3 s | unboxing 1,5x → recif · aurora · apus |
+| RAPID_B_balena-galaxie-hawaii.mp4 | 10,3 s | unboxing 1,5x → balenă · galaxie · Hawaii |
+| RAPID_C_meduze-santorini-cascada.mp4 | 10,3 s | unboxing 1,5x → meduze · Santorini · cascadă |
+- Unboxing accelerat 1,5x (apăsarea la 3,53 s → muzica „din boxă” la 3,55 s, plin la 4,75 s).
+- Fiecare scenă: 2 s de mers lent accelerat la 1,5 s (apropierea pare mai dinamică).
+- Cascada NU imediat după pornire (pornirea arată deja cascada Bali).
+- Muzica e PROVIZORIE (Mariah). Piesa cerută: ANOTR ft. 54 Ultra – „Talk To You” (YouTube ajUMhpotf8k) — YouTube a blocat descărcarea din cloud; când Szasz pune mp3-ul în heatgrump-studio/music/, se reface mixul.
