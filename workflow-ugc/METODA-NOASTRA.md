@@ -61,3 +61,10 @@ După generare, compari rezultatul cu fiecare punct de mai sus și notezi în `N
 - „Mereu faci cu personaje care se vede că fac sală.” NU mai facem oameni atletici, mușchiuloși, cu corp de model sau de influencer fitness.
 - În prompt scrii explicit: „average everyday American, normal untrained body (soft build, a bit of belly is fine), no visible muscle definition, not a model, not a fitness influencer”; vârste variate (25–65), kilograme variate, haine largi de casă.
 - La QA: dacă personajul arată „de sală” (umeri lați, brațe definite, abdomen plat la vedere), se respinge.
+
+## 10. Analiza de realism la ORICE (16 dec, Szasz)
+„Trebuie mereu să analizezi realismul la orice.” La fiecare poză și video, ÎNAINTE de prompt și DUPĂ generare, verifici și scrii în NOTE.md:
+- **Fizica luminii:** de unde vine lumina, ce culoare are, cât de puternică e realist (ex. raza unui proiector: abia vizibilă, colorată ca imaginea, nu un con alb de lanternă).
+- **Geometria:** obiectul e orientat spre ce afectează (lentila spre peretele pe care proiectează, mâna pe butonul pe care îl apasă), umbre și reflexii la locul lor.
+- **Locul:** arată locuit și real (obiecte normale, imperfecțiuni), nu un render de catalog.
+- **Ar ieși așa pe un telefon real?** Dacă nu, rescrii promptul înainte să plătești.

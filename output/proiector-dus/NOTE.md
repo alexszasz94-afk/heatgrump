@@ -1,0 +1,71 @@
+# Proiector de duș cu peisaje video + boxă (produs nou, 16 dec 2026)
+
+## Ideea (Szasz)
+Proiector video montat ÎN duș (ventuză/suport pe perete), proiectează peisaje animate de vară (Ibiza, plajă) pe peretele opus + muzică Bluetooth. Țintă: producție + transport ≤ $40, vânzare $89.
+
+## Concept v1 (gpt_image_2_6, 2k, high)
+- product/concept_produs_v1.png — capsulă albă etanșă, cap rotativ cu lentilă, boxă în față, 3 butoane, ventuză cu click.
+- product/concept_in_dus_v1.png — duș american, proiectorul sus în colț, plajă la apus pe faianța opusă.
+
+## Ce merge / ce nu merge
+- Merge: produsul arată credibil, iar scena din duș are efectul „wow”.
+- Nu merge: în scenă proiectorul are alt design (spot pe braț), nu cel din poza produsului. La scenă trebuie folosită poza master ca referință.
+- Atenție: imaginea proiectată iese prea perfectă (ca un tablou). În videouri trebuie să arate ca un proiector real: puțin moale, cu fugile de faianță vizibile.
+- Produsul seamănă puțin cu o cameră de supraveghere; capul ar trebui făcut mai „proiector” (lentilă mai mică, mai lată).
+
+## Riscuri tehnice (de spus furnizorului)
+Căldură într-o carcasă etanșă (are nevoie de ventilator cu labirint), lentila se aburește (geam anti-fog sau încălzit), alimentare doar pe baterie/USB-C, fără priză în duș, umbra omului pe imagine (montaj sus, proiectare în jos în diagonală).
+
+## Regula de realism pentru acest produs (16 dec, Szasz)
+Videourile pot avea „wow” în plus, dar ce se vede trebuie să fie măcar 60% real.
+- Concept v2 (product/concept_in_dus_v2.png) e corect ca montaj: proiectorul e pe peretele lateral, iar imaginea cade pe peretele din spate, cu raza vizibilă în abur. E „100% wow”, adică prea mult: imaginea acoperă tot peretele și e prea luminoasă.
+- Versiunea de 60% pentru videouri: baie cu lumina stinsă, imaginea pe 1/2–2/3 din peretele din spate, fugile faianței vizibile, raza în abur (asta e reală și spectaculoasă), culori vii, dar nu „neon”.
+- Ce NU arătăm: imagine pe tot peretele, imagine clară cu lumina aprinsă, imagine pe sticlă transparentă, video perfect ca la televizor.
+
+## Design v2 (16 dec) — 4 butoane separate (pornire, Bluetooth, play/pause, scenă)
+- product/design_v2_A.png și design_v2_B.png: pietricică/ou crem cu bandă verde-salvie, capul cu lentila rotativ, boxă cu inel de volum, ventuză cu pârghie. Au ieșit direct ca fișe cu toate unghiurile.
+- Problema „cine face duș cu lumina stinsă”: am adăugat lumina Glow de jos (dublă apăsare pe Pornire). Pe pagină scriem cinstit „Best in low light”. Publicul țintă: dușul de seară, de relaxare („everything shower”, self-care), nu dușul grăbit de dimineață.
+
+## Design v3 negru (16 dec) — nano_banana_3, thinking_level high, 2k
+- product/negru_A.png (dom de sticlă fumurie complet) și negru_B.png (capul cu lentila încastrat în dom).
+- Merge: 5 butoane exacte cu iconițele corecte (pornire, Bluetooth, play/pause, valuri, bec), lumina Glow de dedesubt, inelul gunmetal, ventuza cu pârghie. Arată premium.
+- Atenție: lentila mare cu inel de lumină tot amintește puțin de o cameră; la poza master se poate face lentila mai lată/ovală.
+- nano_banana_3 cu thinking high respectă mult mai bine numărul de butoane și iconițele decât gpt_image_2_6.
+
+## ALES: design negru B (16 dec) — MASTER
+- product/MASTER.png (job 4ec69bf6-a9af-49b9-84ad-4cad26aba732): capul se rotește, întors ~30° spre dreapta. E referința pentru TOATE videourile (image_references).
+- product/FISA_UNGHIURI.png (job f23fba7b-56d9-4f73-969a-76f667a718d9): față, cap rotit stânga/dreapta, înclinat în sus, spate cu ventuza, dedesubt cu Glow + USB-C.
+- Regula lui Szasz: capul TREBUIE să fie rotativ (stânga-dreapta + sus-jos), ca să muți proiecția unde vrei. În videouri arătăm mâna care rotește capul și imaginea care se mută pe perete.
+
+## Poze în folosire (16 dec) — in-folosire/, nano_banana_3 high, ref MASTER
+- 01–06 = varianta realistă (imaginea ~1/3 din perete), 07–11 = varianta „wow” (2/3 din perete, lumina se revarsă pe tot dușul).
+- Cele mai tari: 07 recif (tot dușul devine subacvatic), 08 cascada Bali (apa de la duș se aliniază cu cascada), 09 cer înstelat pe TAVAN (capul înclinat în sus — arată de ce e rotativ).
+- 02 (mâna rotește capul) și 03 (degetul pe Bluetooth, inelul albastru) sunt bune pentru planurile de detaliu din video.
+- Atenție: designul se păstrează bine din MASTER; la 06 și 11 unghiul razei e puțin ciudat (iese aproape paralel cu peretele) — în videouri scriem clar „beam crosses the shower diagonally”.
+- Pentru videouri ținta e între 01 și 07: imaginea pe ~1/2–2/3 din perete (regula de 60%).
+
+## Poze în folosire v2 (16 dec) — in-folosire-v2/ (cerința lui Szasz: lentila spre perete, proiecție pe TOT peretele, mult mai realist)
+- Prompturile sunt în in-folosire-v2/requests.json. Ce a rezolvat problema:
+  1. Blocul GEOMETRY: camera e în afara ușii și se uită la peretele din spate; proiectorul e pe peretele STÂNG, aproape de cameră, cu capul ROTIT ca lentila să privească peretele din spate (nu spre cameră); raza pornește din lentilă și trece în diagonală.
+  2. Blocul REALISM: „real unedited iPhone photo… lived-in bathroom”, șampoane în nișă, burete, picături pe ușă, prosop/covoraș; lumină de proiector pe faianță cu fugile vizibile.
+- Rezultat: toate 6 au lentila spre perete și proiecția pe tot peretele din spate. Obiectul negru de lângă proiector din unele poze e REFLEXIA lui în panoul de sticlă (normal), nu un al doilea aparat.
+- Acest bloc GEOMETRY + REALISM se folosește de acum în toate prompturile video.
+
+## v3/v4 (16 dec) — oameni în fața proiecției: NU merge cu AI-ul de imagini
+- Raza corectă (abia vizibilă, colorată) merge când scrii „NO white spotlight cone… faint multicolored rays fading within half a meter”.
+- Mărimea: „15 cm tall, a little bigger than a soda can, two stacked subway tiles tall” → iese corect.
+- Oamenii în fața peretelui proiectat: AI-ul pune umbre duble/greșite și întoarce lentila spre cameră. Szasz: „umbra n-are cum să fie dacă nu sunt în fața proiectorului”.
+- Soluția testată: POV (filmezi tu din duș, privind peretele), fără oameni în rază; proiectorul în colț, lângă peretele din spate. Test nano_banana_3 vs gpt_image_2_6 în in-folosire-v5/.
+- Rezultat v5 (POV): mult mai coerent, fără umbre greșite. nano_banana_3 = mai realist (lumină pe faianță, fugi vizibile); gpt_image_2_6 = mai colorat/„wow”, dar arată mai AI.
+- Greșeala mea în promptul v5: am pus proiectorul „lângă colțul peretelui din spate” — de acolo ar lovi peretele aproape paralel și n-ar umple peretele. Corect: proiectorul pe peretele lateral, APROAPE DE INTRARE (lângă cameră), deci în POV se vede doar la marginea din stânga, iar lentila e întoarsă spre peretele din spate.
+
+## v6 (16 dec) — REZOLVAT: poziția proiectorului spre perete
+- Problema: niciun model nu nimerea orientarea (Szasz: „poziția spre perete nu o nimerește niciunul”). Cauza: dacă lentila e spre peretele din spate și filmăm de la intrare, lentila NU se vede, dar modelele vor mereu s-o arate.
+- Soluția: o poză de REFERINȚĂ DE POZIȚIE, product/REF_cap_intors_spre_perete.png (job 83ffcb74-285b-4a1d-ba0a-eb604b64594c): proiectorul pe faianță, văzut din spate-lateral, capul întors, lentila ascunsă, lumina cade în față pe faianță.
+- În scene: image_references = MASTER + REF poziție, iar în prompt: „EXACTLY like the second reference image, in EXACTLY that pose… LENS IS NOT VISIBLE”. Rezultat in-folosire-v6/: corect la ambele.
+- De acum: pentru orice unghi al proiectorului facem ÎNTÂI referința de poziție, apoi scena (și la video).
+
+## v7 (18 dec) — „să se vadă în tot dușul”: proiecție în COLȚ
+- Truc real: proiectorul ochește colțul din dreapta-spate → o singură imagine se întinde pe 2 pereți (spate + dreapta), se îndoaie în colț; aburul, apa și podeaua iau culorile.
+- Rezultat: 02_recif_colt = cea mai bună (2 pereți + podea, poziția corectă, lentila ascunsă); 03_aurora_colt = bună; 01_plaja_colt = mai slabă (imaginea e doar o bandă la mijloc, se vede tocul ușii).
+- Realism (cinstit): un proiector de ~200 lumeni cu lentilă normală NU umple 2 pereți + podeaua atât de luminos; asta e nivelul „wow” din reclamă. În realitate: imagine mare pe colț, ~1/2–2/3 din asta, cu lumina stinsă. Dacă vrem să fie mai aproape, lentila trebuie să fie wide-angle (short-throw) — de cerut furnizorului.
