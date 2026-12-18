@@ -100,3 +100,8 @@ Structură (inspirat de RedRitual: hook WTF + produs + showcase la final):
 - Problema refăcută: video5/problema_abur.mp4 (job 0e889516): proiector alb de sufragerie pe blat, aburit, ea îl atinge, se stinge. Folosit doar prim-planul (planul larg arăta imaginea prea bine).
 - SHOWCASE video5/showcase_spa.mp4 (job 1621c741): aurora → galaxie → balenă → tavan înstelat, în baia spa. Degetul tot pe lateral, nu pe butoane (mic).
 - Montaje: montaj/video5-magazin.mp4 (20,2 s, text constant „Found this at the store|and HAD to try it 😳”) și montaj/video6-problem-solution.mp4 (17,2 s, „The problem 🚿” → „vs...” → „The solution 😳” ca la RedRitual). Muzica din boxă la apăsare în ambele.
+
+## 18 dec — B-roll-uri refolosibile + showcase v2
+- Szasz: „dacă facem 3 b-roll-uri bune e de ajuns să le tot folosim” → broll/README.md.
+- Showcase v2 (job a96f365c, broll/broll2_showcase.mp4): 3 planuri lungi — pisică-de-mare, apus auriu de jos, aurora + ea în halat. Mai frumos decât v1. Defecte: la apus imaginea urcă și pe tavan; ea stă spre mijloc, nu lângă perete.
+- Montajele video5-magazin (22,1 s) și video6-problem-solution (19,1 s) refăcute cu showcase v2.
