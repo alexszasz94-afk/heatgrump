@@ -64,3 +64,8 @@ Videourile pot avea „wow” în plus, dar ce se vede trebuie să fie măcar 60
 - Soluția: o poză de REFERINȚĂ DE POZIȚIE, product/REF_cap_intors_spre_perete.png (job 83ffcb74-285b-4a1d-ba0a-eb604b64594c): proiectorul pe faianță, văzut din spate-lateral, capul întors, lentila ascunsă, lumina cade în față pe faianță.
 - În scene: image_references = MASTER + REF poziție, iar în prompt: „EXACTLY like the second reference image, in EXACTLY that pose… LENS IS NOT VISIBLE”. Rezultat in-folosire-v6/: corect la ambele.
 - De acum: pentru orice unghi al proiectorului facem ÎNTÂI referința de poziție, apoi scena (și la video).
+
+## v7 (18 dec) — „să se vadă în tot dușul”: proiecție în COLȚ
+- Truc real: proiectorul ochește colțul din dreapta-spate → o singură imagine se întinde pe 2 pereți (spate + dreapta), se îndoaie în colț; aburul, apa și podeaua iau culorile.
+- Rezultat: 02_recif_colt = cea mai bună (2 pereți + podea, poziția corectă, lentila ascunsă); 03_aurora_colt = bună; 01_plaja_colt = mai slabă (imaginea e doar o bandă la mijloc, se vede tocul ușii).
+- Realism (cinstit): un proiector de ~200 lumeni cu lentilă normală NU umple 2 pereți + podeaua atât de luminos; asta e nivelul „wow” din reclamă. În realitate: imagine mare pe colț, ~1/2–2/3 din asta, cu lumina stinsă. Dacă vrem să fie mai aproape, lentila trebuie să fie wide-angle (short-throw) — de cerut furnizorului.
