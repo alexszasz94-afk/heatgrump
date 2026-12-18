@@ -38,3 +38,28 @@ Split test: „Would your partner love this or hate the water bill? 😂👇”
 
 ## Cost estimat
 ~33 s de generare × 3 cr/s = **~100 de credite** la 480p, plus ~6 poze de referință (~15–20 cr). Finalizarea la 1080p, doar pentru planurile aprobate, se plătește separat.
+
+---
+
+# Concept v2 — după rețeta care a mers la RedRitual (red light de duș) ⭐ RECOMANDAT
+Sursă: `output/red-light-dus/NOTE.md`. Acolo a mers din prima un SINGUR prompt cu 10 planuri pe 13 s + textul „The problem → vs... → The solution 😳” + drop-ul Mariah pe „vs...”.
+
+**Durată:** ~14 s, un singur clip (apoi refacem separat doar planul greșit) · Seedance 2.5 480p · un personaj obișnuit din SUA (sau unul din cele 50 ale lui Szasz)
+
+| # | Sec. | Plan | Text pe ecran |
+|---|---|---|---|
+| 1 | 0–2 | PROBLEMA: duș cu lumina aprinsă, faianță albă plictisitoare; telefonul pe chiuvetă în pungă de plastic cântă înfundat, o picătură îl lovește, iar mâna udă se întinde și dă greș când încearcă să schimbe melodia. | `The problem 🚿` |
+| 2 | 2–3 | Telefonul alunecă de pe marginea chiuvetei în chiuvetă (fără să se spargă). | |
+| 3 | 3–4,5 | Mâna în halat alb trage săculețul de satin negru de pe o cutie neagră. | `vs...` (drop muzică) |
+| 4 | 4,5–6 | Scoate proiectorul negru din spumă. | |
+| 5 | 6–7,5 | Lipește ventuza cu pârghie pe faianță, sus pe peretele lateral; apasă pârghia. | |
+| 6 | 7,5–8,5 | Prinde proiectorul în suport cu click și rotește capul spre colț (lentila nu mai e spre cameră). | |
+| 7 | 8,5–9,5 | Degetul stinge întrerupătorul de pe hol → baia se face întunecată. | `The solution 😳` |
+| 8 | 9,5–11 | Degetul apasă pornirea → colțul dușului devine Bali: cascadă pe 2 pereți, lumină verde-turcoaz peste tot, muzica pornește din proiector. | |
+| 9 | 11–13 | Larg de la ușă: dușul complet transformat, apa sclipește, aburul colorat. | |
+| 10 | 13–14 | Umeri uzi din spate, persoana stă LÂNGĂ peretele cu proiectorul (în afara razei), se uită la cascadă. | |
+
+**Varianta B (hook de magazin, ca „Target” de la RedRitual):** două prietene la raft în magazin cu cutii negre; una citește cutia și zice „Wait… it plays Bali IN the shower?” → tăietură pe planurile 7–9. Vocea se verifică cu Whisper.
+
+**Realism verificat:** capul e rotit manual la planul 6 (nu singur); la planul 10 persoana e lângă proiector, deci nu face umbră pe imagine; telefonul nu se strică (fără dramă falsă); lumina se stinge ÎNAINTE de proiecție.
+**Cost:** 14 s × 3 cr = ~42 cr la 480p (+ varianta B ~30 cr).
