@@ -15,3 +15,11 @@ Fix v2: planul 1 continuă până pune bretelele stânga (STATE AT END exact = S
 - brollB2_raw.mp4 — personaj_31, dormitor — job d302d8d0-3588-43ec-8512-fb1e7f77febd
 Rămas minor: planul 4 (picioare) — nu se ridică vizibil pe vârfuri; B2: cadrul de aproape taie la bărbie.
 Exemple: montaj/combo_frig+brollA2.mp4, montaj/combo_target+brollB2.mp4.
+
+## Scena 2 — treburi prin casă (18 dec, Szasz: „combinat cu o scenă 2 în care umblă prin casă, face treburi, să fie natural”)
+Seedance 2.5 480p, 6 s, 18 cr/clip, cu B-roll-ul v2 ca @Video1 (video_references = job id) „ONLY for face, hair, outfit, room and light — do NOT copy its movements” → aceeași persoană, aceeași cameră și lumină.
+- scene2A_raw.mp4 — job 4855c9c0-aa8d-4fc0-93d3-cbe17da3e4d2 — cară coșul de rufe prin living (din spate, bretele X) → împăturește un prosop lângă canapea. Minor: în plan 1 nu se vede când lasă coșul, apare pus pe canapea după tăietură.
+- scene2B_raw.mp4 — job 166dbb7a-c1b6-493b-ba32-98e9bd0baae7 — face patul (mișcare slabă, e departe) → ia cana și iese pe ușă (bretele X la spate, trandafiri).
+Steag: acum discret (mic, pe pervaz/raft în fundal) — regula din 18 dec.
+PACHET FINAL B-roll: broll_complet_A.mp4 (13,6 s) / broll_complet_B.mp4 (14,1 s) = B-roll v2 + scena 2, sunet natural, fără muzică.
+Exemple video complet: montaj/final_frig+broll_complet_A.mp4 (18,6 s), montaj/final_target+broll_complet_B.mp4 (20,7 s).

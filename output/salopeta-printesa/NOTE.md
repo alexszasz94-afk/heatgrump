@@ -29,6 +29,7 @@ Proporții de adult OK (prompt: „ADULT WOMEN'S proportions: long legs”).
 - Prompt master cu fiecare detaliu din reel (bretele stretch cu dungi + cataramă + clips, buzunar cu clapă, 2 fermoare laterale, manșete jogger) → ambele poze au toate detaliile.
 
 ## Ce nu merge
+- 18 dec (Szasz): steagul american pus prea evident (steag mare pe verandă, 2 steaguri pe șemineu). De acum: „AMERICAN FLAG: subtle only — at most one small flag far in the background, never in the foreground, never centered, never a big flag; barely noticeable”.
 - „walks up close to the camera” (video2) → fața iese din cadru. Data viitoare: „stops 1.5 m from the camera, framed from head to hips”.
 - Bretelele la spate ies drepte, nu în X, când nu se cere explicit într-un plan separat.
 - ATENȚIE: Let It Go e muzică Disney cu drepturi — pe Facebook/Instagram reelul poate fi mutat sau blocat la promovare; sigur e s-o pui din biblioteca de muzică a Instagram la postare.
