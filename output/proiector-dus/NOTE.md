@@ -127,3 +127,4 @@ Structură (inspirat de RedRitual: hook WTF + produs + showcase la final):
 - Prompt: blocul WATER („rainfall ON the whole time, water CLEARLY pours over her head, face and shoulders, streams down wet hair, drops glowing in projection colors”) → fața și părul ude se văd; apa curge vizibil din para de duș. Încă nu pică perfect „pe ea” la toate planurile.
 - p08 cu costum cu bretele respins după generare; refăcut cu p33 în rash guard cu mânecă lungă → OK. De acum: rash guard sau costum închis + cadre de la umeri.
 - Realism: imaginea cade pe ea (e în rază); la galaxie (p05) apare și umbra ei pe perete — corect.
+- 18 dec FULL_1-3: tăieturi (sursă → secunde): p33 unboxing 0–8,9 (apăsare 8,7), scene 9,7–11 / 11,1–12,4 / 12,5–13,9 / 13,9–15; p23 0–5,9 (5,6), 6,2–7,7 / 9,6–11,1 / 12–13,5 / 13,9–15; p05 0–6,9 (6,6), 8–9,5 / 10,4–11,9 / 12–13 / 13,2–14,7. Seedance face unboxing-ul mai lung decât cere promptul (6–9 s) → se accelerează la montaj.

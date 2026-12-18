@@ -33,3 +33,12 @@ Szasz (18 dec): „la un b-roll trebuie să fie 3 scene cu zoom, scenele să fie
 - Toate: unboxing 1,5x → apăsare 3,53 s → ANOTR „Talk To You” din difuzor → drop la 4,75 s → 3 planuri cu personajul.
 - Joburi: p05 60a03f17, p33 67f5a69e, p09 fb0b3f9f, p23 (test) 9074c2a1. RESPINS: p08 cu costum cu bretele (ae28f4d8, „output may contain sensitive content”).
 - Anti-NSFW care a mers 100%: tricou de înot negru cu mânecă lungă și guler rotund (rash guard) — p33 a trecut din prima.
+
+## FULL (18 dec) ⭐⭐⭐ — fiecare B-roll cu UNBOXING PROPRIU + showcase mai wow (Szasz: „de fiecare dată și partea cu unboxing”)
+Un singur clip Seedance de 15 s per personaj (același om de la unboxing la final), tăiat: unboxing 1,5x → apăsare → ANOTR din difuzor → drop → 4 scene ≤1,5 s.
+| Fișier | Personaj | Durată | Showcase |
+|---|---|---|---|
+| FULL_1_p33_balena-valuri-galaxie-aurora.mp4 | 33 | 11,0 s | balena deasupra capului · valuri bioluminescente · rotește capul → stele pe tavan · râde sub aurora |
+| FULL_2_p23_cascada-manta-stele-apus.mp4 | 23 | 9,5 s | cascada din profil · pisică-de-mare · Calea Lactee pe tavan · apus |
+| FULL_3_p05_meduze-testoasa-aurora.mp4 | 05 | 10,1 s | meduze neon în jurul ei · țestoasă · mâna sus · aurora |
+Joburi: p33 4a33bc70, p23 f3850890, p05 08483144. Script de tăiere: tăieturile sunt în NOTE.md.
