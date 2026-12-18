@@ -110,3 +110,4 @@ Structură (inspirat de RedRitual: hook WTF + produs + showcase la final):
 - 3 showcase-uri „apropiere lentă + 3D” (Szasz: „asta cu zoomul pe showcase îmi place, mai ales dacă arată un pic 3D”): un singur plan de 8 s, mers lent fără zoom, paralaxă cu eucalipt/sticlă/apă în prim-plan, proiecția pe colț „ca o fereastră”. Recif, aurora, apus. Fără oameni.
 - Fiecare B-roll = unboxing+pornire (comun) + un showcase, cu muzica deja pusă. Vezi broll/README.md.
 - Exagerare acceptată: imaginea curge și pe podea.
+- 18 dec (2): Szasz: „la un b-roll 3 scene cu zoom, animate” → 6 scene noi (5 s, 90 cr) + cele 3 vechi = BROLL_A/B/C (19,2 s fiecare), vezi broll/README.md. Prompt comun: „THE PROJECTED SCENE IS A LIVE MOVING VIDEO, clearly animated the whole time” + mers lent cu paralaxă.
