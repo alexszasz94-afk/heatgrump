@@ -1,0 +1,25 @@
+MODEL: seedance_2_5, omni_reference, 480p draft, 9:16, 14 s, generate_audio true
+REFS: 1 MASTER (4ec69bf6) · 2 pose ref head turned to corner (83ffcb74) · 3 Bali corner look (9a03602d)
+
+PROMPT:
+Realistic handheld iPhone home video in a normal lived-in American bathroom with a walk-in shower of white subway tile, a sink vanity next to it. One person only: an ordinary American woman, about 35, average everyday body (not a model, not athletic), messy bun of brown hair, wearing a plain white terry bathrobe. Ten quick shots, hard cuts, each one clear action:
+0-2 s: bathroom ceiling light ON, bright and boring. Close-up of a smartphone inside a clear zip plastic bag lying on the edge of the wet sink, playing music muffled; a water splash hits the bag; her wet hand reaches for it and fumbles.
+2-3 s: the bagged phone slides off the sink edge into the sink basin with a soft plop (it does not break).
+3-4.5 s: close-up on the vanity: her hand (white bathrobe sleeve) pulls a black satin drawstring bag off a matte black box with no text.
+4.5-6 s: she lifts the projector out of black foam inside the box: exactly the projector from reference image 1 (matte black capsule, gunmetal ring, rotating black head, five buttons, knurled volume ring), 15 cm tall, a little bigger than a soda can, held in one hand.
+6-7.5 s: she presses its black lever suction-cup bracket onto the white tile high on the LEFT side wall of the shower and flips the lever down.
+7.5-8.5 s: she clicks the projector into the bracket, then turns its head with her fingers toward the far right corner of the shower, so the lens points away from the camera (pose of reference image 2).
+8.5-9.5 s: close-up: her finger flips the wall light switch OFF; the bathroom goes dark.
+9.5-11 s: her finger presses the power button on the projector; the far right corner of the shower lights up with one continuous projected Bali jungle waterfall spreading across the back wall and the right wall, folding at the corner, exactly like reference image 3; green-turquoise light floods the shower; music starts playing from the projector speaker.
+11-13 s: wide shot from the open shower doorway: the rainfall shower is running in front of the projected waterfall, the projected water moves and falls, steam glows green and turquoise, drops sparkle, wet floor mirrors the colors.
+13-14 s: from behind, her bare wet shoulders and messy bun (bathrobe off, only shoulders visible, tasteful), she stands at the LEFT side next to the projector wall, out of the projection, looking at the waterfall corner in awe.
+PRODUCT RULES: always exactly reference image 1, never change design; once mounted, the lens always points to the corner, never toward the camera; one projector only. Projection light: no white beam, only faint colored haze at the head; picture on tile with grout visible.
+SOUND: ABSOLUTELY NO MUSIC except: muffled phone song 0-3 s, and the song from the projector speaker after 9.5 s (soft tropical house). Action sounds: water splash, plop, satin rustle, suction cup thunk, plastic click, light switch click, shower water hiss. No voice.
+FORBIDDEN: no on-screen text, no captions, no watermark, no logos or readable text on box or phone, no extra fingers, no morphing, no second projector, no person between the projector and the wall, no blur, no grain, tack-sharp.
+
+REALISM CHECK:
+- Phone falls into sink, not on floor; no fake drama. OK
+- Light switch OFF before projector ON. OK
+- Head turned manually at 7.5-8.5 s, lens away afterwards. OK
+- Last shot: she is beside projector wall, not in the beam → no shadow. OK
+- Shoulders only, robe off → tasteful (RedRitual used swimsuit for back risk; here only shoulders).

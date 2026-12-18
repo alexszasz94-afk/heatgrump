@@ -69,3 +69,8 @@ Videourile pot avea „wow” în plus, dar ce se vede trebuie să fie măcar 60
 - Truc real: proiectorul ochește colțul din dreapta-spate → o singură imagine se întinde pe 2 pereți (spate + dreapta), se îndoaie în colț; aburul, apa și podeaua iau culorile.
 - Rezultat: 02_recif_colt = cea mai bună (2 pereți + podea, poziția corectă, lentila ascunsă); 03_aurora_colt = bună; 01_plaja_colt = mai slabă (imaginea e doar o bandă la mijloc, se vede tocul ușii).
 - Realism (cinstit): un proiector de ~200 lumeni cu lentilă normală NU umple 2 pereți + podeaua atât de luminos; asta e nivelul „wow” din reclamă. În realitate: imagine mare pe colț, ~1/2–2/3 din asta, cu lumina stinsă. Dacă vrem să fie mai aproape, lentila trebuie să fie wide-angle (short-throw) — de cerut furnizorului.
+
+## video2 = concept v2 (18 dec) ✅
+- Seedance 2.5 480p, 14 s, un singur prompt cu 10 planuri (rețeta RedRitual): a mers din prima, după ce am scos umerii goi (NSFW).
+- Montaj: montaj/video2-montaj.mp4 — 1080x1920, txt_original.py (cap 48, cy 0.27): „The problem 🚿” 0,3–2,95 → „vs...” 3–8,45 → „The solution 😳” din 8,5 s; Mariah drop 53,4 s pe „vs...” (muzica pornește de la 50,4 s), volum 0,55, sunetul original 0,8.
+- Caption: montaj/caption_video2.txt. Analiza: video2/analiza_v2.md.
