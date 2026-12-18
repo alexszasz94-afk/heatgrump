@@ -105,3 +105,8 @@ Structură (inspirat de RedRitual: hook WTF + produs + showcase la final):
 - Szasz: „dacă facem 3 b-roll-uri bune e de ajuns să le tot folosim” → broll/README.md.
 - Showcase v2 (job a96f365c, broll/broll2_showcase.mp4): 3 planuri lungi — pisică-de-mare, apus auriu de jos, aurora + ea în halat. Mai frumos decât v1. Defecte: la apus imaginea urcă și pe tavan; ea stă spre mijloc, nu lângă perete.
 - Montajele video5-magazin (22,1 s) și video6-problem-solution (19,1 s) refăcute cu showcase v2.
+
+## 18 dec — 3 B-roll-uri finale (broll/BROLL1-3) ✅
+- 3 showcase-uri „apropiere lentă + 3D” (Szasz: „asta cu zoomul pe showcase îmi place, mai ales dacă arată un pic 3D”): un singur plan de 8 s, mers lent fără zoom, paralaxă cu eucalipt/sticlă/apă în prim-plan, proiecția pe colț „ca o fereastră”. Recif, aurora, apus. Fără oameni.
+- Fiecare B-roll = unboxing+pornire (comun) + un showcase, cu muzica deja pusă. Vezi broll/README.md.
+- Exagerare acceptată: imaginea curge și pe podea.

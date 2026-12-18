@@ -1,11 +1,17 @@
-# B-roll-uri refolosibile — proiector de duș (Szasz 18 dec: „3 b-roll-uri bune și le tot folosim”)
-Fiecare video nou = HOOK nou (~15 cr) + aceste B-roll-uri + muzica pornită din boxă la apăsare.
+# B-roll-uri refolosibile — proiector de duș (18 dec)
+Szasz: „3 b-roll-uri bune și le tot folosim” + „b-roll include unboxing și showcase”.
+Fiecare video nou = HOOK nou (~15 cr) lipit ÎN FAȚA unui B-roll. Fără text în B-roll (textul îl pui la montaj, același pe tot videoul).
 
-| # | Fișier | Durată | Ce e | Momente-cheie |
-|---|---|---|---|---|
-| 1 | broll1_unboxing_montaj_pornire.mp4 | 8,65 s | săculeț → cutie → proiector din spumă → ventuză → click + rotire cap → întrerupător → apasă pornirea → cascada Bali pe colț (larg) | apăsarea la 5,25 s (aici pornește muzica „din boxă”); întrerupătorul la 4,25 s |
-| 2 | broll2_showcase.mp4 | 10 s (folosim 0–3,1 / 3,25–6,1 / 6,25–8,75) | pisică-de-mare sub apă, intrare de la ușă → apus auriu văzut de jos → aurora + ea în halat | se pune după B-roll 1 |
-| 3 | (de făcut) | ~8 s | funcțiile: degetul pe butonul Bluetooth (inel albastru), capul rotit spre tavan → cer înstelat, butonul cu bec (Glow) | — |
+| Fișier | Durată | Conținut |
+|---|---|---|
+| **BROLL1_recif.mp4** | 16,7 s | unboxing → ventuză → click + rotire cap → întrerupător → pornire (cascada) → showcase RECIF (apropiere lentă pe lângă eucalipt, țestoasă, raze) |
+| **BROLL2_aurora.mp4** | 16,7 s | același unboxing → showcase AURORA (apropiere lentă, abur verde-violet) |
+| **BROLL3_apus.mp4** | 16,7 s | același unboxing → showcase APUS pe plajă (de jos de lângă bancă, valuri spre cameră) |
 
-Sursă B-roll 1: video5/problem_solution.mp4 (job a2ce53db), 3,75–12,4 s. Sursă B-roll 2: job a96f365c.
-Rețeta muzicii: Mariah de la 53,35 s, 1,5 s „difuzor mic” (mono, highpass 300, lowpass 4500, aecho) apoi plin de la +1,5 s (vezi NOTE.md).
+- Muzica e DEJA în B-roll: Mariah „din boxă” pornește la 5,3 s (momentul apăsării): 1,5 s difuzor mic, apoi plin de la 6,8 s, fade la final.
+- Primele 5,3 s ale B-roll-ului au doar sunete reale (satin, ventuză, click, întrerupător) — hook-ul își păstrează vocea lui.
+- Surse: unboxing = video5/problem_solution.mp4 (job a2ce53db) 3,75–12,4 s; showcase = sc_recif (21e660e8), sc_aurora (76c60b9e), sc_apus (91cdfbe5).
+- Vechi: broll1_unboxing_montaj_pornire.mp4, broll2_showcase.mp4 (showcase v1/v2).
+
+Montaj rapid (hook.mp4 + B-roll + text constant):
+ffmpeg -i hook.mp4 -i broll/BROLL2_aurora.mp4 -i text.png -filter_complex "[0:v]scale=1080:1920,setsar=1,fps=30[a];[a][0:a][1:v][1:a]concat=n=2:v=1:a=1[v0][au];[v0][2]overlay[v]" -map "[v]" -map "[au]" out.mp4
