@@ -122,3 +122,8 @@ Structură (inspirat de RedRitual: hook WTF + produs + showcase la final):
 - Personaj 23 (feae8cac) ca image_reference, costum de baie negru întreg cu bretele late și decolteu închis, cadre de la umeri în sus/profil → NU a fost respins (job 9074c2a1).
 - 3 planuri: profil sub duș cu reciful și țestoasa (lumina se unduiește pe față) · peste umăr spre aurora · întinde mâna spre meduze.
 - Realism: imaginea cade și pe ea (e în rază) dar umbra ei pe perete lipsește. Apa de la duș abia se vede → data viitoare „water clearly pouring over her head and shoulders”.
+
+## 18 dec — 3 B-roll-uri cu personaje (broll/PERSONAJ_1-3) ✅
+- Prompt: blocul WATER („rainfall ON the whole time, water CLEARLY pours over her head, face and shoulders, streams down wet hair, drops glowing in projection colors”) → fața și părul ude se văd; apa curge vizibil din para de duș. Încă nu pică perfect „pe ea” la toate planurile.
+- p08 cu costum cu bretele respins după generare; refăcut cu p33 în rash guard cu mânecă lungă → OK. De acum: rash guard sau costum închis + cadre de la umeri.
+- Realism: imaginea cade pe ea (e în rază); la galaxie (p05) apare și umbra ei pe perete — corect.

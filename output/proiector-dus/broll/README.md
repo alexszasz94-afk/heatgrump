@@ -23,3 +23,13 @@ Szasz (18 dec): „la un b-roll trebuie să fie 3 scene cu zoom, scenele să fie
 - Fiecare scenă: 2 s de mers lent accelerat la 1,5 s (apropierea pare mai dinamică).
 - Cascada NU imediat după pornire (pornirea arată deja cascada Bali).
 - Muzica: ANOTR ft. 54 Ultra – „Talk To You” (heatgrump-studio/music/yt/anotr-talk-to-you.mp3). La apăsare (3,55 s) pornesc 1,2 s din build-up (129,8 s) ca din difuzorul mic; DROP-ul (131,0 s = 2:11, intră basul) cade exact la 4,75 s când muzica se deschide plin.
+
+## PERSONAJ (18 dec) ⭐⭐ cele de folosit (Szasz: „animațiile cu femeia sunt top, așa trebuie să iasă toate”)
+| Fișier | Personaj | Scene (1,5 s fiecare) |
+|---|---|---|
+| PERSONAJ_1_p05_cascada-balena-galaxie.mp4 | 05 (7ef34084) | profil sub duș + cascada · peste umăr spre balenă · mâna spre galaxie |
+| PERSONAJ_2_p33_apus-meduze-aurora.mp4 | 33 (238f0594) | profil, fața udă + apus · meduze · aurora |
+| PERSONAJ_3_p09_santorini-recif-hawaii.mp4 | 09 (7439ffc9) | profil + Santorini · țestoasă pe recif · mâna spre Hawaii noaptea |
+- Toate: unboxing 1,5x → apăsare 3,53 s → ANOTR „Talk To You” din difuzor → drop la 4,75 s → 3 planuri cu personajul.
+- Joburi: p05 60a03f17, p33 67f5a69e, p09 fb0b3f9f, p23 (test) 9074c2a1. RESPINS: p08 cu costum cu bretele (ae28f4d8, „output may contain sensitive content”).
+- Anti-NSFW care a mers 100%: tricou de înot negru cu mânecă lungă și guler rotund (rash guard) — p33 a trecut din prima.
