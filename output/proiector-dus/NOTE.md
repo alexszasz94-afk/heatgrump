@@ -84,3 +84,10 @@ Structură (inspirat de RedRitual: hook WTF + produs + showcase la final):
 - MUZICA „din boxă”: Mariah pornește EXACT la apăsare (11,55 s, de la 53,35 s = drop-ul). Primele 1,6 s: mono, highpass 300 + lowpass 4500 + ecou de baie = sună ca din difuzorul mic din duș; de la 13,05 s se deschide plin (highpass 120, ecou ușor). Sunetul original scade la 0,25 după apăsare. alimiter la final.
 - Texte (txt_original.py, cap 48, cy 0.27): „My son walked into|the bathroom... 👀” → „"Mom, why is there a|JUNGLE in the bathroom?!" 😭” → „Here's what I installed 👀” → „Bali mode: ON 🔥” → „12 worlds. 1 button. 😳” → „Comment BALI for the link 🔥”.
 - Caption: montaj/caption_video3.txt. Cost lot: hook 15 + showcase 21 = ~36 cr.
+
+## video4 = montaj cu hook rechin + showcase wow (18 dec) ✅ — montaj/video4-montaj.mp4 (18,2 s)
+- Szasz: „textul trebuie să rămână la fel tot videoul” → UN singur text pe tot clipul: „POV: you put a projector|IN your shower 😳” (cap 48, cy 0.20).
+- HOOK video4/hook_rechin.mp4 (job f732a289): bărbat în halat deschide ușa dușului, rechinul înoată spre el pe colț, sare înapoi, „NOPE!” (Whisper: „Nope” ✅). Tăiat 2,65–3,9 s: rechinul IEȘEA din perete în 3D (imposibil la proiecție). Vocea „NOPE” pusă cu 0,3 s înaintea imaginii (J-cut) ca să nu se piardă.
+- SHOWCASE video4/showcase_wow.mp4 (job 62db749a): butonul cu valuri (corect pe rândul de butoane!) → aurora pe colț → galaxie → balenă uriașă prin colț → mâna înclină capul și galaxia urcă pe tavan. Tăiat Saturn (arăta desenat, 4,15–4,7 s).
+- Mijlocul: același unboxing/montaj/pornire din video2. Muzica din boxă la 8,35 s.
+- Lecție: la prompturi cu „ceva vine spre cameră” scrie „stays flat on the wall, never comes out of the wall”.
