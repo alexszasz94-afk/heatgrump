@@ -91,3 +91,12 @@ Structură (inspirat de RedRitual: hook WTF + produs + showcase la final):
 - SHOWCASE video4/showcase_wow.mp4 (job 62db749a): butonul cu valuri (corect pe rândul de butoane!) → aurora pe colț → galaxie → balenă uriașă prin colț → mâna înclină capul și galaxia urcă pe tavan. Tăiat Saturn (arăta desenat, 4,15–4,7 s).
 - Mijlocul: același unboxing/montaj/pornire din video2. Muzica din boxă la 8,35 s.
 - Lecție: la prompturi cu „ceva vine spre cameră” scrie „stays flat on the wall, never comes out of the wall”.
+
+## video5 + video6 (18 dec) — baie spa nouă, hook de magazin, problem vs solution
+- Baie nouă (Szasz: „baia trebuie să fie mai drăguță”): video5/ref_baie_spa.png (job 6b19445e) — duș spa, marmură deschisă, negru mat, bancă tec, eucalipt, mobilier stejar, oglindă rotundă, steag american înrămat. Referință în TOATE clipurile noi.
+- HOOK MAGAZIN video5/hook_magazin.mp4 (job cf23a078): blondă citește cutia neagră la raft, „Wait, it plays Bali in the shower?” (Whisper ✅ perfect), prietena își duce mâna la gură.
+- PROBLEM vs SOLUTION video5/problem_solution.mp4 (job a2ce53db): unboxing → ventuză → click + rotire cap → întrerupător → cascada pe colț → ea lângă perete. Planul „problema” din el e slab.
+- Respinse de filtru (prompt): proiector + prelungitor în băltoacă + scântei (e3fdc71b) și scântei la priză (4c211235). ⇒ NU scrie scântei/priză/electric lângă apă.
+- Problema refăcută: video5/problema_abur.mp4 (job 0e889516): proiector alb de sufragerie pe blat, aburit, ea îl atinge, se stinge. Folosit doar prim-planul (planul larg arăta imaginea prea bine).
+- SHOWCASE video5/showcase_spa.mp4 (job 1621c741): aurora → galaxie → balenă → tavan înstelat, în baia spa. Degetul tot pe lateral, nu pe butoane (mic).
+- Montaje: montaj/video5-magazin.mp4 (20,2 s, text constant „Found this at the store|and HAD to try it 😳”) și montaj/video6-problem-solution.mp4 (17,2 s, „The problem 🚿” → „vs...” → „The solution 😳” ca la RedRitual). Muzica din boxă la apăsare în ambele.
