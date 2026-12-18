@@ -18,6 +18,7 @@ Proporții de adult OK (prompt: „ADULT WOMEN'S proportions: long legs”).
 ## Descriere produs (aceeași în fiecare prompt) — de fixat după alegere
 
 ## Ce merge
+- Concepte cu WTF și fără multe vorbe (Szasz: „concepte mai bune, fără prea mult vorbit”): video4 frig la Rockefeller în rochie → acasă în salopetă (2 planuri într-un clip Seedance, tăietură la 5 s, aceeași persoană); video5 străina din Target („Wait, where did you get those?!”). Ambele cu logica bună din prima.
 - SEEDANCE 2.5 (18 dec, Szasz: „cu seedance 480p, mai mare grijă la logică”): respectă logica MULT mai bine decât Wan 3.0 — pornește cu salopeta la genunchi (colanți gri vizibili), apoi pieptar → bretele pe rând. Cheia: blocuri „STATE AT X s:” după fiecare pas + „each step starts only from the state left by the previous step”. Cost 3 cr/s la 480p (16 s = 48 cr).
 - 3 persoane / 3 culori (video3): 6 image_references (3 fișe + 3 personaje), mapare explicită „LEFT woman = @Image4 wears ... from @Image1” + „only ONE woman moves at a time” → zero amestecări de culori.
 - Muzică Disney (Szasz: „melodie populară de la Disney”): let-it-go.mp3, refrenul „Let it go” la 63,6 s în piesă, pus pe tăietura de după hook. Text cu txt_original.py la cy≈0,09 (deasupra capetelor).
