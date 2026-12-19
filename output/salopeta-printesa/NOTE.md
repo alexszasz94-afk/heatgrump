@@ -31,6 +31,10 @@ TOATE PRINȚESELE pe un model (6 aplicații mari din sherpa: fulg, trandafir, pa
 - product/sherpa-TOATE-roz.png — job 5122ea42-de57-4b12-837d-de391002bc5c (bretele satin roz, auriu, manșete albe)
 Prompt: W1 ca referință doar de croială + „Do NOT copy its cowhide…”. Cost 7 cr/poză.
 
+### Colecția aleasă (19 dec, Szasz: „astea îmi plac” = Ice + Green Lily, „îmi trebe doar cel cu galben făcut mai frumos”)
+- Ice: product/sherpa-ice.png (75d4c9d3) • Green Lily: product/sherpa-green-lily.png (a31dbecd)
+- Galben nou, făcut cu Ice + Lily ca referință de stil: product/sherpa-golden-rose-v1.png (job 7667b019-d896-45f4-9ab3-84562b1dfabd — trandafiri mai mici, mulți, manșete crem) și product/sherpa-golden-rose-v2.png (job dfd38f4d-0c29-4a92-aca1-43a0a3a50f62 — trandafiri mari + petale, tiară pe clapă, manșete roșii).
+
 ## REȚETA VIDEO (18 dec, Szasz — de acum mereu)
 Pentru FIECARE video: personaj nou + cameră nouă → B-roll NOU (broll/prompt-v2-template.txt, 8 s: se îmbracă de la genunchi → prim-plan clips + broderie → se învârte → glezne) + scena 2 NOUĂ (treburi prin casă, 6 s, B-roll-ul ca @Video1) + HOOK făcut cu ACELAȘI personaj, în aceeași casă. Nu se mai refolosesc B-roll-uri între personaje. Steag discret. Cost ≈ 24 + 18 + 15 = ~57 cr/video (Seedance 480p).
 
