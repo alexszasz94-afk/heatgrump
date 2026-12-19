@@ -17,6 +17,12 @@ Proporții de adult OK (prompt: „ADULT WOMEN'S proportions: long legs”).
 
 ## Descriere produs (aceeași în fiecare prompt) — de fixat după alegere
 
+## PACHETUL SalopeteSherpa (19 dec, Szasz: „după regulile astea facem videourile la prințesă; model mai bun, cu sherpa”)
+Pachetul (ghid + reguli + prompturi + 2 b-roll aprobate) e la Szasz; reguli cheie preluate: sherpa creț gros, poză master ghost-mannequin cu „linie semnătură” vizibilă de departe + detalii mici pt prim-planuri; video = HOOK + B-ROLL din 8 tăieturi rapide (îmbrăcare până la talie → strânge sherpa → detaliu design → mâini în buzunare → 4 cadre de folosire reală în frig); 20% spațiu sus pt text; candid, nu se uită la cameră; FĂRĂ prinsul bretelelor pe cameră („no clicks, no snaps, no buckle sounds”); aceleași haine scrise de 2 ori; fără bokeh/grading; loc real cu nume (oraș/stat), nou la fiecare reel; CTA prințesă: Comment „PRINCESS” 👑.
+Poze master noi (gpt_image_2 2K, W1 Rodeo Queen ca referință DOAR de croială — media 8e5ed1f8-8d2e-4fd6-9e26-abe34264ff74):
+- product/sherpa-A-perle.png — job e826f087-85ee-4904-bb8d-9b3c4de9db9c — sherpa galben-auriu, perle pe clapă și pe buzunare, coroniță + trandafir brodat, nasturi-coroniță, bretele satin auriu, charm-uri coroniță, manșete roșii, boboci de trandafir pe picioare.
+- product/sherpa-B-trandafiri.png — job 8e563f55-562e-4bcb-96ba-c91a9c3dddd3 — sherpa galben cu TRANDAFIRI MARI roșii din sherpa (ca petele de vacă la W1), clapă cu tresă aurie + coroniță, bretele roșii, nasturi și charm-uri coroniță, manșete roșii.
+
 ## REȚETA VIDEO (18 dec, Szasz — de acum mereu)
 Pentru FIECARE video: personaj nou + cameră nouă → B-roll NOU (broll/prompt-v2-template.txt, 8 s: se îmbracă de la genunchi → prim-plan clips + broderie → se învârte → glezne) + scena 2 NOUĂ (treburi prin casă, 6 s, B-roll-ul ca @Video1) + HOOK făcut cu ACELAȘI personaj, în aceeași casă. Nu se mai refolosesc B-roll-uri între personaje. Steag discret. Cost ≈ 24 + 18 + 15 = ~57 cr/video (Seedance 480p).
 
