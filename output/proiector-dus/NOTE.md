@@ -105,3 +105,26 @@ Structură (inspirat de RedRitual: hook WTF + produs + showcase la final):
 - Szasz: „dacă facem 3 b-roll-uri bune e de ajuns să le tot folosim” → broll/README.md.
 - Showcase v2 (job a96f365c, broll/broll2_showcase.mp4): 3 planuri lungi — pisică-de-mare, apus auriu de jos, aurora + ea în halat. Mai frumos decât v1. Defecte: la apus imaginea urcă și pe tavan; ea stă spre mijloc, nu lângă perete.
 - Montajele video5-magazin (22,1 s) și video6-problem-solution (19,1 s) refăcute cu showcase v2.
+
+## 18 dec — 3 B-roll-uri finale (broll/BROLL1-3) ✅
+- 3 showcase-uri „apropiere lentă + 3D” (Szasz: „asta cu zoomul pe showcase îmi place, mai ales dacă arată un pic 3D”): un singur plan de 8 s, mers lent fără zoom, paralaxă cu eucalipt/sticlă/apă în prim-plan, proiecția pe colț „ca o fereastră”. Recif, aurora, apus. Fără oameni.
+- Fiecare B-roll = unboxing+pornire (comun) + un showcase, cu muzica deja pusă. Vezi broll/README.md.
+- Exagerare acceptată: imaginea curge și pe podea.
+- 18 dec (2): Szasz: „la un b-roll 3 scene cu zoom, animate” → 6 scene noi (5 s, 90 cr) + cele 3 vechi = BROLL_A/B/C (19,2 s fiecare), vezi broll/README.md. Prompt comun: „THE PROJECTED SCENE IS A LIVE MOVING VIDEO, clearly animated the whole time” + mers lent cu paralaxă.
+
+## Reguli noi (18 dec, Szasz)
+- Muzica: ANOTR ft. 54 Ultra – „Talk To You” (youtube.com/watch?v=ajUMhpotf8k). YouTube cere „sign in to confirm you're not a bot” din cloud → trebuie mp3-ul de la Szasz.
+- Showcase: MAX 1,5 s per scenă; B-roll rapid (broll/RAPID_*).
+- De acum: planuri mai de aproape CU PERSONAJUL ÎN DUȘ, fără NSFW. Cum: costum de baie întreg închis (ca la RedRitual) sau cadru doar de la umeri în sus/profil, abur, persoana lângă peretele cu proiectorul (în afara razei); NU „bare skin”, NU spate gol mare, NU halat dat jos în cadru. Seedance a respins „bare wet shoulders” (job 693d9dc2).
+- Muzica nouă: heatgrump-studio/music/yt/anotr-talk-to-you.mp3 (de la Szasz). Drop-uri: 14,75 s și 131,0 s (principalul, după pauza 73–112 s). În RAPID_*: build-up 129,8 s „din difuzor” la apăsare, drop la deschiderea plină.
+
+## 18 dec — TEST B-roll cu personaj în duș ✅ (broll/TEST_personaj23.mp4, 10,3 s)
+- Personaj 23 (feae8cac) ca image_reference, costum de baie negru întreg cu bretele late și decolteu închis, cadre de la umeri în sus/profil → NU a fost respins (job 9074c2a1).
+- 3 planuri: profil sub duș cu reciful și țestoasa (lumina se unduiește pe față) · peste umăr spre aurora · întinde mâna spre meduze.
+- Realism: imaginea cade și pe ea (e în rază) dar umbra ei pe perete lipsește. Apa de la duș abia se vede → data viitoare „water clearly pouring over her head and shoulders”.
+
+## 18 dec — 3 B-roll-uri cu personaje (broll/PERSONAJ_1-3) ✅
+- Prompt: blocul WATER („rainfall ON the whole time, water CLEARLY pours over her head, face and shoulders, streams down wet hair, drops glowing in projection colors”) → fața și părul ude se văd; apa curge vizibil din para de duș. Încă nu pică perfect „pe ea” la toate planurile.
+- p08 cu costum cu bretele respins după generare; refăcut cu p33 în rash guard cu mânecă lungă → OK. De acum: rash guard sau costum închis + cadre de la umeri.
+- Realism: imaginea cade pe ea (e în rază); la galaxie (p05) apare și umbra ei pe perete — corect.
+- 18 dec FULL_1-3: tăieturi (sursă → secunde): p33 unboxing 0–8,9 (apăsare 8,7), scene 9,7–11 / 11,1–12,4 / 12,5–13,9 / 13,9–15; p23 0–5,9 (5,6), 6,2–7,7 / 9,6–11,1 / 12–13,5 / 13,9–15; p05 0–6,9 (6,6), 8–9,5 / 10,4–11,9 / 12–13 / 13,2–14,7. Seedance face unboxing-ul mai lung decât cere promptul (6–9 s) → se accelerează la montaj.
