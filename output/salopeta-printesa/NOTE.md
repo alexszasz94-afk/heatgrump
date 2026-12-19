@@ -23,6 +23,14 @@ Poze master noi (gpt_image_2 2K, W1 Rodeo Queen ca referință DOAR de croială 
 - product/sherpa-A-perle.png — job e826f087-85ee-4904-bb8d-9b3c4de9db9c — sherpa galben-auriu, perle pe clapă și pe buzunare, coroniță + trandafir brodat, nasturi-coroniță, bretele satin auriu, charm-uri coroniță, manșete roșii, boboci de trandafir pe picioare.
 - product/sherpa-B-trandafiri.png — job 8e563f55-562e-4bcb-96ba-c91a9c3dddd3 — sherpa galben cu TRANDAFIRI MARI roșii din sherpa (ca petele de vacă la W1), clapă cu tresă aurie + coroniță, bretele roșii, nasturi și charm-uri coroniță, manșete roșii.
 
+### Modele prințesă sherpa (19 dec, Szasz: „mai multe modele de prințesă… cu toate prințesele, 3 modele, 3 culori”)
+Separate (stil per prințesă, fără nume/personaje): sherpa-ice (fulgi albi, job 75d4c9d3-ecf1-4a62-81b8-48c1ca11a813), sherpa-blush-rose (trandafiri roz + dantelă, f38f00f0-56bb-4f95-834b-07641ace7825), sherpa-lavender-lantern (sori aurii, 8fd97db9-80af-4a1c-a5d0-a71f659270c4), sherpa-ocean-pearl (scoici + perle, 3fc980a6-d167-4552-880d-d1d31583c500), sherpa-green-lily (nuferi, a31dbecd-e85c-4c7b-a679-bf66fb2f99b5).
+TOATE PRINȚESELE pe un model (6 aplicații mari din sherpa: fulg, trandafir, pantof de cristal, felinar cu soare, scoică cu perle, nufăr; stele mici, clapă cu perle + coroniță, nasturi-coroniță, charm-uri coroniță):
+- product/sherpa-TOATE-galben.png — job f9cbdef6-2f88-4418-bf8c-4d33952f7d98 (bretele satin auriu, manșete roșii)
+- product/sherpa-TOATE-ice.png — job 9bb39b6a-1b1f-41bc-9d6a-98b13f5208bb (bretele satin alb, argintiu, manșete albe)
+- product/sherpa-TOATE-roz.png — job 5122ea42-de57-4b12-837d-de391002bc5c (bretele satin roz, auriu, manșete albe)
+Prompt: W1 ca referință doar de croială + „Do NOT copy its cowhide…”. Cost 7 cr/poză.
+
 ## REȚETA VIDEO (18 dec, Szasz — de acum mereu)
 Pentru FIECARE video: personaj nou + cameră nouă → B-roll NOU (broll/prompt-v2-template.txt, 8 s: se îmbracă de la genunchi → prim-plan clips + broderie → se învârte → glezne) + scena 2 NOUĂ (treburi prin casă, 6 s, B-roll-ul ca @Video1) + HOOK făcut cu ACELAȘI personaj, în aceeași casă. Nu se mai refolosesc B-roll-uri între personaje. Steag discret. Cost ≈ 24 + 18 + 15 = ~57 cr/video (Seedance 480p).
 
