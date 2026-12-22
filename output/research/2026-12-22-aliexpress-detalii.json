@@ -1,0 +1,3694 @@
+[{
+  "productId": "3256813145687764",
+  "url": "https://www.aliexpress.com/item/3256813145687764.html",
+  "status": "ok",
+  "title": "Wearable Heated Blanket: Electric Robe Throw with Foot Pockets Fast Heating Blanket with Sleeves, 6 Heat Levels & 1-10 Hours",
+  "currency": "USD",
+  "price": {
+    "min": 113.09,
+    "max": 113.09
+  },
+  "originalPrice": {
+    "min": 226.2,
+    "max": 226.2
+  },
+  "discountPercent": 50,
+  "isNewShopperPrice": false,
+  "rating": 5,
+  "reviewCount": 17,
+  "sold": "364 sold",
+  "soldCount": 364,
+  "wishlistCount": 323,
+  "totalStock": 458,
+  "images": [
+    "https://ae-pic-a1.aliexpress-media.com/kf/Sc2501e65af104cf8bfe2c3166bed7ba2u.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S3f1a1d2892ae4bd68bb8382cd8974b33w.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/Sea22ea70237941be8919b1426e1b5cb2a.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/Sd14199c3969d407fa223cc17bdf49627T.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S94aa1cf8d61247b18129d1d6af9a5222y.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/Sbf4c449e1d79469695bb3bca0c56cdb43.jpg"
+  ],
+  "video": "https://video.aliexpress-media.com/play/u/ae_sg_item/3000001513184/p/1/e/6/t/10301/1100190102578.mp4",
+  "categoryId": "200038143",
+  "categoryPath": "15/200033149/200039143/200038143",
+  "attributes": [
+    {
+      "name": "Power Source",
+      "value": "AC"
+    },
+    {
+      "name": "High-concerned chemical",
+      "value": "None"
+    },
+    {
+      "name": "Application",
+      "value": "One Seat"
+    },
+    {
+      "name": "Heat Preservation Duration",
+      "value": "8-10 hours"
+    },
+    {
+      "name": "Material",
+      "value": "synthetic fiber"
+    },
+    {
+      "name": "Origin",
+      "value": "Mainland China"
+    },
+    {
+      "name": "CN",
+      "value": "Guangdong"
+    },
+    {
+      "name": "Power (W)",
+      "value": "101W & Up"
+    }
+  ],
+  "skuProperties": [
+    {
+      "id": 14,
+      "name": "Color",
+      "values": [
+        {
+          "id": 200004890,
+          "name": "Dark Grey",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S3f1d45466ac14f438882f4139eec1e332.jpg",
+          "color": "#666"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Size",
+      "values": [
+        {
+          "id": 361385,
+          "name": "180x150",
+          "image": "",
+          "color": null
+        }
+      ]
+    },
+    {
+      "id": 400079803,
+      "name": "Voltage/Plug Type",
+      "values": [
+        {
+          "id": 1983475006,
+          "name": "220V-240V EU Plug Type C",
+          "image": "",
+          "color": null
+        }
+      ]
+    }
+  ],
+  "skus": [
+    {
+      "skuId": "12000060875420344",
+      "attributes": {
+        "Color": "Dark Grey",
+        "Size": "180x150",
+        "Voltage/Plug Type": "220V-240V EU Plug Type C"
+      },
+      "price": 113.09,
+      "originalPrice": 226.2,
+      "isNewShopperPrice": false,
+      "stock": 458,
+      "maxBuyCount": 458,
+      "available": true
+    }
+  ],
+  "shipping": [
+    {
+      "method": "AliExpress Selection Standard Shipping",
+      "code": "CAINIAO_FULFILLMENT_STD",
+      "fee": 0,
+      "freeShipping": true,
+      "quotedFee": 1.99,
+      "freeShippingOver": 10,
+      "shipFrom": "China",
+      "shipTo": "US",
+      "deliveryDaysMin": 9,
+      "deliveryDaysMax": 18,
+      "estimatedDelivery": "Dec. 31 – Jan. 09",
+      "estimatedDeliveryFrom": "2026-12-31",
+      "estimatedDeliveryTo": "2027-01-09",
+      "tracking": true,
+      "deliverable": true
+    }
+  ],
+  "shippingAvailable": true,
+  "shippingUnavailableReason": null,
+  "descriptionUrl": "https://pdp.aliexpress-media.com/product/description/pc/v2/en_US/desc.htm?productId=1005013332002516&key=S596c248313154aab8ef154177432c35af.zip&token=805ab53c3bb6774f9e667952bdde5903&sellerId=2679627184",
+  "documents": [
+    {
+      "type": "PDF",
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sa5391acec647455cb03689e50d2e034by.pdf"
+    }
+  ],
+  "coupons": [],
+  "store": {
+    "id": "1103259073",
+    "name": "JJeatJ Store",
+    "url": "https://www.aliexpress.com/store/1103259073",
+    "sellerId": "2679627184",
+    "rating": null,
+    "positiveRate": "95.7%",
+    "soldLast180Days": "700+",
+    "country": "China",
+    "openedAt": "2023-10-21 01:35:51",
+    "topRatedSeller": false,
+    "followers": 40,
+    "feedbackScore": 425
+  },
+  "shipTo": "US",
+  "scrapedAt": "2026-12-22T16:15:51.296Z"
+},
+{
+  "productId": "3256812345656263",
+  "url": "https://www.aliexpress.com/item/3256812345656263.html",
+  "status": "ok",
+  "title": "RC Mechanical Dog Intelligent AI RC Robot Dog Voice Command Programmable Singing Dancing Electronic Stunt Bionic Smart Robot Dog",
+  "currency": "USD",
+  "price": {
+    "min": 34.19,
+    "max": 42.39
+  },
+  "originalPrice": {
+    "min": 69.78,
+    "max": 86.51
+  },
+  "discountPercent": 51,
+  "isNewShopperPrice": false,
+  "rating": 4.8,
+  "reviewCount": 215,
+  "sold": "1,000+ sold",
+  "soldCount": 1000,
+  "wishlistCount": 3048,
+  "totalStock": 51,
+  "images": [
+    "https://ae-pic-a1.aliexpress-media.com/kf/S7dba35fc6d3945a584b1185b95307650F.png",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S75cf23cdec0f4ded8b89ff987fa84cd2s.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/Sb127c87278d345598ab791fa33ba284dR.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/Sc3ef976cacfc4f15ab334d7c94ccd148X.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S468c26ced54945f6b7a6f3584a334f20T.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/See3ee31c19144c4590efcb6b98b779c3d.jpg"
+  ],
+  "video": "https://video.aliexpress-media.com/play/u/ae_sg_item/2216074079958/p/1/e/6/t/10301/5000537194363.mp4",
+  "categoryId": "200382145",
+  "categoryPath": "26/200001385/200382145",
+  "attributes": [
+    {
+      "name": "High-concerned chemical",
+      "value": "None"
+    },
+    {
+      "name": "Is Batteries Included",
+      "value": "Yes"
+    },
+    {
+      "name": "Is Electric",
+      "value": "Lithium battery"
+    },
+    {
+      "name": "Power Source",
+      "value": "Electric"
+    },
+    {
+      "name": "State of Assembly",
+      "value": "Ready-to-Go"
+    },
+    {
+      "name": "Model Number",
+      "value": "CV-D903"
+    },
+    {
+      "name": "Theme",
+      "value": "Animals & Nature,Fantasy & Sci-Fi,Sports,Music"
+    },
+    {
+      "name": "Brand Name",
+      "value": "OiKe"
+    },
+    {
+      "name": "Origin",
+      "value": "Mainland China"
+    },
+    {
+      "name": "Recommend Age",
+      "value": "14+y"
+    },
+    {
+      "name": "Remote Control",
+      "value": "Yes"
+    },
+    {
+      "name": "FCC ID",
+      "value": "2AL7W-CV-D903"
+    }
+  ],
+  "skuProperties": [
+    {
+      "id": 14,
+      "name": "Color",
+      "values": [
+        {
+          "id": 200006151,
+          "name": "White with 1 Battery",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S460021f294d048469c2aad9402cde6712.png",
+          "color": null
+        },
+        {
+          "id": 200006152,
+          "name": "White with 2 Battery",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S49314a03fed8460981328031007278c61.png",
+          "color": null
+        },
+        {
+          "id": 200006153,
+          "name": "Pink with 1 Battery",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S2f2358bd9f9146cb9a3bd8bc381a344fi.png",
+          "color": null
+        },
+        {
+          "id": 200006154,
+          "name": "Pink with 2 Battery",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S7bbdd34960d446ac8ae14e329181f03fb.png",
+          "color": null
+        }
+      ]
+    }
+  ],
+  "skus": [
+    {
+      "skuId": "12000058705666113",
+      "attributes": {
+        "Color": "White with 1 Battery"
+      },
+      "price": 34.19,
+      "originalPrice": 69.78,
+      "isNewShopperPrice": false,
+      "stock": 33,
+      "maxBuyCount": 1,
+      "available": true
+    },
+    {
+      "skuId": "12000058705666114",
+      "attributes": {
+        "Color": "White with 2 Battery"
+      },
+      "price": 42.39,
+      "originalPrice": 86.51,
+      "isNewShopperPrice": false,
+      "stock": 5,
+      "maxBuyCount": 1,
+      "available": true
+    },
+    {
+      "skuId": "12000058705666115",
+      "attributes": {
+        "Color": "Pink with 1 Battery"
+      },
+      "price": 34.49,
+      "originalPrice": 70.39,
+      "isNewShopperPrice": false,
+      "stock": 9,
+      "maxBuyCount": 1,
+      "available": true
+    },
+    {
+      "skuId": "12000058705666116",
+      "attributes": {
+        "Color": "Pink with 2 Battery"
+      },
+      "price": 42.09,
+      "originalPrice": 85.9,
+      "isNewShopperPrice": false,
+      "stock": 4,
+      "maxBuyCount": 1,
+      "available": true
+    }
+  ],
+  "shipping": [
+    {
+      "method": "AliExpress Selection Standard Shipping",
+      "code": "CAINIAO_FULFILLMENT_STD",
+      "fee": 0,
+      "freeShipping": true,
+      "quotedFee": 1.99,
+      "freeShippingOver": 10,
+      "shipFrom": "China",
+      "shipTo": "US",
+      "deliveryDaysMin": 9,
+      "deliveryDaysMax": 17,
+      "estimatedDelivery": "Dec. 31 – Jan. 08",
+      "estimatedDeliveryFrom": "2026-12-31",
+      "estimatedDeliveryTo": "2027-01-08",
+      "tracking": true,
+      "deliverable": true
+    }
+  ],
+  "shippingAvailable": true,
+  "shippingUnavailableReason": null,
+  "descriptionUrl": "https://pdp.aliexpress-media.com/product/description/pc/v2/en_US/desc.htm?productId=1005012531971015&key=S0096421154464224ac7397cf4c14f406o.zip&token=f8528de04405b292adaf0efee7b3c0f5&sellerId=2675089012",
+  "documents": [
+    {
+      "type": "PDF",
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S32ee21074d2a4e9389d43a0ce0de200d3.pdf"
+    }
+  ],
+  "coupons": [],
+  "store": {
+    "id": "1102907689",
+    "name": "Oike Choice Store",
+    "url": "https://www.aliexpress.com/store/1102907689",
+    "sellerId": "2675089012",
+    "rating": null,
+    "positiveRate": "92.6%",
+    "soldLast180Days": "10,000+",
+    "country": "China",
+    "openedAt": "2023-06-26 19:58:50",
+    "topRatedSeller": false,
+    "followers": 1627,
+    "feedbackScore": 19931
+  },
+  "shipTo": "US",
+  "scrapedAt": "2026-12-22T16:15:53.334Z"
+},
+{
+  "productId": "3256813194626500",
+  "url": "https://www.aliexpress.com/item/3256813194626500.html",
+  "status": "ok",
+  "title": "Electric Automatic Smart Cat Toy Ball USB Rechargeable Interactive Rolling Teaser Moving Bouncing Ball for Kittens Pet Birthday",
+  "currency": "USD",
+  "price": {
+    "min": 6.33,
+    "max": 16.75
+  },
+  "originalPrice": {
+    "min": 12.66,
+    "max": 33.5
+  },
+  "discountPercent": 50,
+  "isNewShopperPrice": false,
+  "rating": 4.9,
+  "reviewCount": 562,
+  "sold": "This seller: 7 sales | Total sales: 5,000+",
+  "soldCount": 5000,
+  "wishlistCount": 22,
+  "totalStock": 36,
+  "images": [
+    "https://ae-pic-a1.aliexpress-media.com/kf/S67ce87c77a724b308bb3307797fb9e36f.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S3c35fc0dc25e43d1b0e543b3c08c4a1dx.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S89277e7de4a046deaaa0b0bd6eb17005C.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S915ae0d6bbe84bc0a53ef097ccd3edbcZ.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S7ddb269ee14b401a8beb9e117d26ed7bs.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S29ce5c9a35194f4fa594d8c9e0290fda9.jpg"
+  ],
+  "video": "https://video.aliexpress-media.com/play/u/ae_sg_item/3000004200160/p/1/e/6/t/10301/5000618182835.mp4",
+  "categoryId": "200003723",
+  "categoryPath": "15/100006664/202249404/200003723",
+  "attributes": [
+    {
+      "name": "Shape",
+      "value": "Round"
+    },
+    {
+      "name": "Mounting Type",
+      "value": "others"
+    },
+    {
+      "name": "Water Resistance Level",
+      "value": "Water resistant"
+    },
+    {
+      "name": "Battery Included",
+      "value": "Yes"
+    },
+    {
+      "name": "whether electrical",
+      "value": "Yes"
+    },
+    {
+      "name": "High-concerned chemical",
+      "value": "None"
+    },
+    {
+      "name": "Is Smart Device",
+      "value": "Yes"
+    },
+    {
+      "name": "Toys Type",
+      "value": "Automatic Ball Launcher"
+    },
+    {
+      "name": "Material",
+      "value": "Silicone,plastic"
+    },
+    {
+      "name": "Origin",
+      "value": "Mainland China"
+    },
+    {
+      "name": "Type",
+      "value": "cats"
+    }
+  ],
+  "skuProperties": [
+    {
+      "id": 14,
+      "name": "Color",
+      "values": [
+        {
+          "id": 29,
+          "name": "WHITE",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S50720c5cc891458faf8896d5d2bb978dS.jpg",
+          "color": "#FFFFFF"
+        },
+        {
+          "id": 444,
+          "name": "Copper",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/Scaf551bc01e847f0af668d01c9660757r.jpg",
+          "color": null
+        },
+        {
+          "id": 3311,
+          "name": "Bisque",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sa96965cd148242218293afd6221604dbj.jpg",
+          "color": null
+        },
+        {
+          "id": 201659834,
+          "name": "Salmon Pink",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/Scfa5bf0d95c94d5dab4e5cbfd3270020k.jpg",
+          "color": null
+        },
+        {
+          "id": 173,
+          "name": "Blue",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S51044ce63d9d43afacceca0042349a61N.jpg",
+          "color": "#0080FF"
+        }
+      ]
+    }
+  ],
+  "skus": [
+    {
+      "skuId": "12000060986085720",
+      "attributes": {
+        "Color": "Salmon Pink"
+      },
+      "price": 6.33,
+      "originalPrice": 12.66,
+      "isNewShopperPrice": false,
+      "stock": 3,
+      "maxBuyCount": 3,
+      "available": true
+    },
+    {
+      "skuId": "12000062474730682",
+      "attributes": {
+        "Color": "Copper"
+      },
+      "price": 9.65,
+      "originalPrice": 19.29,
+      "isNewShopperPrice": false,
+      "stock": 10,
+      "maxBuyCount": 10,
+      "available": true
+    },
+    {
+      "skuId": "12000062474730680",
+      "attributes": {
+        "Color": "Bisque"
+      },
+      "price": 9.55,
+      "originalPrice": 19.08,
+      "isNewShopperPrice": false,
+      "stock": 10,
+      "maxBuyCount": 10,
+      "available": true
+    },
+    {
+      "skuId": "12000060986085719",
+      "attributes": {
+        "Color": "Blue"
+      },
+      "price": 16.75,
+      "originalPrice": 33.5,
+      "isNewShopperPrice": false,
+      "stock": 3,
+      "maxBuyCount": 3,
+      "available": true
+    },
+    {
+      "skuId": "12000062474730681",
+      "attributes": {
+        "Color": "WHITE"
+      },
+      "price": 9.65,
+      "originalPrice": 19.29,
+      "isNewShopperPrice": false,
+      "stock": 10,
+      "maxBuyCount": 10,
+      "available": true
+    }
+  ],
+  "shipping": [
+    {
+      "method": "AliExpress Selection Standard Shipping",
+      "code": "CAINIAO_FULFILLMENT_STD",
+      "fee": 1.99,
+      "freeShipping": false,
+      "quotedFee": null,
+      "freeShippingOver": 10,
+      "shipFrom": "China",
+      "shipTo": "US",
+      "deliveryDaysMin": 9,
+      "deliveryDaysMax": 17,
+      "estimatedDelivery": "Dec. 31 – Jan. 08",
+      "estimatedDeliveryFrom": "2026-12-31",
+      "estimatedDeliveryTo": "2027-01-08",
+      "tracking": true,
+      "deliverable": true
+    }
+  ],
+  "shippingAvailable": true,
+  "shippingUnavailableReason": null,
+  "descriptionUrl": "https://pdp.aliexpress-media.com/product/description/pc/v2/en_US/desc.htm?productId=1005013380941252&key=S9255b57932154019b15cb3e937f35d56r.zip&token=607f181cd52c4360471f6b95f5faf0f4&sellerId=2678280160",
+  "documents": [
+    {
+      "type": "PDF",
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sb7d8b61ea8ee48bebbc777609eab7a5ca.pdf"
+    }
+  ],
+  "coupons": [],
+  "store": {
+    "id": "1103576287",
+    "name": "Stone's Store",
+    "url": "https://www.aliexpress.com/store/1103576287",
+    "sellerId": "2678280160",
+    "rating": null,
+    "positiveRate": "100.0%",
+    "soldLast180Days": null,
+    "country": "China",
+    "openedAt": "2024-03-01 00:05:27",
+    "topRatedSeller": false,
+    "followers": 33948,
+    "feedbackScore": 10
+  },
+  "shipTo": "US",
+  "scrapedAt": "2026-12-22T16:15:55.606Z"
+},
+{
+  "productId": "3256813149931500",
+  "url": "https://www.aliexpress.com/item/3256813149931500.html",
+  "status": "ok",
+  "title": "55NRobot Window Cleaner for Home Appliance - Automatic Robotic Window Washer for Clean Glass Windows Specialty Cleaners",
+  "currency": "USD",
+  "price": {
+    "min": 76.59,
+    "max": 97.79
+  },
+  "originalPrice": {
+    "min": 153.2,
+    "max": 195.61
+  },
+  "discountPercent": 50,
+  "isNewShopperPrice": false,
+  "rating": 5,
+  "reviewCount": 562,
+  "sold": "This seller: 61 sales | Total sales: 1,000+",
+  "soldCount": 1000,
+  "wishlistCount": 28,
+  "totalStock": 407393,
+  "images": [
+    "https://ae-pic-a1.aliexpress-media.com/kf/S7631fcb58dd24ad9941220202d00e320s.png",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S29a6d85b3a6c4f8e8b98f8cdc04f1a5dP.png",
+    "https://ae-pic-a1.aliexpress-media.com/kf/Sc86d43ea9b204045935e1c253cfa005cd.png",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S0eb39e7337eb412d8f6d9bb6e6997b10p.png",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S66c9593a30ad4875b2a06ccb2291722as.png",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S28059f76c50c490582bc9202851c6c5ab.png"
+  ],
+  "video": "https://video.aliexpress-media.com/play/u/ae_sg_item/3000004200160/p/1/e/6/t/10301/5000143546591.mp4",
+  "categoryId": "200386168",
+  "categoryPath": "6/100000038/200386168",
+  "attributes": [
+    {
+      "name": "High-concerned chemical",
+      "value": "None"
+    },
+    {
+      "name": "Cord Length",
+      "value": "4M"
+    },
+    {
+      "name": "Power (W)",
+      "value": "<800W"
+    },
+    {
+      "name": "Voltage",
+      "value": "100 - 240 V"
+    },
+    {
+      "name": "Material",
+      "value": "window cleaning robot"
+    },
+    {
+      "name": "Model Number",
+      "value": "robot vacuum cleaner"
+    },
+    {
+      "name": "Certification",
+      "value": "ce"
+    },
+    {
+      "name": "Brand Name",
+      "value": "Zqoxinnova"
+    },
+    {
+      "name": "Origin",
+      "value": "Mainland China"
+    },
+    {
+      "name": "Featured 1",
+      "value": "robot window cleaner"
+    },
+    {
+      "name": "Featured 2",
+      "value": "window cleaner"
+    },
+    {
+      "name": "Featured 3",
+      "value": "home-appliance"
+    },
+    {
+      "name": "Featured 4",
+      "value": "home appliance"
+    },
+    {
+      "name": "Featured 5",
+      "value": "smart home"
+    },
+    {
+      "name": "Featured 6",
+      "value": "robot vacuum cleaner"
+    },
+    {
+      "name": "Featured 7",
+      "value": "robotic vacuum"
+    },
+    {
+      "name": "Featured 8",
+      "value": "window cleaner"
+    },
+    {
+      "name": "Featured 9",
+      "value": "clean glass windows"
+    },
+    {
+      "name": "Featured 10",
+      "value": "robot vacuum cleaner"
+    },
+    {
+      "name": "Featured 11",
+      "value": "window cleaning robot"
+    },
+    {
+      "name": "Featured 12",
+      "value": "window washer"
+    },
+    {
+      "name": "Featured 13",
+      "value": "clean glass windows"
+    },
+    {
+      "name": "Featured 14",
+      "value": "window washing"
+    },
+    {
+      "name": "Featured 15",
+      "value": "Electric floor mops"
+    }
+  ],
+  "skuProperties": [
+    {
+      "id": 14,
+      "name": "Color",
+      "values": [
+        {
+          "id": 200006156,
+          "name": "Sam Global",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S908fb4f4054a44dea6b0643b63cc8b1fU.png",
+          "color": null
+        },
+        {
+          "id": 200002984,
+          "name": "GuLu GlideBot",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S11b473784cc14376bda9cafe346898ddm.png",
+          "color": null
+        }
+      ]
+    },
+    {
+      "id": 100002159,
+      "name": "Remote Control",
+      "values": [
+        {
+          "id": 349907,
+          "name": "Yes",
+          "image": "",
+          "color": null
+        }
+      ]
+    },
+    {
+      "id": 400079803,
+      "name": "Voltage/Plug Type",
+      "values": [
+        {
+          "id": 1983475403,
+          "name": "100V-240V EU Plug",
+          "image": "",
+          "color": null
+        },
+        {
+          "id": 1983474271,
+          "name": "100V-240V UK Plug",
+          "image": "",
+          "color": null
+        },
+        {
+          "id": 1984044027,
+          "name": "100-240V AU plug",
+          "image": "",
+          "color": null
+        },
+        {
+          "id": 1983473477,
+          "name": "100V-240V US Plug",
+          "image": "",
+          "color": null
+        }
+      ]
+    }
+  ],
+  "skus": [
+    {
+      "skuId": "12000060889592268",
+      "attributes": {
+        "Color": "GuLu GlideBot",
+        "Remote Control": "Yes",
+        "Voltage/Plug Type": "100V-240V UK Plug"
+      },
+      "price": 201.89,
+      "originalPrice": null,
+      "isNewShopperPrice": false,
+      "stock": 0,
+      "maxBuyCount": 0,
+      "available": false
+    },
+    {
+      "skuId": "12000062142677272",
+      "attributes": {
+        "Color": "GuLu GlideBot",
+        "Remote Control": "Yes",
+        "Voltage/Plug Type": "100-240V AU plug"
+      },
+      "price": 97.79,
+      "originalPrice": 195.61,
+      "isNewShopperPrice": false,
+      "stock": 67896,
+      "maxBuyCount": 67896,
+      "available": true
+    },
+    {
+      "skuId": "12000060889592269",
+      "attributes": {
+        "Color": "GuLu GlideBot",
+        "Remote Control": "Yes",
+        "Voltage/Plug Type": "100V-240V EU Plug"
+      },
+      "price": 201.89,
+      "originalPrice": null,
+      "isNewShopperPrice": false,
+      "stock": 0,
+      "maxBuyCount": 0,
+      "available": false
+    },
+    {
+      "skuId": "12000062142677273",
+      "attributes": {
+        "Color": "GuLu GlideBot",
+        "Remote Control": "Yes",
+        "Voltage/Plug Type": "100V-240V EU Plug"
+      },
+      "price": 97.49,
+      "originalPrice": 195,
+      "isNewShopperPrice": false,
+      "stock": 67891,
+      "maxBuyCount": 67891,
+      "available": true
+    },
+    {
+      "skuId": "12000060889592270",
+      "attributes": {
+        "Color": "GuLu GlideBot",
+        "Remote Control": "Yes",
+        "Voltage/Plug Type": "100V-240V US Plug"
+      },
+      "price": 201.89,
+      "originalPrice": null,
+      "isNewShopperPrice": false,
+      "stock": 0,
+      "maxBuyCount": 0,
+      "available": false
+    },
+    {
+      "skuId": "12000062142677274",
+      "attributes": {
+        "Color": "GuLu GlideBot",
+        "Remote Control": "Yes",
+        "Voltage/Plug Type": "100V-240V UK Plug"
+      },
+      "price": 96.79,
+      "originalPrice": 193.61,
+      "isNewShopperPrice": false,
+      "stock": 67898,
+      "maxBuyCount": 67898,
+      "available": true
+    },
+    {
+      "skuId": "12000060889592271",
+      "attributes": {
+        "Color": "Sam Global",
+        "Remote Control": "Yes",
+        "Voltage/Plug Type": "100-240V AU plug"
+      },
+      "price": 82.29,
+      "originalPrice": 164.61,
+      "isNewShopperPrice": false,
+      "stock": 67894,
+      "maxBuyCount": 67894,
+      "available": true
+    },
+    {
+      "skuId": "12000062142677275",
+      "attributes": {
+        "Color": "GuLu GlideBot",
+        "Remote Control": "Yes",
+        "Voltage/Plug Type": "100V-240V US Plug"
+      },
+      "price": 97.49,
+      "originalPrice": 194.98,
+      "isNewShopperPrice": false,
+      "stock": 67898,
+      "maxBuyCount": 67898,
+      "available": true
+    },
+    {
+      "skuId": "12000060889592267",
+      "attributes": {
+        "Color": "GuLu GlideBot",
+        "Remote Control": "Yes",
+        "Voltage/Plug Type": "100-240V AU plug"
+      },
+      "price": 201.89,
+      "originalPrice": null,
+      "isNewShopperPrice": false,
+      "stock": 0,
+      "maxBuyCount": 0,
+      "available": false
+    },
+    {
+      "skuId": "12000060889592272",
+      "attributes": {
+        "Color": "Sam Global",
+        "Remote Control": "Yes",
+        "Voltage/Plug Type": "100V-240V UK Plug"
+      },
+      "price": 83.09,
+      "originalPrice": 166.13,
+      "isNewShopperPrice": false,
+      "stock": 67899,
+      "maxBuyCount": 67899,
+      "available": true
+    },
+    {
+      "skuId": "12000060889592273",
+      "attributes": {
+        "Color": "Sam Global",
+        "Remote Control": "Yes",
+        "Voltage/Plug Type": "100V-240V EU Plug"
+      },
+      "price": 76.59,
+      "originalPrice": 153.2,
+      "isNewShopperPrice": false,
+      "stock": 12,
+      "maxBuyCount": 12,
+      "available": true
+    },
+    {
+      "skuId": "12000060889592274",
+      "attributes": {
+        "Color": "Sam Global",
+        "Remote Control": "Yes",
+        "Voltage/Plug Type": "100V-240V US Plug"
+      },
+      "price": 76.59,
+      "originalPrice": 153.21,
+      "isNewShopperPrice": false,
+      "stock": 5,
+      "maxBuyCount": 5,
+      "available": true
+    }
+  ],
+  "shipping": [
+    {
+      "method": "AliExpress Selection Standard Shipping",
+      "code": "CAINIAO_FULFILLMENT_STD",
+      "fee": 0,
+      "freeShipping": true,
+      "quotedFee": 1.99,
+      "freeShippingOver": 10,
+      "shipFrom": "China",
+      "shipTo": "US",
+      "deliveryDaysMin": 9,
+      "deliveryDaysMax": 17,
+      "estimatedDelivery": "Dec. 31 – Jan. 08",
+      "estimatedDeliveryFrom": "2026-12-31",
+      "estimatedDeliveryTo": "2027-01-08",
+      "tracking": true,
+      "deliverable": true
+    }
+  ],
+  "shippingAvailable": true,
+  "shippingUnavailableReason": null,
+  "descriptionUrl": "https://pdp.aliexpress-media.com/product/description/pc/v2/en_US/desc.htm?productId=1005013336246252&key=Sbbeff219ba854e80a3cc46ead23cb86fg.zip&token=133eaebe73530da69d5ef846a1344ed6&sellerId=2678280160",
+  "documents": [
+    {
+      "type": "PDF",
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S290048252f7344b58319ea20205b0e5ai.pdf"
+    }
+  ],
+  "coupons": [],
+  "store": {
+    "id": "1103576287",
+    "name": "Stone's Store",
+    "url": "https://www.aliexpress.com/store/1103576287",
+    "sellerId": "2678280160",
+    "rating": null,
+    "positiveRate": "100.0%",
+    "soldLast180Days": null,
+    "country": "China",
+    "openedAt": "2024-03-01 00:05:27",
+    "topRatedSeller": false,
+    "followers": 33948,
+    "feedbackScore": 10
+  },
+  "shipTo": "US",
+  "scrapedAt": "2026-12-22T16:15:56.321Z"
+},
+{
+  "productId": "3256812407963705",
+  "url": "https://www.aliexpress.com/item/3256812407963705.html",
+  "status": "ok",
+  "title": "Neck Shoulder Massager Portable, Deep Tissue USB Rechargeable, 2026 Upgraded Lithium Battery for Pain Relief",
+  "currency": "USD",
+  "price": {
+    "min": 32.29,
+    "max": 32.29
+  },
+  "originalPrice": {
+    "min": 72.64,
+    "max": 72.64
+  },
+  "discountPercent": 56,
+  "isNewShopperPrice": false,
+  "rating": 4.9,
+  "reviewCount": 827,
+  "sold": "This seller: 1 sales | Total sales: 5,000+",
+  "soldCount": 5000,
+  "wishlistCount": 13,
+  "totalStock": 99,
+  "images": [
+    "https://ae-pic-a1.aliexpress-media.com/kf/S4860ec09833046798a7446cd9bcd9ead2.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S3d9d585d28114abeb45d14f359868d3e6.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S838c4dcbb5c74f9bbdd97154d7a0ad24t.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S2145c9a07d714cb0bd89d73496935f4cR.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S38c2d0e5aa1445cfa2f84cbde4e17bb7I.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S03e4b39b44e846f68ce0bbf5d95874507.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/Se3d91fb099d4444f841f7990260c4eee1.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S2d912d393f174bb887600a93b0cfb0ddk.jpg"
+  ],
+  "video": null,
+  "categoryId": "201229803",
+  "categoryPath": "66/201217706/201229803",
+  "attributes": [
+    {
+      "name": "Hand Instrument",
+      "value": "No"
+    },
+    {
+      "name": "Electronic",
+      "value": "Yes"
+    },
+    {
+      "name": "Power Supply",
+      "value": "Battery powered"
+    },
+    {
+      "name": "Is Batteries Included",
+      "value": "No"
+    },
+    {
+      "name": "Voltage",
+      "value": "＜50V AC"
+    },
+    {
+      "name": "Material",
+      "value": "ABS & TPR"
+    },
+    {
+      "name": "Brand Name",
+      "value": "LISM"
+    },
+    {
+      "name": "Origin",
+      "value": "Mainland China"
+    },
+    {
+      "name": "Item Type",
+      "value": "Massage & Relaxation"
+    },
+    {
+      "name": "Certification",
+      "value": "CE"
+    }
+  ],
+  "skuProperties": [
+    {
+      "id": 200007763,
+      "name": "Ships From",
+      "values": [
+        {
+          "id": 201336106,
+          "name": "United States",
+          "image": "",
+          "color": null
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "name": "Color",
+      "values": [
+        {
+          "id": 200003699,
+          "name": "Upgraded Version1",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S2d912d393f174bb887600a93b0cfb0ddk.jpg",
+          "color": "mutil"
+        },
+        {
+          "id": 200002130,
+          "name": "Upgraded Version2",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S1953be3f595d4d7783f8ff2de535b512O.jpg",
+          "color": "#FDFDE8"
+        }
+      ]
+    },
+    {
+      "id": 400079803,
+      "name": "Voltage/Plug Type",
+      "values": [
+        {
+          "id": 23313063559,
+          "name": "USB Type-C",
+          "image": "",
+          "color": null
+        }
+      ]
+    }
+  ],
+  "skus": [
+    {
+      "skuId": "12000062145031337",
+      "attributes": {
+        "Ships From": "United States",
+        "Color": "Upgraded Version2",
+        "Voltage/Plug Type": "USB Type-C"
+      },
+      "price": 32.29,
+      "originalPrice": 72.64,
+      "isNewShopperPrice": false,
+      "stock": 50,
+      "maxBuyCount": 3,
+      "available": true
+    },
+    {
+      "skuId": "12000058767593904",
+      "attributes": {
+        "Ships From": "United States",
+        "Color": "Upgraded Version1",
+        "Voltage/Plug Type": "USB Type-C"
+      },
+      "price": 32.29,
+      "originalPrice": 72.64,
+      "isNewShopperPrice": false,
+      "stock": 49,
+      "maxBuyCount": 3,
+      "available": true
+    }
+  ],
+  "shipping": [
+    {
+      "method": "AE_US_SAVER",
+      "code": "AE_US_SAVER",
+      "fee": 0,
+      "freeShipping": true,
+      "quotedFee": null,
+      "freeShippingOver": null,
+      "shipFrom": "United States",
+      "shipTo": "US",
+      "deliveryDaysMin": 6,
+      "deliveryDaysMax": 14,
+      "estimatedDelivery": "Dec. 28 – Jan. 05",
+      "estimatedDeliveryFrom": "2026-12-28",
+      "estimatedDeliveryTo": "2027-01-05",
+      "tracking": true,
+      "deliverable": true
+    },
+    {
+      "method": "AE_US_HEAVY",
+      "code": "AE_US_HEAVY",
+      "fee": 0,
+      "freeShipping": true,
+      "quotedFee": null,
+      "freeShippingOver": null,
+      "shipFrom": "United States",
+      "shipTo": "US",
+      "deliveryDaysMin": 6,
+      "deliveryDaysMax": 15,
+      "estimatedDelivery": "Dec. 28 – Jan. 06",
+      "estimatedDeliveryFrom": "2026-12-28",
+      "estimatedDeliveryTo": "2027-01-06",
+      "tracking": true,
+      "deliverable": true
+    }
+  ],
+  "shippingAvailable": true,
+  "shippingUnavailableReason": null,
+  "descriptionUrl": "https://pdp.aliexpress-media.com/product/description/pc/v2/en_US/desc.htm?productId=1005012594278457&key=Sbdf3f23f87ec4515a4187bb9cabf8b11B.zip&token=5673b59fac99b9ba53f230943278712d&sellerId=6003897797",
+  "documents": [],
+  "coupons": [
+    "$2.00 off on $18.00"
+  ],
+  "store": {
+    "id": "1105246100",
+    "name": "Shop1105233629 Store",
+    "url": "https://www.aliexpress.com/store/1105246100",
+    "sellerId": "6003897797",
+    "rating": null,
+    "positiveRate": null,
+    "soldLast180Days": null,
+    "country": "China",
+    "openedAt": "2025-11-24 04:20:23",
+    "topRatedSeller": false,
+    "followers": 529,
+    "feedbackScore": 0
+  },
+  "shipTo": "US",
+  "scrapedAt": "2026-12-22T16:15:58.092Z"
+},
+{
+  "productId": "3256813176774275",
+  "url": "https://www.aliexpress.com/item/3256813176774275.html",
+  "status": "ok",
+  "title": "9-in-1 Electric Spin Scrubber, Rechargeable Cordless Cleaning Brush with 9 Brush Heads, Long Handle Power Scrubber for Bathroom, Kitchen & Home",
+  "currency": "USD",
+  "price": {
+    "min": 28.03,
+    "max": 28.03
+  },
+  "originalPrice": {
+    "min": 64.44,
+    "max": 64.44
+  },
+  "discountPercent": 57,
+  "isNewShopperPrice": false,
+  "rating": 4.9,
+  "reviewCount": 127,
+  "sold": "This seller: 2 sales | Total sales: 800+",
+  "soldCount": 800,
+  "wishlistCount": 19,
+  "totalStock": 1,
+  "images": [
+    "https://ae-pic-a1.aliexpress-media.com/kf/Ae6c5785f4c8e41f4a272bc41db5c44cap.png",
+    "https://ae-pic-a1.aliexpress-media.com/kf/Ae04ff1f41a594234a814a9a3f53ac8d83.png",
+    "https://ae-pic-a1.aliexpress-media.com/kf/A7b9961b54a724522b420b16d94bdd02f8.png",
+    "https://ae-pic-a1.aliexpress-media.com/kf/A756e83ab1f0f4fd1be044fbdea9ac73cZ.png",
+    "https://ae-pic-a1.aliexpress-media.com/kf/A4c929d2849fa46c59ce0512433ce5fe3y.png",
+    "https://ae-pic-a1.aliexpress-media.com/kf/Ae66f949c2fa8401d8c58fe337a70d69aa.png"
+  ],
+  "video": null,
+  "categoryId": "201340305",
+  "categoryPath": "6/100000038/201340305",
+  "attributes": [
+    {
+      "name": "Voltage",
+      "value": "＜20V"
+    },
+    {
+      "name": "High-concerned chemical",
+      "value": "None"
+    },
+    {
+      "name": "Origin",
+      "value": "Mainland China"
+    }
+  ],
+  "skuProperties": [
+    {
+      "id": 14,
+      "name": "Color",
+      "values": [
+        {
+          "id": -1,
+          "name": "cleaning brush",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/A5c28e51c755341559f2ab83856bca70eq.png",
+          "color": null
+        }
+      ]
+    },
+    {
+      "id": 200007763,
+      "name": "Ships From",
+      "values": [
+        {
+          "id": 201336106,
+          "name": "United States",
+          "image": "",
+          "color": null
+        }
+      ]
+    }
+  ],
+  "skus": [
+    {
+      "skuId": "12000060984386605",
+      "attributes": {
+        "Ships From": "United States"
+      },
+      "price": 28.03,
+      "originalPrice": 64.44,
+      "isNewShopperPrice": false,
+      "stock": 1,
+      "maxBuyCount": 1,
+      "available": true
+    }
+  ],
+  "shipping": [
+    {
+      "method": "AE_US_SAVER",
+      "code": "AE_US_SAVER",
+      "fee": 0,
+      "freeShipping": true,
+      "quotedFee": null,
+      "freeShippingOver": null,
+      "shipFrom": "United States",
+      "shipTo": "US",
+      "deliveryDaysMin": 6,
+      "deliveryDaysMax": 14,
+      "estimatedDelivery": "Dec. 28 – Jan. 05",
+      "estimatedDeliveryFrom": "2026-12-28",
+      "estimatedDeliveryTo": "2027-01-05",
+      "tracking": true,
+      "deliverable": true
+    }
+  ],
+  "shippingAvailable": true,
+  "shippingUnavailableReason": null,
+  "descriptionUrl": "https://pdp.aliexpress-media.com/product/description/pc/v2/en_US/desc.htm?productId=1005013363089027&key=S80b8d860b6034132a619ead427f6848cD.zip&token=99d414b705a5ab55441d2bcadc84c04a&sellerId=6003897797",
+  "documents": [],
+  "coupons": [
+    "$2.00 off on $18.00"
+  ],
+  "store": {
+    "id": "1105246100",
+    "name": "Shop1105233629 Store",
+    "url": "https://www.aliexpress.com/store/1105246100",
+    "sellerId": "6003897797",
+    "rating": null,
+    "positiveRate": null,
+    "soldLast180Days": null,
+    "country": "China",
+    "openedAt": "2025-11-24 04:20:23",
+    "topRatedSeller": false,
+    "followers": 529,
+    "feedbackScore": 0
+  },
+  "shipTo": "US",
+  "scrapedAt": "2026-12-22T16:16:01.472Z"
+},
+{
+  "productId": "3256812032044456",
+  "url": "https://www.aliexpress.com/item/3256812032044456.html",
+  "status": "ok",
+  "title": "Mosquito Drone, Mini Folding Drone, Aerial Camera Drone, Student Remote-Controlled Helicopter, Small Toy",
+  "currency": "USD",
+  "price": {
+    "min": 30.89,
+    "max": 40.79
+  },
+  "originalPrice": {
+    "min": 64.35,
+    "max": 84.98
+  },
+  "discountPercent": 52,
+  "isNewShopperPrice": false,
+  "rating": 4.9,
+  "reviewCount": 225,
+  "sold": "This seller: 2,000+ sales | Total sales: 2,000+",
+  "soldCount": 2000,
+  "wishlistCount": 3731,
+  "totalStock": 34,
+  "images": [
+    "https://ae-pic-a1.aliexpress-media.com/kf/S29906acee820429d909ecbb9516388838.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S7fc4b30d9b42447a99797c7e1dacf379t.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S01204deda64f41edac4ebdb4594f412fu.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S8110dc9118b94794b5b2171cbf4ed107W.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S1254e93b16c64c6db6454a52b4bda904u.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/Sd65a640975ba48faabaf3d770cbc5040W.jpg"
+  ],
+  "video": "https://video.aliexpress-media.com/play/u/ae_sg_item/3000004200160/p/1/e/6/t/10301/5000491892630.mp4",
+  "categoryId": "200003876",
+  "categoryPath": "44/100000305/200003874/200003876",
+  "attributes": [
+    {
+      "name": "High-concerned chemical",
+      "value": "None"
+    },
+    {
+      "name": "Obstacle avoidance types",
+      "value": "No support"
+    },
+    {
+      "name": "Motor Type",
+      "value": "Brushless Motor"
+    },
+    {
+      "name": "Integrated propeller guard",
+      "value": "Include"
+    },
+    {
+      "name": "Drone Control Methods",
+      "value": "Remote controller control"
+    },
+    {
+      "name": "Max Wind Speed Resistance",
+      "value": "< 10 KM/H"
+    },
+    {
+      "name": "Max Takeoff Weight",
+      "value": "<1kg"
+    },
+    {
+      "name": "Equipped with Aerosol Spraing System/Spread Tank Volume",
+      "value": "no"
+    },
+    {
+      "name": "Built-in Display",
+      "value": "no"
+    },
+    {
+      "name": "Video Maximum Resolution[Pixel X Pixel]",
+      "value": "4K（4096*2160）"
+    },
+    {
+      "name": "Category",
+      "value": "Camera Drone"
+    },
+    {
+      "name": "Aircraf Operating Frequency",
+      "value": "2.4 GHz"
+    },
+    {
+      "name": "Drone Weight",
+      "value": "120g"
+    },
+    {
+      "name": "Camera Mount Type",
+      "value": "Fixed Camera Mount"
+    },
+    {
+      "name": "GPS",
+      "value": "No"
+    },
+    {
+      "name": "Water Resistance Level",
+      "value": "Not water resistant"
+    },
+    {
+      "name": "FlightAltitude",
+      "value": "≤120 m"
+    },
+    {
+      "name": "Remote control technology",
+      "value": "Radio frequency (rf) "
+    },
+    {
+      "name": "Remote Control Included",
+      "value": "Yes"
+    },
+    {
+      "name": "Form-factor",
+      "value": "others"
+    },
+    {
+      "name": "Display Control",
+      "value": "No"
+    },
+    {
+      "name": "Connectivity",
+      "value": "APP Controller"
+    },
+    {
+      "name": "Maximumflightspeed",
+      "value": "≤19m/s"
+    },
+    {
+      "name": "Flight Time",
+      "value": "12min"
+    },
+    {
+      "name": "Remote Distance",
+      "value": "10m"
+    },
+    {
+      "name": "Camera Integration",
+      "value": "Camera Included"
+    },
+    {
+      "name": "Camera Features",
+      "value": "4K HD Video Recording"
+    },
+    {
+      "name": "Origin",
+      "value": "Mainland China"
+    },
+    {
+      "name": "Sensor Size",
+      "value": "None"
+    },
+    {
+      "name": "Aerial Photography",
+      "value": "Yes"
+    },
+    {
+      "name": "FCC ID",
+      "value": "2BEJN-K04A"
+    }
+  ],
+  "skuProperties": [
+    {
+      "id": 14,
+      "name": "Color",
+      "values": [
+        {
+          "id": 29,
+          "name": "gold with camera",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sf8bb9c8b8e854abdb6eba9310ba3cec5S.jpg",
+          "color": "#FFFFFF"
+        },
+        {
+          "id": 193,
+          "name": "blue no camera",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S9e238a6f5e6b4133967e0598695e650aC.jpg",
+          "color": "#000000"
+        },
+        {
+          "id": 175,
+          "name": "blue with camera",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S3b9bef9b2a72472ca82a843b471a997fA.jpg",
+          "color": "#007000"
+        },
+        {
+          "id": 10,
+          "name": "gold no camera",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sf7b88e5d5bcd495987aadd0a9e693bf2D.jpg",
+          "color": "#FF0000"
+        },
+        {
+          "id": 173,
+          "name": "Black no camera",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S1b39cee7a433444187f4dbd7feac70f3Q.jpg",
+          "color": "#0080FF"
+        },
+        {
+          "id": 366,
+          "name": "Black with camera",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S3436630b71f6475b9670a032b6a23e44d.jpg",
+          "color": "#FFFF00"
+        }
+      ]
+    }
+  ],
+  "skus": [
+    {
+      "skuId": "12000057789369662",
+      "attributes": {
+        "Color": "gold with camera"
+      },
+      "price": 40.79,
+      "originalPrice": 84.98,
+      "isNewShopperPrice": false,
+      "stock": 2,
+      "maxBuyCount": 2,
+      "available": true
+    },
+    {
+      "skuId": "12000057789369663",
+      "attributes": {
+        "Color": "blue no camera"
+      },
+      "price": 31.19,
+      "originalPrice": 64.98,
+      "isNewShopperPrice": false,
+      "stock": 16,
+      "maxBuyCount": 16,
+      "available": true
+    },
+    {
+      "skuId": "12000057789369660",
+      "attributes": {
+        "Color": "blue with camera"
+      },
+      "price": 38.79,
+      "originalPrice": 80.81,
+      "isNewShopperPrice": false,
+      "stock": 4,
+      "maxBuyCount": 4,
+      "available": true
+    },
+    {
+      "skuId": "12000057789369661",
+      "attributes": {
+        "Color": "gold no camera"
+      },
+      "price": 30.89,
+      "originalPrice": 64.35,
+      "isNewShopperPrice": false,
+      "stock": 2,
+      "maxBuyCount": 2,
+      "available": true
+    },
+    {
+      "skuId": "12000057789369658",
+      "attributes": {
+        "Color": "Black no camera"
+      },
+      "price": 31.29,
+      "originalPrice": 65.19,
+      "isNewShopperPrice": false,
+      "stock": 9,
+      "maxBuyCount": 9,
+      "available": true
+    },
+    {
+      "skuId": "12000057789369659",
+      "attributes": {
+        "Color": "Black with camera"
+      },
+      "price": 38.79,
+      "originalPrice": 80.81,
+      "isNewShopperPrice": false,
+      "stock": 1,
+      "maxBuyCount": 1,
+      "available": true
+    }
+  ],
+  "shipping": [
+    {
+      "method": "AliExpress Selection Standard Shipping",
+      "code": "CAINIAO_FULFILLMENT_STD",
+      "fee": 0,
+      "freeShipping": true,
+      "quotedFee": 1.99,
+      "freeShippingOver": 10,
+      "shipFrom": "China",
+      "shipTo": "US",
+      "deliveryDaysMin": 9,
+      "deliveryDaysMax": 17,
+      "estimatedDelivery": "Dec. 31 – Jan. 08",
+      "estimatedDeliveryFrom": "2026-12-31",
+      "estimatedDeliveryTo": "2027-01-08",
+      "tracking": true,
+      "deliverable": true
+    }
+  ],
+  "shippingAvailable": true,
+  "shippingUnavailableReason": null,
+  "descriptionUrl": "https://pdp.aliexpress-media.com/product/description/pc/v2/en_US/desc.htm?productId=1005012218359208&key=Sf43da59ba0cd43ae968e30857edaadfeI.zip&token=29174903235f7e1f1487a4c7feaefebe&sellerId=2678280160",
+  "documents": [
+    {
+      "type": "PDF",
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sdc6c452cbd2f4f14980039005666a148R.pdf"
+    }
+  ],
+  "coupons": [],
+  "store": {
+    "id": "1103576287",
+    "name": "Stone's Store",
+    "url": "https://www.aliexpress.com/store/1103576287",
+    "sellerId": "2678280160",
+    "rating": null,
+    "positiveRate": "100.0%",
+    "soldLast180Days": null,
+    "country": "China",
+    "openedAt": "2024-03-01 00:05:27",
+    "topRatedSeller": false,
+    "followers": 33948,
+    "feedbackScore": 10
+  },
+  "shipTo": "US",
+  "scrapedAt": "2026-12-22T16:16:01.670Z"
+},
+{
+  "productId": "3256812506473197",
+  "url": "https://www.aliexpress.com/item/3256812506473197.html",
+  "status": "ok",
+  "title": "2.4G AI Smart Delivery Robot Gesture Voice Control Recording Programming LED Dancing Robot Christmas Toy Gift for Children",
+  "currency": "USD",
+  "price": {
+    "min": 25.59,
+    "max": 30.09
+  },
+  "originalPrice": {
+    "min": 51.15,
+    "max": 60.19
+  },
+  "discountPercent": 50,
+  "isNewShopperPrice": false,
+  "rating": 4.9,
+  "reviewCount": 69,
+  "sold": "This seller: 313 sales | Total sales: 600+",
+  "soldCount": 600,
+  "wishlistCount": 104,
+  "totalStock": 25,
+  "images": [
+    "https://ae-pic-a1.aliexpress-media.com/kf/S73f75d52dfd74b2483e5c8a93b3ca0f1h.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S441cd6a0b7fe4dffaa4a877f7e7ecbb7F.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S14d4b846bbbf4555a9682e24ac3e87b5w.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/Sdd95921cf4df4d90b621742c014e636dp.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S52cb8309939d4db28eb77b847d922289w.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S5c53b38d66a14433875e8eb2e3412e9eP.jpg"
+  ],
+  "video": "https://video.aliexpress-media.com/play/u/ae_sg_item/3000004200160/p/1/e/6/t/10301/5000524468063.mp4",
+  "categoryId": "200382145",
+  "categoryPath": "26/200001385/200382145",
+  "attributes": [
+    {
+      "name": "High-concerned chemical",
+      "value": "None"
+    },
+    {
+      "name": "Is Batteries Included",
+      "value": "Yes"
+    },
+    {
+      "name": "Is Electric",
+      "value": "Lithium battery"
+    },
+    {
+      "name": "Remote Distance",
+      "value": "30-50 meters"
+    },
+    {
+      "name": "Power Source",
+      "value": "Electric"
+    },
+    {
+      "name": "State of Assembly",
+      "value": "Ready-to-Go"
+    },
+    {
+      "name": "Warning",
+      "value": "Warning. Not suitable for children under 36 months. Small parts."
+    },
+    {
+      "name": "Theme",
+      "value": "Sports,Music"
+    },
+    {
+      "name": "Brand Name",
+      "value": "kelaton"
+    },
+    {
+      "name": "Origin",
+      "value": "Mainland China"
+    },
+    {
+      "name": "Recommend Age",
+      "value": "6-12Y"
+    },
+    {
+      "name": "Remote Control",
+      "value": "Yes"
+    }
+  ],
+  "skuProperties": [
+    {
+      "id": 14,
+      "name": "Color",
+      "values": [
+        {
+          "id": 200006151,
+          "name": "D905-White",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S9a98b424f6a849c6a866e0142fc0db69Y.jpg",
+          "color": null
+        },
+        {
+          "id": 200006152,
+          "name": "D906-White",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S317ccc97f1374271ae62522ae55c0942Q.jpg",
+          "color": null
+        },
+        {
+          "id": 200006153,
+          "name": "D907-Silver",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S56c6174f96a64b428d58cee8e6e94bd80.jpg",
+          "color": null
+        },
+        {
+          "id": 200006154,
+          "name": "D908-White",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S8115d963afa04d9fa37757114f9ed498G.jpg",
+          "color": null
+        }
+      ]
+    }
+  ],
+  "skus": [
+    {
+      "skuId": "12000062142361492",
+      "attributes": {
+        "Color": "D905-White"
+      },
+      "price": 27.39,
+      "originalPrice": 54.8,
+      "isNewShopperPrice": false,
+      "stock": 2,
+      "maxBuyCount": 2,
+      "available": true
+    },
+    {
+      "skuId": "12000059072069145",
+      "attributes": {
+        "Color": "CV-D906"
+      },
+      "price": 54.59,
+      "originalPrice": null,
+      "isNewShopperPrice": false,
+      "stock": 0,
+      "maxBuyCount": 0,
+      "available": false
+    },
+    {
+      "skuId": "12000059072069144",
+      "attributes": {
+        "Color": "D907-Silver"
+      },
+      "price": 30.09,
+      "originalPrice": 60.19,
+      "isNewShopperPrice": false,
+      "stock": 13,
+      "maxBuyCount": 13,
+      "available": true
+    },
+    {
+      "skuId": "12000059072069147",
+      "attributes": {
+        "Color": "D906-White"
+      },
+      "price": 25.59,
+      "originalPrice": 51.15,
+      "isNewShopperPrice": false,
+      "stock": 7,
+      "maxBuyCount": 7,
+      "available": true
+    },
+    {
+      "skuId": "12000059072069146",
+      "attributes": {
+        "Color": "D908-White"
+      },
+      "price": 27.39,
+      "originalPrice": 54.76,
+      "isNewShopperPrice": false,
+      "stock": 3,
+      "maxBuyCount": 3,
+      "available": true
+    }
+  ],
+  "shipping": [
+    {
+      "method": "AliExpress Selection Standard Shipping",
+      "code": "CAINIAO_FULFILLMENT_STD",
+      "fee": 0,
+      "freeShipping": true,
+      "quotedFee": 1.99,
+      "freeShippingOver": 10,
+      "shipFrom": "China",
+      "shipTo": "US",
+      "deliveryDaysMin": 9,
+      "deliveryDaysMax": 17,
+      "estimatedDelivery": "Dec. 31 – Jan. 08",
+      "estimatedDeliveryFrom": "2026-12-31",
+      "estimatedDeliveryTo": "2027-01-08",
+      "tracking": true,
+      "deliverable": true
+    }
+  ],
+  "shippingAvailable": true,
+  "shippingUnavailableReason": null,
+  "descriptionUrl": "https://pdp.aliexpress-media.com/product/description/pc/v2/en_US/desc.htm?productId=1005012692787949&key=S5913f20cbbd243e09977629a3bf9374bP.zip&token=f9027f4988c4b0370137888cea8216b7&sellerId=2678280160",
+  "documents": [
+    {
+      "type": "PDF",
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S3bb08e97aa5f466c82d09514c8423df9L.pdf"
+    }
+  ],
+  "coupons": [],
+  "store": {
+    "id": "1103576287",
+    "name": "Stone's Store",
+    "url": "https://www.aliexpress.com/store/1103576287",
+    "sellerId": "2678280160",
+    "rating": null,
+    "positiveRate": "100.0%",
+    "soldLast180Days": null,
+    "country": "China",
+    "openedAt": "2024-03-01 00:05:27",
+    "topRatedSeller": false,
+    "followers": 33948,
+    "feedbackScore": 10
+  },
+  "shipTo": "US",
+  "scrapedAt": "2026-12-22T16:16:03.499Z"
+},
+{
+  "productId": "3256813224558418",
+  "url": "https://www.aliexpress.com/item/3256813224558418.html",
+  "status": "ok",
+  "title": "Rechargeable Hand Warmers, 2-Pack, Pocket-Size Design That Fits Gloves, Artists in Bloom Design, Gifts for Women Men",
+  "currency": "USD",
+  "price": {
+    "min": 15.89,
+    "max": 17.39
+  },
+  "originalPrice": {
+    "min": 31.77,
+    "max": 34.78
+  },
+  "discountPercent": 50,
+  "isNewShopperPrice": false,
+  "rating": 4.9,
+  "reviewCount": 600,
+  "sold": "This seller: 4,000+ sales | Total sales: 4,000+",
+  "soldCount": 4000,
+  "wishlistCount": 595,
+  "totalStock": 229,
+  "images": [
+    "https://ae-pic-a1.aliexpress-media.com/kf/Aca1719c6e8e449d9a7cdfd5345d836ceQ.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/Aa1418651a16345a08fed19047d1f9ed2u.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/A180d5526dd534304930b445787f8adb4U.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/A702b608e768d45768122414282d48413R.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/A7aaa9cec15c8431f9834d7cce8378138c.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/A804c9b66052047a686726bd0c3b8503b1.jpg"
+  ],
+  "video": "https://video.aliexpress-media.com/play/u/ae_sg_item/3000004200160/p/1/e/6/t/10301/5000650868946.mp4",
+  "categoryId": "201336305",
+  "categoryPath": "6/200294142/100000040/201336305",
+  "attributes": [
+    {
+      "name": "Voltage",
+      "value": "＜20V"
+    },
+    {
+      "name": "High-concerned chemical",
+      "value": "None"
+    },
+    {
+      "name": "Power Source",
+      "value": "Lithium battery"
+    },
+    {
+      "name": "Brand Name",
+      "value": "koskoz"
+    },
+    {
+      "name": "Origin",
+      "value": "Mainland China"
+    }
+  ],
+  "skuProperties": [
+    {
+      "id": 14,
+      "name": "Color",
+      "values": [
+        {
+          "id": 193,
+          "name": "Black",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/Aca1719c6e8e449d9a7cdfd5345d836ceQ.jpg",
+          "color": "#000000"
+        },
+        {
+          "id": 29,
+          "name": "White-Silver",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/Ad803bd49c8254db495a260bc91e138d98.jpg",
+          "color": "#FFFFFF"
+        },
+        {
+          "id": 350853,
+          "name": "Black-Silver",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/A3ee2c5caffe046b48c0fcd38caffe8fcc.jpg",
+          "color": "#CCC"
+        },
+        {
+          "id": 365458,
+          "name": "Vintage Fall Floral",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/Aab0ed32c7a3648bab584297b6800cb306.jpg",
+          "color": "#8D6468"
+        },
+        {
+          "id": 173,
+          "name": "Black-Blue",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/A118b152882fe41f6b34567fa5af04aff5.jpg",
+          "color": "#0080FF"
+        },
+        {
+          "id": 1052,
+          "name": "Pink",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/A998d326bc72f427fa560ea6ed042b178u.jpg",
+          "color": "#FFC0CB"
+        },
+        {
+          "id": 350852,
+          "name": "Black-Orange",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/A95db7470b2d546f18f5cd68e0dbe0de86.jpg",
+          "color": "#FFA500"
+        },
+        {
+          "id": 202997806,
+          "name": "Night Garden Flora",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/A84871862db0a44b3b255257f88c62ef7R.jpg",
+          "color": null
+        }
+      ]
+    },
+    {
+      "id": 400079803,
+      "name": "Voltage/Plug Type",
+      "values": [
+        {
+          "id": 21897913863,
+          "name": "No plug",
+          "image": "",
+          "color": null
+        }
+      ]
+    }
+  ],
+  "skus": [
+    {
+      "skuId": "12000061058447068",
+      "attributes": {
+        "Color": "White-Silver",
+        "Voltage/Plug Type": "No plug"
+      },
+      "price": 17.02,
+      "originalPrice": 34.03,
+      "isNewShopperPrice": false,
+      "stock": 21,
+      "maxBuyCount": 21,
+      "available": true
+    },
+    {
+      "skuId": "12000061058447069",
+      "attributes": {
+        "Color": "Black-Orange",
+        "Voltage/Plug Type": "No plug"
+      },
+      "price": 16.95,
+      "originalPrice": 33.91,
+      "isNewShopperPrice": false,
+      "stock": 21,
+      "maxBuyCount": 21,
+      "available": true
+    },
+    {
+      "skuId": "12000061058447070",
+      "attributes": {
+        "Color": "Black",
+        "Voltage/Plug Type": "No plug"
+      },
+      "price": 16.79,
+      "originalPrice": 33.6,
+      "isNewShopperPrice": false,
+      "stock": 66,
+      "maxBuyCount": 66,
+      "available": true
+    },
+    {
+      "skuId": "12000061058447071",
+      "attributes": {
+        "Color": "Night Garden Flora",
+        "Voltage/Plug Type": "No plug"
+      },
+      "price": 17.36,
+      "originalPrice": 34.71,
+      "isNewShopperPrice": false,
+      "stock": 29,
+      "maxBuyCount": 29,
+      "available": true
+    },
+    {
+      "skuId": "12000061058447065",
+      "attributes": {
+        "Color": "Black-Blue",
+        "Voltage/Plug Type": "No plug"
+      },
+      "price": 16.95,
+      "originalPrice": 33.91,
+      "isNewShopperPrice": false,
+      "stock": 28,
+      "maxBuyCount": 28,
+      "available": true
+    },
+    {
+      "skuId": "12000061058447066",
+      "attributes": {
+        "Color": "Black-Silver",
+        "Voltage/Plug Type": "No plug"
+      },
+      "price": 16.89,
+      "originalPrice": 33.8,
+      "isNewShopperPrice": false,
+      "stock": 30,
+      "maxBuyCount": 30,
+      "available": true
+    },
+    {
+      "skuId": "12000061058447067",
+      "attributes": {
+        "Color": "Pink",
+        "Voltage/Plug Type": "No plug"
+      },
+      "price": 15.89,
+      "originalPrice": 31.77,
+      "isNewShopperPrice": false,
+      "stock": 20,
+      "maxBuyCount": 20,
+      "available": true
+    },
+    {
+      "skuId": "12000061058447072",
+      "attributes": {
+        "Color": "Vintage Fall Floral",
+        "Voltage/Plug Type": "No plug"
+      },
+      "price": 17.39,
+      "originalPrice": 34.78,
+      "isNewShopperPrice": false,
+      "stock": 14,
+      "maxBuyCount": 14,
+      "available": true
+    }
+  ],
+  "shipping": [
+    {
+      "method": "AliExpress Selection Standard Shipping",
+      "code": "CAINIAO_FULFILLMENT_STD",
+      "fee": 0,
+      "freeShipping": true,
+      "quotedFee": 1.99,
+      "freeShippingOver": 10,
+      "shipFrom": "China",
+      "shipTo": "US",
+      "deliveryDaysMin": 9,
+      "deliveryDaysMax": 17,
+      "estimatedDelivery": "Dec. 31 – Jan. 08",
+      "estimatedDeliveryFrom": "2026-12-31",
+      "estimatedDeliveryTo": "2027-01-08",
+      "tracking": true,
+      "deliverable": true
+    }
+  ],
+  "shippingAvailable": true,
+  "shippingUnavailableReason": null,
+  "descriptionUrl": "https://pdp.aliexpress-media.com/product/description/pc/v2/en_US/desc.htm?productId=1005013410873170&key=S6580e7128dce4643b98ac1f409017646a.zip&token=0c8995b2a52f232318348467bedf9180&sellerId=2678280160",
+  "documents": [
+    {
+      "type": "PDF",
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/A19099708aef544b186bde0075b17f5cda.pdf"
+    }
+  ],
+  "coupons": [],
+  "store": {
+    "id": "1103576287",
+    "name": "Stone's Store",
+    "url": "https://www.aliexpress.com/store/1103576287",
+    "sellerId": "2678280160",
+    "rating": null,
+    "positiveRate": "100.0%",
+    "soldLast180Days": null,
+    "country": "China",
+    "openedAt": "2024-03-01 00:05:27",
+    "topRatedSeller": false,
+    "followers": 33948,
+    "feedbackScore": 10
+  },
+  "shipTo": "US",
+  "scrapedAt": "2026-12-22T16:16:05.440Z"
+},
+{
+  "productId": "3256813079494219",
+  "url": "https://www.aliexpress.com/item/3256813079494219.html",
+  "status": "ok",
+  "title": "Smart Cat Toys Automatic Rolling Ball Fake Tail Rechargeable Electric Pet Interactive Toy Cat Training Imitate Mouse Tail",
+  "currency": "USD",
+  "price": {
+    "min": 2.62,
+    "max": 8.19
+  },
+  "originalPrice": {
+    "min": 5.24,
+    "max": 16.36
+  },
+  "discountPercent": 50,
+  "isNewShopperPrice": false,
+  "rating": 4.9,
+  "reviewCount": 6640,
+  "sold": "This seller: 5,000+ sales | Total sales: 50,000+",
+  "soldCount": 50000,
+  "wishlistCount": 228,
+  "totalStock": 60,
+  "images": [
+    "https://ae-pic-a1.aliexpress-media.com/kf/S8eac27b91adb4f57b854bbe287f23ae86.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/Sd74a6602f6fc4021abc85c51dbd071143.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S2008e9dfd3f14ade8775890cfdae042bR.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S3a77a23c8bb145068dfc8c52565ce10bj.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/Sc69e3c53b47140a5b8ad7e8c8546fe7ac.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/Se1600931c052478ba70273e93cba3a9eq.jpg"
+  ],
+  "video": "https://video.aliexpress-media.com/play/u/ae_sg_item/3000004200160/p/1/e/6/t/10301/5000451660812.mp4",
+  "categoryId": "200003723",
+  "categoryPath": "15/100006664/202249404/200003723",
+  "attributes": [
+    {
+      "name": "Shape",
+      "value": "Spherical"
+    },
+    {
+      "name": "Mounting Type",
+      "value": "others"
+    },
+    {
+      "name": "Water Resistance Level",
+      "value": "Not water resistant"
+    },
+    {
+      "name": "Battery Included",
+      "value": "Yes"
+    },
+    {
+      "name": "whether electrical",
+      "value": "Yes"
+    },
+    {
+      "name": "High-concerned chemical",
+      "value": "None"
+    },
+    {
+      "name": "Is Smart Device",
+      "value": "no"
+    },
+    {
+      "name": "Toys Type",
+      "value": "Balls"
+    },
+    {
+      "name": "Material",
+      "value": "ABS"
+    },
+    {
+      "name": "Origin",
+      "value": "Mainland China"
+    },
+    {
+      "name": "Type",
+      "value": "cats"
+    }
+  ],
+  "skuProperties": [
+    {
+      "id": 14,
+      "name": "Color",
+      "values": [
+        {
+          "id": 29,
+          "name": "Red Tail ball",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sba65a0043bde40e1b054c8aa3a007d25y.jpg",
+          "color": "#FFFFFF"
+        },
+        {
+          "id": 444,
+          "name": "3PCS Red",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sd605344f17dc43329545ceef5c323cf1m.jpg",
+          "color": null
+        },
+        {
+          "id": 1254,
+          "name": "Red and Grey Tail",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S9d12c5ad5db241bab0cd607a63d02d318.jpg",
+          "color": "#1EDDFF"
+        },
+        {
+          "id": 2198,
+          "name": "Red and Green Tail",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S86ab661042584166bc6681f286ded194w.jpg",
+          "color": null
+        },
+        {
+          "id": 193,
+          "name": "Green Tail ball",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S6722ce430cd74c2f9220f78a78c3d672O.jpg",
+          "color": "#000000"
+        },
+        {
+          "id": 10,
+          "name": "Grey Tail ball",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S1d46efdd543b4856a73d99ef9da926efl.jpg",
+          "color": "#FF0000"
+        },
+        {
+          "id": 691,
+          "name": "Red Plush ball",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sb54ae8a476b5422ca63758ffe393e1a08.jpg",
+          "color": "#999"
+        }
+      ]
+    }
+  ],
+  "skus": [
+    {
+      "skuId": "12000060703064890",
+      "attributes": {
+        "Color": "Green Cat Bird"
+      },
+      "price": 3.65,
+      "originalPrice": null,
+      "isNewShopperPrice": false,
+      "stock": 0,
+      "maxBuyCount": 0,
+      "available": false
+    },
+    {
+      "skuId": "12000060703064891",
+      "attributes": {
+        "Color": "Plush-Green"
+      },
+      "price": 8.49,
+      "originalPrice": null,
+      "isNewShopperPrice": false,
+      "stock": 0,
+      "maxBuyCount": 0,
+      "available": false
+    },
+    {
+      "skuId": "12000060703064888",
+      "attributes": {
+        "Color": "Tail-Grey"
+      },
+      "price": 9.85,
+      "originalPrice": null,
+      "isNewShopperPrice": false,
+      "stock": 0,
+      "maxBuyCount": 0,
+      "available": false
+    },
+    {
+      "skuId": "12000060703064889",
+      "attributes": {
+        "Color": "2 Pink Smart"
+      },
+      "price": 20.59,
+      "originalPrice": null,
+      "isNewShopperPrice": false,
+      "stock": 0,
+      "maxBuyCount": 0,
+      "available": false
+    },
+    {
+      "skuId": "12000060703064894",
+      "attributes": {
+        "Color": "3PCS-Pink"
+      },
+      "price": 15.75,
+      "originalPrice": null,
+      "isNewShopperPrice": false,
+      "stock": 0,
+      "maxBuyCount": 0,
+      "available": false
+    },
+    {
+      "skuId": "12000060703064895",
+      "attributes": {
+        "Color": "2PCS-Blue-Pink"
+      },
+      "price": 11.39,
+      "originalPrice": null,
+      "isNewShopperPrice": false,
+      "stock": 0,
+      "maxBuyCount": 0,
+      "available": false
+    },
+    {
+      "skuId": "12000060703064892",
+      "attributes": {
+        "Color": "Plush-Grey"
+      },
+      "price": 8.55,
+      "originalPrice": null,
+      "isNewShopperPrice": false,
+      "stock": 0,
+      "maxBuyCount": 0,
+      "available": false
+    },
+    {
+      "skuId": "12000060703064893",
+      "attributes": {
+        "Color": "2PCS-Rope-Red"
+      },
+      "price": 13.25,
+      "originalPrice": null,
+      "isNewShopperPrice": false,
+      "stock": 0,
+      "maxBuyCount": 0,
+      "available": false
+    },
+    {
+      "skuId": "12000060703064887",
+      "attributes": {
+        "Color": "3PCS-Blue"
+      },
+      "price": 15.55,
+      "originalPrice": null,
+      "isNewShopperPrice": false,
+      "stock": 0,
+      "maxBuyCount": 0,
+      "available": false
+    },
+    {
+      "skuId": "12000060703064906",
+      "attributes": {
+        "Color": "Red Tail ball"
+      },
+      "price": 2.62,
+      "originalPrice": 5.24,
+      "isNewShopperPrice": false,
+      "stock": 12,
+      "maxBuyCount": 12,
+      "available": true
+    },
+    {
+      "skuId": "12000060703064907",
+      "attributes": {
+        "Color": "Green Tail ball"
+      },
+      "price": 3.15,
+      "originalPrice": 6.32,
+      "isNewShopperPrice": false,
+      "stock": 20,
+      "maxBuyCount": 20,
+      "available": true
+    },
+    {
+      "skuId": "12000060703064904",
+      "attributes": {
+        "Color": "Tail-Green"
+      },
+      "price": 9.85,
+      "originalPrice": null,
+      "isNewShopperPrice": false,
+      "stock": 0,
+      "maxBuyCount": 0,
+      "available": false
+    },
+    {
+      "skuId": "12000060703064908",
+      "attributes": {
+        "Color": "Rope-Grey"
+      },
+      "price": 7.75,
+      "originalPrice": null,
+      "isNewShopperPrice": false,
+      "stock": 0,
+      "maxBuyCount": 0,
+      "available": false
+    },
+    {
+      "skuId": "12000060703064909",
+      "attributes": {
+        "Color": "Red and Green Tail"
+      },
+      "price": 5.99,
+      "originalPrice": 11.98,
+      "isNewShopperPrice": false,
+      "stock": 1,
+      "maxBuyCount": 1,
+      "available": true
+    },
+    {
+      "skuId": "12000060703064898",
+      "attributes": {
+        "Color": "Brown Cat Bird"
+      },
+      "price": 3.55,
+      "originalPrice": null,
+      "isNewShopperPrice": false,
+      "stock": 0,
+      "maxBuyCount": 0,
+      "available": false
+    },
+    {
+      "skuId": "12000060703064899",
+      "attributes": {
+        "Color": "Red Plush ball"
+      },
+      "price": 3.65,
+      "originalPrice": 7.31,
+      "isNewShopperPrice": false,
+      "stock": 14,
+      "maxBuyCount": 14,
+      "available": true
+    },
+    {
+      "skuId": "12000060703064896",
+      "attributes": {
+        "Color": "2PCS-Blue"
+      },
+      "price": 11.45,
+      "originalPrice": null,
+      "isNewShopperPrice": false,
+      "stock": 0,
+      "maxBuyCount": 0,
+      "available": false
+    },
+    {
+      "skuId": "12000060703064897",
+      "attributes": {
+        "Color": "Grey Cat Bird"
+      },
+      "price": 17.39,
+      "originalPrice": null,
+      "isNewShopperPrice": false,
+      "stock": 0,
+      "maxBuyCount": 0,
+      "available": false
+    },
+    {
+      "skuId": "12000060703064902",
+      "attributes": {
+        "Color": "Red and Grey Tail"
+      },
+      "price": 5.95,
+      "originalPrice": 11.92,
+      "isNewShopperPrice": false,
+      "stock": 1,
+      "maxBuyCount": 1,
+      "available": true
+    },
+    {
+      "skuId": "12000060703064900",
+      "attributes": {
+        "Color": "2PCS-Red-Grey"
+      },
+      "price": 13.19,
+      "originalPrice": null,
+      "isNewShopperPrice": false,
+      "stock": 0,
+      "maxBuyCount": 0,
+      "available": false
+    },
+    {
+      "skuId": "12000060703064901",
+      "attributes": {
+        "Color": "Red Plush Rat Toy"
+      },
+      "price": 6.95,
+      "originalPrice": null,
+      "isNewShopperPrice": false,
+      "stock": 0,
+      "maxBuyCount": 0,
+      "available": false
+    },
+    {
+      "skuId": "12000062178690781",
+      "attributes": {
+        "Color": "3PCS Red"
+      },
+      "price": 8.19,
+      "originalPrice": 16.36,
+      "isNewShopperPrice": false,
+      "stock": 5,
+      "maxBuyCount": 5,
+      "available": true
+    },
+    {
+      "skuId": "12000062178690782",
+      "attributes": {
+        "Color": "Grey Tail ball"
+      },
+      "price": 3.19,
+      "originalPrice": 6.39,
+      "isNewShopperPrice": false,
+      "stock": 7,
+      "maxBuyCount": 7,
+      "available": true
+    }
+  ],
+  "shipping": [
+    {
+      "method": "AliExpress Selection Standard Shipping",
+      "code": "CAINIAO_FULFILLMENT_STD",
+      "fee": 1.99,
+      "freeShipping": false,
+      "quotedFee": null,
+      "freeShippingOver": 10,
+      "shipFrom": "China",
+      "shipTo": "US",
+      "deliveryDaysMin": 9,
+      "deliveryDaysMax": 17,
+      "estimatedDelivery": "Dec. 31 – Jan. 08",
+      "estimatedDeliveryFrom": "2026-12-31",
+      "estimatedDeliveryTo": "2027-01-08",
+      "tracking": true,
+      "deliverable": true
+    }
+  ],
+  "shippingAvailable": true,
+  "shippingUnavailableReason": null,
+  "descriptionUrl": "https://pdp.aliexpress-media.com/product/description/pc/v2/en_US/desc.htm?productId=1005013265808971&key=Sda52e225a60a4ed2b29e96a274afc624Q.zip&token=1664f61afa2415d8026ba21571eb29eb&sellerId=2678280160",
+  "documents": [
+    {
+      "type": "PDF",
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S0f3918a705b74d1fb175b8849e4ade26W.pdf"
+    }
+  ],
+  "coupons": [],
+  "store": {
+    "id": "1103576287",
+    "name": "Stone's Store",
+    "url": "https://www.aliexpress.com/store/1103576287",
+    "sellerId": "2678280160",
+    "rating": null,
+    "positiveRate": "100.0%",
+    "soldLast180Days": null,
+    "country": "China",
+    "openedAt": "2024-03-01 00:05:27",
+    "topRatedSeller": false,
+    "followers": 33948,
+    "feedbackScore": 10
+  },
+  "shipTo": "US",
+  "scrapedAt": "2026-12-22T16:16:05.616Z"
+},
+{
+  "productId": "3256813310644144",
+  "url": "https://www.aliexpress.com/item/3256813310644144.html",
+  "status": "ok",
+  "title": "Simulated Butterfly Insect Cat Toy Automatic Electric Cat Teaser Wand Self Play Boredom Relief Interactive Pet Toy For Kitten",
+  "currency": "USD",
+  "price": {
+    "min": 7.39,
+    "max": 23.29
+  },
+  "originalPrice": {
+    "min": 14.79,
+    "max": 46.62
+  },
+  "discountPercent": 50,
+  "isNewShopperPrice": false,
+  "rating": 4.9,
+  "reviewCount": 28,
+  "sold": "This seller: 500+ sales | Total sales: 600+",
+  "soldCount": 600,
+  "wishlistCount": 64,
+  "totalStock": 340,
+  "images": [
+    "https://ae-pic-a1.aliexpress-media.com/kf/S16a8b71f894046ec9e738e97013ac259d.png",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S41e6ae89739a40fea9a4a283d76bf30bh.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S9e4f83096539445a9faee5a6df9306caW.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S1e244b745d0f4a79b7ff9426ad8ca3caP.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/Saeb8213290cc4a67a7e727527efeff52j.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S8b5c5bfd76714639a357bafcb18c5301l.jpg"
+  ],
+  "video": "https://video.aliexpress-media.com/play/u/ae_sg_item/3000004200160/p/1/e/6/t/10301/5000644094228.mp4",
+  "categoryId": "200003723",
+  "categoryPath": "15/100006664/202249404/200003723",
+  "attributes": [
+    {
+      "name": "Shape",
+      "value": "Animal"
+    },
+    {
+      "name": "Mounting Type",
+      "value": "others"
+    },
+    {
+      "name": "Water Resistance Level",
+      "value": "Not water resistant"
+    },
+    {
+      "name": "Battery Included",
+      "value": "no"
+    },
+    {
+      "name": "whether electrical",
+      "value": "No"
+    },
+    {
+      "name": "High-concerned chemical",
+      "value": "None"
+    },
+    {
+      "name": "Is Smart Device",
+      "value": "no"
+    },
+    {
+      "name": "Set Type",
+      "value": "no"
+    },
+    {
+      "name": "Toys Type",
+      "value": "Mice & Animal Toys"
+    },
+    {
+      "name": "Material",
+      "value": "plastic"
+    },
+    {
+      "name": "Origin",
+      "value": "Mainland China"
+    },
+    {
+      "name": "Type",
+      "value": "cats"
+    }
+  ],
+  "skuProperties": [
+    {
+      "id": 14,
+      "name": "Color",
+      "values": [
+        {
+          "id": 29,
+          "name": "A",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S3c521c3b61184d23be092ca2b970f3e7d.jpg",
+          "color": "#FFFFFF"
+        },
+        {
+          "id": 444,
+          "name": "B",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S4540183c71354420809d448ea2cd06b1H.jpg",
+          "color": null
+        },
+        {
+          "id": 1254,
+          "name": "C",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S74721f2425914b6fb5330178f8197defy.jpg",
+          "color": "#1EDDFF"
+        },
+        {
+          "id": 2198,
+          "name": "3pcs",
+          "image": "",
+          "color": null
+        }
+      ]
+    }
+  ],
+  "skus": [
+    {
+      "skuId": "12000061249763468",
+      "attributes": {
+        "Color": "3pcs"
+      },
+      "price": 23.29,
+      "originalPrice": 46.62,
+      "isNewShopperPrice": false,
+      "stock": 76,
+      "maxBuyCount": 76,
+      "available": true
+    },
+    {
+      "skuId": "12000061249763465",
+      "attributes": {
+        "Color": "A"
+      },
+      "price": 7.45,
+      "originalPrice": 14.89,
+      "isNewShopperPrice": false,
+      "stock": 121,
+      "maxBuyCount": 121,
+      "available": true
+    },
+    {
+      "skuId": "12000061249763466",
+      "attributes": {
+        "Color": "B"
+      },
+      "price": 7.39,
+      "originalPrice": 14.79,
+      "isNewShopperPrice": false,
+      "stock": 120,
+      "maxBuyCount": 120,
+      "available": true
+    },
+    {
+      "skuId": "12000061249763467",
+      "attributes": {
+        "Color": "C"
+      },
+      "price": 7.39,
+      "originalPrice": 14.81,
+      "isNewShopperPrice": false,
+      "stock": 23,
+      "maxBuyCount": 23,
+      "available": true
+    }
+  ],
+  "shipping": [
+    {
+      "method": "AliExpress Selection Standard Shipping",
+      "code": "CAINIAO_FULFILLMENT_STD",
+      "fee": 1.99,
+      "freeShipping": false,
+      "quotedFee": null,
+      "freeShippingOver": 10,
+      "shipFrom": "China",
+      "shipTo": "US",
+      "deliveryDaysMin": 9,
+      "deliveryDaysMax": 18,
+      "estimatedDelivery": "Dec. 31 – Jan. 09",
+      "estimatedDeliveryFrom": "2026-12-31",
+      "estimatedDeliveryTo": "2027-01-09",
+      "tracking": true,
+      "deliverable": true
+    }
+  ],
+  "shippingAvailable": true,
+  "shippingUnavailableReason": null,
+  "descriptionUrl": "https://pdp.aliexpress-media.com/product/description/pc/v2/en_US/desc.htm?productId=1005013496958896&key=S2589f256eb274589ad985905bd750c62C.zip&token=2deba01a9f16d70a869f9cca30d48f26&sellerId=2678280160",
+  "documents": [
+    {
+      "type": "PDF",
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S4aeec53ffb574c2abdc38d0da8df4fb0s.pdf"
+    }
+  ],
+  "coupons": [],
+  "store": {
+    "id": "1103576287",
+    "name": "Stone's Store",
+    "url": "https://www.aliexpress.com/store/1103576287",
+    "sellerId": "2678280160",
+    "rating": null,
+    "positiveRate": "100.0%",
+    "soldLast180Days": null,
+    "country": "China",
+    "openedAt": "2024-03-01 00:05:27",
+    "topRatedSeller": false,
+    "followers": 33948,
+    "feedbackScore": 10
+  },
+  "shipTo": "US",
+  "scrapedAt": "2026-12-22T16:16:07.669Z"
+},
+{
+  "productId": "3256813311083557",
+  "url": "https://www.aliexpress.com/item/3256813311083557.html",
+  "status": "ok",
+  "title": "4G LTE Solar Powered 2.7K HD Wildlife Trail Camera with SIM Card PIR Motion Sensor Night Vision Photo Trap for Hunting",
+  "currency": "USD",
+  "price": {
+    "min": 22.89,
+    "max": 22.89
+  },
+  "originalPrice": {
+    "min": 55.42,
+    "max": 55.42
+  },
+  "discountPercent": 59,
+  "isNewShopperPrice": false,
+  "rating": 4.9,
+  "reviewCount": 167,
+  "sold": "This seller: 66 sales | Total sales: 1,000+",
+  "soldCount": 1000,
+  "wishlistCount": 15,
+  "totalStock": 97,
+  "images": [
+    "https://ae-pic-a1.aliexpress-media.com/kf/S418924b6d6ce421c9a7ac86d583ebcccT.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S53fa89f5666b44e6a440634dd815268bI.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S4896d878efbc4a0a88d8ada8b63f9255n.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S8d4037ead42b45d8aec2d132daff492eo.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S29f9d759d3c743178dbf6a6bd41db490r.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S6c065e0f51e941ff9a38e02a14a5271ey.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S82ed03a8168f4bd4b86e615844b1fa66W.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S095b63fe08a247779ee8e60d40cecc05y.jpg"
+  ],
+  "video": null,
+  "categoryId": "200327192",
+  "categoryPath": "30/3011/200330176/200327192",
+  "attributes": [
+    {
+      "name": "Whether or Not 50Vac or 75Vdc or Higher Power Supply",
+      "value": "No"
+    },
+    {
+      "name": "High-concerned chemical",
+      "value": "None"
+    },
+    {
+      "name": "Battery Included",
+      "value": "Yes"
+    },
+    {
+      "name": "Brand Name",
+      "value": "TMEZON"
+    },
+    {
+      "name": "Origin",
+      "value": "Mainland China"
+    },
+    {
+      "name": "Certification",
+      "value": "CE"
+    },
+    {
+      "name": "FCC ID",
+      "value": "2AYIT-DL04"
+    }
+  ],
+  "skuProperties": [
+    {
+      "id": 200007763,
+      "name": "Ships From",
+      "values": [
+        {
+          "id": 201336106,
+          "name": "United States",
+          "image": "",
+          "color": null
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "name": "Color",
+      "values": [
+        {
+          "id": 203085881,
+          "name": "DL04",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S418924b6d6ce421c9a7ac86d583ebcccT.jpg",
+          "color": null
+        }
+      ]
+    },
+    {
+      "id": 400079803,
+      "name": "Voltage/Plug Type",
+      "values": [
+        {
+          "id": 21897913863,
+          "name": "No plug",
+          "image": "",
+          "color": null
+        }
+      ]
+    }
+  ],
+  "skus": [
+    {
+      "skuId": "12000061245611833",
+      "attributes": {
+        "Ships From": "United States",
+        "Color": "DL04",
+        "Voltage/Plug Type": "No plug"
+      },
+      "price": 22.89,
+      "originalPrice": 55.42,
+      "isNewShopperPrice": false,
+      "stock": 97,
+      "maxBuyCount": 3,
+      "available": true
+    }
+  ],
+  "shipping": [
+    {
+      "method": "Seller Shpping",
+      "code": "SELLER_SHIPPING_US",
+      "fee": 0,
+      "freeShipping": true,
+      "quotedFee": null,
+      "freeShippingOver": null,
+      "shipFrom": "United States",
+      "shipTo": "US",
+      "deliveryDaysMin": 7,
+      "deliveryDaysMax": 14,
+      "estimatedDelivery": "Dec. 29 – Jan. 05",
+      "estimatedDeliveryFrom": "2026-12-29",
+      "estimatedDeliveryTo": "2027-01-05",
+      "tracking": true,
+      "deliverable": true
+    }
+  ],
+  "shippingAvailable": true,
+  "shippingUnavailableReason": null,
+  "descriptionUrl": "https://pdp.aliexpress-media.com/product/description/pc/v2/en_US/desc.htm?productId=1005013497398309&key=S97c761fd368f448baa2a6f4554f91ca5p.zip&token=702b0ef6af73d1c8c8f84b197b8e3d8c&sellerId=6003897797",
+  "documents": [
+    {
+      "type": "PDF",
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Saba1d51416794fd0912d9d6dcbaa8c826.pdf"
+    }
+  ],
+  "coupons": [
+    "$2.00 off on $18.00"
+  ],
+  "store": {
+    "id": "1105246100",
+    "name": "Shop1105233629 Store",
+    "url": "https://www.aliexpress.com/store/1105246100",
+    "sellerId": "6003897797",
+    "rating": null,
+    "positiveRate": null,
+    "soldLast180Days": null,
+    "country": "China",
+    "openedAt": "2025-11-24 04:20:23",
+    "topRatedSeller": false,
+    "followers": 529,
+    "feedbackScore": 0
+  },
+  "shipTo": "US",
+  "scrapedAt": "2026-12-22T16:16:09.351Z"
+},
+{
+  "productId": "3256813456705912",
+  "url": "https://www.aliexpress.com/item/3256813456705912.html",
+  "status": "ok",
+  "title": "4K Star Galaxy Projector Pro 25-in-1 Ocean Projector Night Light with Remote Bluetooth Music Room Decor for Kids Adults Bedroom",
+  "currency": "USD",
+  "price": {
+    "min": 38.48,
+    "max": 38.48
+  },
+  "originalPrice": {
+    "min": 88.46,
+    "max": 88.46
+  },
+  "discountPercent": 57,
+  "isNewShopperPrice": false,
+  "rating": 4.9,
+  "reviewCount": 1091,
+  "sold": "This seller: 8 sales | Total sales: 5,000+",
+  "soldCount": 5000,
+  "wishlistCount": 3,
+  "totalStock": 20,
+  "images": [
+    "https://ae-pic-a1.aliexpress-media.com/kf/Sd0e04a04075d4873a1bfd35d9164e8b1a.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S1b455a96d03f4dcca8a959a0a2bc9599i.png",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S1b7e3fcb33634609aa6762763e321462h.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S76839fd513d242a488bbf5c66375eb3fZ.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S35f71d96d9ae4c6980d3a038df3aed848.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S4671c54fabfb48f7970ab11263319debd.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/Sf42040eec29d48ddab23c80049815a6fH.jpg"
+  ],
+  "video": null,
+  "categoryId": "39050508",
+  "categoryPath": "39/39050508",
+  "attributes": [
+    {
+      "name": "Luminous Flux",
+      "value": "60-249"
+    },
+    {
+      "name": "High-concerned chemical",
+      "value": "None"
+    },
+    {
+      "name": "Nominal Voltage",
+      "value": "4.5V"
+    },
+    {
+      "name": "Model Number",
+      "value": "BL-DQY02-Pro"
+    },
+    {
+      "name": "Voltage",
+      "value": "4.5V"
+    },
+    {
+      "name": "Light Source",
+      "value": "Fluorescent"
+    },
+    {
+      "name": "Is Bulbs Included",
+      "value": "No"
+    },
+    {
+      "name": "Body Material",
+      "value": "ABS"
+    },
+    {
+      "name": "Certification",
+      "value": "ce,FCC,EMC,ROHS"
+    },
+    {
+      "name": "Shape",
+      "value": "Round"
+    },
+    {
+      "name": "Power Generation",
+      "value": "Switch"
+    },
+    {
+      "name": "Type",
+      "value": "Projector"
+    },
+    {
+      "name": "Origin",
+      "value": "Mainland China"
+    },
+    {
+      "name": "Wattage",
+      "value": "6-10W"
+    },
+    {
+      "name": "Item Type",
+      "value": "Night Lights"
+    },
+    {
+      "name": "Is Batteries Included",
+      "value": "No"
+    },
+    {
+      "name": "Brand Name",
+      "value": "AUSYLE"
+    },
+    {
+      "name": "Is Smart Device",
+      "value": "Yes"
+    },
+    {
+      "name": "Use",
+      "value": "HOLIDAY"
+    },
+    {
+      "name": "FCC ID",
+      "value": "2AXGMBL-DQY02PRO"
+    }
+  ],
+  "skuProperties": [
+    {
+      "id": 136,
+      "name": "Emitting Color",
+      "values": [
+        {
+          "id": 504,
+          "name": "White",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S33162067817a4b969c02eed9d43e1db81.jpg",
+          "color": null
+        }
+      ]
+    },
+    {
+      "id": 200007763,
+      "name": "Ships From",
+      "values": [
+        {
+          "id": 201336106,
+          "name": "United States",
+          "image": "",
+          "color": null
+        }
+      ]
+    }
+  ],
+  "skus": [
+    {
+      "skuId": "12000061755480193",
+      "attributes": {
+        "Emitting Color": "White",
+        "Ships From": "United States"
+      },
+      "price": 38.48,
+      "originalPrice": 88.46,
+      "isNewShopperPrice": false,
+      "stock": 20,
+      "maxBuyCount": 3,
+      "available": true
+    }
+  ],
+  "shipping": [
+    {
+      "method": "AE_US_SAVER",
+      "code": "AE_US_SAVER",
+      "fee": 0,
+      "freeShipping": true,
+      "quotedFee": null,
+      "freeShippingOver": null,
+      "shipFrom": "United States",
+      "shipTo": "US",
+      "deliveryDaysMin": 6,
+      "deliveryDaysMax": 13,
+      "estimatedDelivery": "Dec. 28 – Jan. 04",
+      "estimatedDeliveryFrom": "2026-12-28",
+      "estimatedDeliveryTo": "2027-01-04",
+      "tracking": true,
+      "deliverable": true
+    },
+    {
+      "method": "AE_US_HEAVY",
+      "code": "AE_US_HEAVY",
+      "fee": 0,
+      "freeShipping": true,
+      "quotedFee": null,
+      "freeShippingOver": null,
+      "shipFrom": "United States",
+      "shipTo": "US",
+      "deliveryDaysMin": 6,
+      "deliveryDaysMax": 15,
+      "estimatedDelivery": "Dec. 28 – Jan. 06",
+      "estimatedDeliveryFrom": "2026-12-28",
+      "estimatedDeliveryTo": "2027-01-06",
+      "tracking": true,
+      "deliverable": true
+    }
+  ],
+  "shippingAvailable": true,
+  "shippingUnavailableReason": null,
+  "descriptionUrl": "https://pdp.aliexpress-media.com/product/description/pc/v2/en_US/desc.htm?productId=1005013643020664&key=S12d90275e13f481e95b01540e1f76d0a0.zip&token=530e811d8c12d193afd25ed1b8dc33c0&sellerId=6003897797",
+  "documents": [
+    {
+      "type": "PDF",
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sd5e6b0e3311348298a145d44870692c3z.pdf"
+    }
+  ],
+  "coupons": [
+    "$4.00 off on $35.00"
+  ],
+  "store": {
+    "id": "1105246100",
+    "name": "Shop1105233629 Store",
+    "url": "https://www.aliexpress.com/store/1105246100",
+    "sellerId": "6003897797",
+    "rating": null,
+    "positiveRate": null,
+    "soldLast180Days": null,
+    "country": "China",
+    "openedAt": "2025-11-24 04:20:23",
+    "topRatedSeller": false,
+    "followers": 529,
+    "feedbackScore": 0
+  },
+  "shipTo": "US",
+  "scrapedAt": "2026-12-22T16:16:11.225Z"
+},
+{
+  "productId": "3256813224442731",
+  "url": "https://www.aliexpress.com/item/3256813224442731.html",
+  "status": "ok",
+  "title": "LED Drawing Board for Kids, 16\" Rechargeable Glow Drawing Tablet, with Color Lights, Adjustable Brightness, LED Drawing Pad",
+  "currency": "USD",
+  "price": {
+    "min": 27.79,
+    "max": 27.79
+  },
+  "originalPrice": {
+    "min": 55.58,
+    "max": 55.58
+  },
+  "discountPercent": 50,
+  "isNewShopperPrice": false,
+  "rating": 4.9,
+  "reviewCount": 118,
+  "sold": "This seller: 2,000+ sales | Total sales: 2,000+",
+  "soldCount": 2000,
+  "wishlistCount": 1145,
+  "totalStock": 167,
+  "images": [
+    "https://ae-pic-a1.aliexpress-media.com/kf/S3b44fc37b81544a1bf0c323f2734e93ew.jpeg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S379bcf21b5f6430c88a9a65a80edddadW.jpeg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S30b46322ffb5461da3eb38a0c70823d8d.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S38d91f13f35b4bdca4865d25399a8fe0X.jpeg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S67141a8aa08042be847bdffa069a98f1l.jpeg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S28105c636a95429f82196cd5e910fa39x.jpeg"
+  ],
+  "video": "https://video.aliexpress-media.com/play/u/ae_sg_item/3000004200160/p/1/e/6/t/10301/5000655080991.mp4",
+  "categoryId": "201340401",
+  "categoryPath": "21/211111/201340401",
+  "attributes": [
+    {
+      "name": "High-concerned chemical",
+      "value": "None"
+    },
+    {
+      "name": "Brand Name",
+      "value": "Elice"
+    },
+    {
+      "name": "Origin",
+      "value": "Mainland China"
+    },
+    {
+      "name": "Certification",
+      "value": "FCC,CE,RoHS"
+    },
+    {
+      "name": "Product Name",
+      "value": "LED Drawing Board for Kids for Birthday and Christmas Gifts"
+    },
+    {
+      "name": "Light Modes",
+      "value": "7 static colors + 7 dynamic modes"
+    },
+    {
+      "name": "Timer Function",
+      "value": "30/60/90/120 Minutes"
+    },
+    {
+      "name": "Control Method",
+      "value": "Touch control"
+    },
+    {
+      "name": "Brightness Adjustment",
+      "value": "Stepless Brightness Control"
+    },
+    {
+      "name": "Application",
+      "value": "Living Room, Bedroom, office, shop, Cafes, bars, kitchens, etc"
+    },
+    {
+      "name": "Material",
+      "value": "Acrylic plate, ABS base"
+    },
+    {
+      "name": "Input Voltage(V)",
+      "value": "5V"
+    },
+    {
+      "name": "Light Source",
+      "value": "LED"
+    },
+    {
+      "name": "Support Dimmer",
+      "value": "Yes"
+    },
+    {
+      "name": "Battery Included",
+      "value": "Yes, Rechargeable"
+    },
+    {
+      "name": "Emitting Color",
+      "value": "RGB Colorful"
+    },
+    {
+      "name": "Charging Interface",
+      "value": "Type-C"
+    },
+    {
+      "name": "Product Dimension",
+      "value": "350*253*17mm(13.78*9.96*0.67in)"
+    },
+    {
+      "name": "Color Temperature(CCT)",
+      "value": "2700K (Soft Warm White)"
+    },
+    {
+      "name": "Product Weight(kg)",
+      "value": "0.6"
+    },
+    {
+      "name": "Battery Capacity",
+      "value": "1000mAh"
+    },
+    {
+      "name": "Rated Power",
+      "value": "1.5W"
+    },
+    {
+      "name": "Charging Input",
+      "value": "5V/1A"
+    },
+    {
+      "name": "Full Charge Time",
+      "value": "About 2.5 Hours"
+    },
+    {
+      "name": "Working Time",
+      "value": "8-10 Hours (Full Charge)"
+    },
+    {
+      "name": "LED Light Source",
+      "value": "3528 RGB LED Beads"
+    }
+  ],
+  "skuProperties": [
+    {
+      "id": 14,
+      "name": "Color",
+      "values": [
+        {
+          "id": 29,
+          "name": "White 35x25.3cm",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S3a50b88efbc94bd7b8fcc4ab6fa0013fE.jpeg",
+          "color": "#FFFFFF"
+        }
+      ]
+    }
+  ],
+  "skus": [
+    {
+      "skuId": "12000061058377743",
+      "attributes": {
+        "Color": "White 35x25.3cm"
+      },
+      "price": 27.79,
+      "originalPrice": 55.58,
+      "isNewShopperPrice": false,
+      "stock": 167,
+      "maxBuyCount": 167,
+      "available": true
+    }
+  ],
+  "shipping": [
+    {
+      "method": "AliExpress Selection Standard Shipping",
+      "code": "CAINIAO_FULFILLMENT_STD",
+      "fee": 0,
+      "freeShipping": true,
+      "quotedFee": 1.99,
+      "freeShippingOver": 10,
+      "shipFrom": "China",
+      "shipTo": "US",
+      "deliveryDaysMin": 9,
+      "deliveryDaysMax": 17,
+      "estimatedDelivery": "Dec. 31 – Jan. 08",
+      "estimatedDeliveryFrom": "2026-12-31",
+      "estimatedDeliveryTo": "2027-01-08",
+      "tracking": true,
+      "deliverable": true
+    }
+  ],
+  "shippingAvailable": true,
+  "shippingUnavailableReason": null,
+  "descriptionUrl": "https://pdp.aliexpress-media.com/product/description/pc/v2/en_US/desc.htm?productId=1005013410757483&key=S616b8db35f554177acbbdd83fb7373e7J.zip&token=0d2ab647a4ebc7a2ee66f2d7ad9c1bb9&sellerId=2678280160",
+  "documents": [
+    {
+      "type": "PDF",
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S49694b94a0ca43cb98bd2554e39b2fa2u.pdf"
+    }
+  ],
+  "coupons": [],
+  "store": {
+    "id": "1103576287",
+    "name": "Stone's Store",
+    "url": "https://www.aliexpress.com/store/1103576287",
+    "sellerId": "2678280160",
+    "rating": null,
+    "positiveRate": "100.0%",
+    "soldLast180Days": null,
+    "country": "China",
+    "openedAt": "2024-03-01 00:05:27",
+    "topRatedSeller": false,
+    "followers": 33948,
+    "feedbackScore": 10
+  },
+  "shipTo": "US",
+  "scrapedAt": "2026-12-22T16:16:15.578Z"
+},
+{
+  "productId": "3256813510366709",
+  "url": "https://www.aliexpress.com/item/3256813510366709.html",
+  "status": "ok",
+  "title": "Upgraded Cordless Heated Shawl Wraps Wearable Heated Blanket Zip Up Cape with USB, 3 Fast Heat Settings Washable Cozy Poncho",
+  "currency": "USD",
+  "price": {
+    "min": 27.39,
+    "max": 35.69
+  },
+  "originalPrice": {
+    "min": 54.76,
+    "max": 71.38
+  },
+  "discountPercent": 50,
+  "isNewShopperPrice": false,
+  "rating": 4.9,
+  "reviewCount": 43,
+  "sold": "This seller: 700+ sales | Total sales: 700+",
+  "soldCount": 700,
+  "wishlistCount": 20,
+  "totalStock": 70,
+  "images": [
+    "https://ae-pic-a1.aliexpress-media.com/kf/S0e8fc85d040c40eaa558b9680499d7ffq.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/Sf5602fa99c2e4138a38b513e13ace44ck.png",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S3017447ee4b04329bc10c5d3a19a240d9.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/Sfa5281428cbf487da1fe80f14302f6e58.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S0ef6c4c4251747f7bd82e861a6717cc2V.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S15584c48ec904cc5b4e12c66849884eff.png"
+  ],
+  "video": null,
+  "categoryId": "40602",
+  "categoryPath": "15/405/40602",
+  "attributes": [
+    {
+      "name": "Craft of Weaving",
+      "value": "Tatting"
+    },
+    {
+      "name": "High-concerned chemical",
+      "value": "None"
+    },
+    {
+      "name": "Set Type",
+      "value": "no"
+    },
+    {
+      "name": "Grade",
+      "value": "Quality"
+    },
+    {
+      "name": "Pattern Type",
+      "value": "Solid"
+    },
+    {
+      "name": "Shape",
+      "value": "Rectangle"
+    },
+    {
+      "name": "Type",
+      "value": "Electric Blanket"
+    },
+    {
+      "name": "Use",
+      "value": "Travel,Home"
+    },
+    {
+      "name": "Style",
+      "value": "plain"
+    },
+    {
+      "name": "Pattern",
+      "value": "Plain Dyed"
+    },
+    {
+      "name": "Feature",
+      "value": "Heated"
+    },
+    {
+      "name": "Material",
+      "value": "Polyester / Cotton"
+    },
+    {
+      "name": "Origin",
+      "value": "Mainland China"
+    },
+    {
+      "name": "CN",
+      "value": "Zhejiang"
+    },
+    {
+      "name": "Season",
+      "value": "Spring/Autumn"
+    }
+  ],
+  "skuProperties": [
+    {
+      "id": 14,
+      "name": "Color",
+      "values": [
+        {
+          "id": 175,
+          "name": "green",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S9f15b76f6c3349c8bd2b946951bdbe21m.jpg",
+          "color": "#007000"
+        },
+        {
+          "id": 10,
+          "name": "Red",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sb9a4cc8de2684a2eb8454104afe101bdC.jpg",
+          "color": "#FF0000"
+        },
+        {
+          "id": 366,
+          "name": "green2",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S4be43c5f383f4c48bde5d49d6e7301d9l.png",
+          "color": "#FFFF00"
+        },
+        {
+          "id": 1052,
+          "name": "WHITE2",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S115119d2b6ef4f9bb14afb6a742f98cc2.jpg",
+          "color": "#FFC0CB"
+        },
+        {
+          "id": 496,
+          "name": "Red2",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S9d8e9048029747a29703c795a50773c35.png",
+          "color": "#6C3365"
+        },
+        {
+          "id": 29,
+          "name": "WHITE",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sd7c5c93bdb2c4cd2822c6ba15f00b220x.jpg",
+          "color": "#FFFFFF"
+        }
+      ]
+    }
+  ],
+  "skus": [
+    {
+      "skuId": "12000061910155179",
+      "attributes": {
+        "Color": "green2"
+      },
+      "price": 35.69,
+      "originalPrice": 71.38,
+      "isNewShopperPrice": false,
+      "stock": 9,
+      "maxBuyCount": 9,
+      "available": true
+    },
+    {
+      "skuId": "12000061910155183",
+      "attributes": {
+        "Color": "Red"
+      },
+      "price": 27.79,
+      "originalPrice": 55.63,
+      "isNewShopperPrice": false,
+      "stock": 12,
+      "maxBuyCount": 12,
+      "available": true
+    },
+    {
+      "skuId": "12000061910155182",
+      "attributes": {
+        "Color": "green"
+      },
+      "price": 28.39,
+      "originalPrice": 56.81,
+      "isNewShopperPrice": false,
+      "stock": 25,
+      "maxBuyCount": 25,
+      "available": true
+    },
+    {
+      "skuId": "12000061910155181",
+      "attributes": {
+        "Color": "Red2"
+      },
+      "price": 34.09,
+      "originalPrice": 68.14,
+      "isNewShopperPrice": false,
+      "stock": 8,
+      "maxBuyCount": 8,
+      "available": true
+    },
+    {
+      "skuId": "12000061910155180",
+      "attributes": {
+        "Color": "WHITE2"
+      },
+      "price": 33.09,
+      "originalPrice": 66.2,
+      "isNewShopperPrice": false,
+      "stock": 13,
+      "maxBuyCount": 13,
+      "available": true
+    },
+    {
+      "skuId": "12000061910155184",
+      "attributes": {
+        "Color": "WHITE"
+      },
+      "price": 27.39,
+      "originalPrice": 54.76,
+      "isNewShopperPrice": false,
+      "stock": 3,
+      "maxBuyCount": 3,
+      "available": true
+    }
+  ],
+  "shipping": [
+    {
+      "method": "AliExpress Selection Standard Shipping",
+      "code": "CAINIAO_FULFILLMENT_STD",
+      "fee": 0,
+      "freeShipping": true,
+      "quotedFee": 1.99,
+      "freeShippingOver": 10,
+      "shipFrom": "China",
+      "shipTo": "US",
+      "deliveryDaysMin": 9,
+      "deliveryDaysMax": 17,
+      "estimatedDelivery": "Dec. 31 – Jan. 08",
+      "estimatedDeliveryFrom": "2026-12-31",
+      "estimatedDeliveryTo": "2027-01-08",
+      "tracking": true,
+      "deliverable": true
+    }
+  ],
+  "shippingAvailable": true,
+  "shippingUnavailableReason": null,
+  "descriptionUrl": "https://pdp.aliexpress-media.com/product/description/pc/v2/en_US/desc.htm?productId=1005013696681461&key=S1ba23347f84745febda2b6d6c2f8187ej.zip&token=ddd85a958b4888ae81de91824992a731&sellerId=2678280160",
+  "documents": [],
+  "coupons": [],
+  "store": {
+    "id": "1103576287",
+    "name": "Stone's Store",
+    "url": "https://www.aliexpress.com/store/1103576287",
+    "sellerId": "2678280160",
+    "rating": null,
+    "positiveRate": "100.0%",
+    "soldLast180Days": null,
+    "country": "China",
+    "openedAt": "2024-03-01 00:05:27",
+    "topRatedSeller": false,
+    "followers": 33948,
+    "feedbackScore": 10
+  },
+  "shipTo": "US",
+  "scrapedAt": "2026-12-22T16:16:28.255Z"
+}]
