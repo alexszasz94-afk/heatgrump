@@ -1,0 +1,44 @@
+{
+ "names": [
+  "A_sotie",
+  "A_sot",
+  "B_cowgirl1",
+  "B_cowgirl2",
+  "B_cowgirl3",
+  "P1_sotie",
+  "P1_sot",
+  "P2_lead",
+  "P2_prietena1",
+  "P2_prietena2",
+  "P3_lead",
+  "P3_sora"
+ ],
+ "refs": [
+  "personaj_02",
+  "personaj_43",
+  "personaj_04",
+  "personaj_26",
+  "personaj_46",
+  "personaj_15",
+  "personaj_43",
+  "personaj_27",
+  "personaj_38",
+  "personaj_03",
+  "personaj_23",
+  "personaj_07"
+ ],
+ "jobs": {
+  "A_sotie": "fd728fb3-8ef1-4a15-b903-98db42edea3f",
+  "A_sot": "9777a603-9cff-4057-9a67-84a32950c489",
+  "B_cowgirl1": "8f19d105-e566-4465-bdcc-c17b31d53593",
+  "B_cowgirl2": "1e76ce8c-460a-4a87-921f-a5c0148e82a1",
+  "B_cowgirl3": "ba682583-899e-4f6c-8329-8c02ed8156f0",
+  "P1_sotie": "4c996bcc-8091-4a05-a986-6c69d7900941",
+  "P1_sot": "10e47e8c-0a71-47fd-a23b-da3dbd4c8e83",
+  "P2_lead": "a547a0ce-afb9-4992-9d7e-de805db5561d",
+  "P2_prietena1": "f4343256-8069-4497-b7de-8b7fd6354194",
+  "P2_prietena2": "3ec8e5e4-8de0-40ac-928e-0658b3347c5e",
+  "P3_lead": "be296b13-d3b1-4b12-98a6-e8930eb801d2",
+  "P3_sora": "646c39b7-6135-41ed-8bba-5ea10b5d8281"
+ }
+}

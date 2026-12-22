@@ -1,0 +1,20 @@
+# Personaje noi (22 dec 2026)
+
+Regula lui Szasz: generăm mereu personaje NOI, asemănătoare ca stil cu cele 50 (afnska/creatori), dar cu alte fețe.
+Rețetă: gpt_image_2, 9:16, quality high, 2k (~7 credite), un personaj din cele 50 ca referință DOAR pentru realism/stil selfie,
+prompt cu vârstă, păr, ochi, haine simple, casă americană luminoasă. ID-ul de job se folosește direct ca referință în video.
+
+| Nume | Folosit în | job/media id |
+|---|---|---|
+| A_sotie | rodeo v5-gift | fd728fb3-8ef1-4a15-b903-98db42edea3f |
+| A_sot | rodeo v5-gift | 9777a603-9cff-4057-9a67-84a32950c489 |
+| B_cowgirl1 | rodeo v6-run | 8f19d105-e566-4465-bdcc-c17b31d53593 |
+| B_cowgirl2 | rodeo v6-run | 1e76ce8c-460a-4a87-921f-a5c0148e82a1 |
+| B_cowgirl3 | rodeo v6-run | ba682583-899e-4f6c-8329-8c02ed8156f0 |
+| P1_sotie | printesa v13-gift-ice | 4c996bcc-8091-4a05-a986-6c69d7900941 |
+| P1_sot | printesa v13-gift-ice | 10e47e8c-0a71-47fd-a23b-da3dbd4c8e83 |
+| P2_lead | printesa v14-run-golden | a547a0ce-afb9-4992-9d7e-de805db5561d |
+| P2_prietena1 | printesa v14-run-golden | f4343256-8069-4497-b7de-8b7fd6354194 |
+| P2_prietena2 | printesa v14-run-golden | 3ec8e5e4-8de0-40ac-928e-0658b3347c5e |
+| P3_lead | printesa v15-sister-lily | be296b13-d3b1-4b12-98a6-e8930eb801d2 |
+| P3_sora | printesa v15-sister-lily | 646c39b7-6135-41ed-8bba-5ea10b5d8281 |
