@@ -1,0 +1,78 @@
+{
+ "names": [
+  "01_silueta_apus",
+  "02_silueta_cascada",
+  "03_recif_imersiv",
+  "04_aurora_silueta"
+ ],
+ "requests": [
+  {
+   "index": 0,
+   "params": {
+    "model": "nano_banana_3",
+    "use_case": "people_lifestyle",
+    "aspect_ratio": "9:16",
+    "resolution": "2k",
+    "thinking_level": "high",
+    "medias": [
+     {
+      "role": "image_references",
+      "value": "4ec69bf6-a9af-49b9-84ad-4cad26aba732"
+     }
+    ],
+    "prompt": "Camera outside the open glass door. An ordinary American man in his 40s, normal untrained body, seen from behind from the waist up only (bare back, frame cut at the waist, tasteful), standing under the rainfall shower, dark silhouette against the projected tropical beach sunset filling the back wall: huge glowing orange-pink sun on the horizon, turquoise waves, palm trees. Water streams around him glow orange and pink. He looks like he is standing on the beach at sunset. Physically correct: because the projector is high on the side wall and aims diagonally, the person's head and shoulders cast a soft dark shadow on the lower-right part of the projected picture, offset to the side; the rest of the picture is untouched. SIZE (critical): the projector is compact, 15 cm tall and 9 cm wide, just a little bigger than a soda can, about the height of two stacked subway tiles (each tile is 7.5 cm tall); it looks small next to the shower head and the shower niche. The projector from the reference image (exactly the same matte black body, gunmetal ring, black rotating head with oval lens, five buttons, black bracket with clear suction cup; never change the design) is stuck high (about 1.9 m) on the LEFT side wall near the shower entrance, its head ROTATED so the lens faces the BACK wall (seen from the side, lens NOT facing the camera). PROJECTOR LIGHT, physically correct: NO solid white spotlight cone, NO flashlight beam. Only very faint, thin, MULTICOLORED light rays visible in the steam right in front of the lens, carrying the same colors as the projected picture, fading within half a meter; the lens shows a small bright colored spot, not a white bulb. The projection covers the ENTIRE BACK WALL edge to edge, floor to ceiling, and is the main light source of the whole shower: its colors bounce onto the side walls, ceiling, glass door, wet floor puddles and every falling water drop, so the entire shower is bathed in the scene's colors. Bathroom lights off, night, light steam. Realistic American bathroom, white subway tile with visible grout through the projected picture, shampoo bottles in the niche, water streaks on the glass. Looks like a real iPhone photo, true-to-life, NOT CGI. No text, no logos. Crisp, tack-sharp, no blur, no grain, vivid semi-warm colors. "
+   }
+  },
+  {
+   "index": 1,
+   "params": {
+    "model": "nano_banana_3",
+    "use_case": "people_lifestyle",
+    "aspect_ratio": "9:16",
+    "resolution": "2k",
+    "thinking_level": "high",
+    "medias": [
+     {
+      "role": "image_references",
+      "value": "4ec69bf6-a9af-49b9-84ad-4cad26aba732"
+     }
+    ],
+    "prompt": "Camera outside the open glass door. An ordinary American woman in her 30s, average body, standing INSIDE the shower (the open glass door is beside the camera, she is past it, inside), seen from behind from the shoulders up only, wet hair, directly under the rainfall shower with water falling on her, the projected Bali jungle waterfall filling the back wall directly in front of her so the real falling shower water merges with the projected waterfall; green and turquoise light on her shoulders and the water. Feels like she is standing in a jungle waterfall. Physically correct: because the projector is high on the side wall and aims diagonally, the person's head and shoulders cast a soft dark shadow on the lower-right part of the projected picture, offset to the side; the rest of the picture is untouched. SIZE (critical): the projector is compact, 15 cm tall and 9 cm wide, just a little bigger than a soda can, about the height of two stacked subway tiles (each tile is 7.5 cm tall); it looks small next to the shower head and the shower niche. The projector from the reference image (exactly the same matte black body, gunmetal ring, black rotating head with oval lens, five buttons, black bracket with clear suction cup; never change the design) is stuck high (about 1.9 m) on the LEFT side wall near the shower entrance, its head ROTATED so the lens faces the BACK wall (seen from the side, lens NOT facing the camera). PROJECTOR LIGHT, physically correct: NO solid white spotlight cone, NO flashlight beam. Only very faint, thin, MULTICOLORED light rays visible in the steam right in front of the lens, carrying the same colors as the projected picture, fading within half a meter; the lens shows a small bright colored spot, not a white bulb. The projection covers the ENTIRE BACK WALL edge to edge, floor to ceiling, and is the main light source of the whole shower: its colors bounce onto the side walls, ceiling, glass door, wet floor puddles and every falling water drop, so the entire shower is bathed in the scene's colors. Bathroom lights off, night, light steam. Realistic American bathroom, white subway tile with visible grout through the projected picture, shampoo bottles in the niche, water streaks on the glass. Looks like a real iPhone photo, true-to-life, NOT CGI. No text, no logos. Crisp, tack-sharp, no blur, no grain, vivid semi-warm colors. "
+   }
+  },
+  {
+   "index": 2,
+   "params": {
+    "model": "nano_banana_3",
+    "use_case": "people_lifestyle",
+    "aspect_ratio": "9:16",
+    "resolution": "2k",
+    "thinking_level": "high",
+    "medias": [
+     {
+      "role": "image_references",
+      "value": "4ec69bf6-a9af-49b9-84ad-4cad26aba732"
+     }
+    ],
+    "prompt": "Camera inside the shower doorway, wide phone lens. No people. The projected underwater coral reef with sun rays, a big sea turtle and schools of tropical fish fills the back wall; the whole shower glows deep turquoise and blue, the puddles on the wet floor reflect rippling turquoise light up onto the ceiling, wet floor reflects the reef. Feels exactly like being underwater. SIZE (critical): the projector is compact, 15 cm tall and 9 cm wide, just a little bigger than a soda can, about the height of two stacked subway tiles (each tile is 7.5 cm tall); it looks small next to the shower head and the shower niche. The projector from the reference image (exactly the same matte black body, gunmetal ring, black rotating head with oval lens, five buttons, black bracket with clear suction cup; never change the design) is stuck high (about 1.9 m) on the LEFT side wall near the shower entrance, its head ROTATED so the lens faces the BACK wall (seen from the side, lens NOT facing the camera). PROJECTOR LIGHT, physically correct: NO solid white spotlight cone, NO flashlight beam. Only very faint, thin, MULTICOLORED light rays visible in the steam right in front of the lens, carrying the same colors as the projected picture, fading within half a meter; the lens shows a small bright colored spot, not a white bulb. The projection covers the ENTIRE BACK WALL edge to edge, floor to ceiling, and is the main light source of the whole shower: its colors bounce onto the side walls, ceiling, glass door, wet floor puddles and every falling water drop, so the entire shower is bathed in the scene's colors. Bathroom lights off, night, light steam. Realistic American bathroom, white subway tile with visible grout through the projected picture, shampoo bottles in the niche, water streaks on the glass. Looks like a real iPhone photo, true-to-life, NOT CGI. No text, no logos. Crisp, tack-sharp, no blur, no grain, vivid semi-warm colors. "
+   }
+  },
+  {
+   "index": 3,
+   "params": {
+    "model": "nano_banana_3",
+    "use_case": "people_lifestyle",
+    "aspect_ratio": "9:16",
+    "resolution": "2k",
+    "thinking_level": "high",
+    "medias": [
+     {
+      "role": "image_references",
+      "value": "4ec69bf6-a9af-49b9-84ad-4cad26aba732"
+     }
+    ],
+    "prompt": "Camera outside the open glass door. An ordinary American woman in her 50s, average body, seen from behind from the shoulders up only, under the shower with eyes closed, in front of the projected green and purple northern lights over a snowy lake filling the back wall; green and violet light glows on the steam, water drops and her wet hair. Physically correct: because the projector is high on the side wall and aims diagonally, the person's head and shoulders cast a soft dark shadow on the lower-right part of the projected picture, offset to the side; the rest of the picture is untouched. SIZE (critical): the projector is compact, 15 cm tall and 9 cm wide, just a little bigger than a soda can, about the height of two stacked subway tiles (each tile is 7.5 cm tall); it looks small next to the shower head and the shower niche. The projector from the reference image (exactly the same matte black body, gunmetal ring, black rotating head with oval lens, five buttons, black bracket with clear suction cup; never change the design) is stuck high (about 1.9 m) on the LEFT side wall near the shower entrance, its head ROTATED so the lens faces the BACK wall (seen from the side, lens NOT facing the camera). PROJECTOR LIGHT, physically correct: NO solid white spotlight cone, NO flashlight beam. Only very faint, thin, MULTICOLORED light rays visible in the steam right in front of the lens, carrying the same colors as the projected picture, fading within half a meter; the lens shows a small bright colored spot, not a white bulb. The projection covers the ENTIRE BACK WALL edge to edge, floor to ceiling, and is the main light source of the whole shower: its colors bounce onto the side walls, ceiling, glass door, wet floor puddles and every falling water drop, so the entire shower is bathed in the scene's colors. Bathroom lights off, night, light steam. Realistic American bathroom, white subway tile with visible grout through the projected picture, shampoo bottles in the niche, water streaks on the glass. Looks like a real iPhone photo, true-to-life, NOT CGI. No text, no logos. Crisp, tack-sharp, no blur, no grain, vivid semi-warm colors. "
+   }
+  }
+ ]
+}

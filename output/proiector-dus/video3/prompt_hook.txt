@@ -1,0 +1,9 @@
+MODEL seedance_2_5 omni_reference 480p 9:16 5 s audio. REFS: MASTER 4ec69bf6, pose 83ffcb74, Bali look 62c3fa76
+Realistic handheld iPhone video at night in a normal American home. The camera is in the dark upstairs hallway, behind a boy of about 8 (ordinary American kid, messy hair, blue dinosaur pajamas, fully clothed).
+0-1.5 s: the boy opens the bathroom door; warm steam rolls out; inside it is dark except for a glowing green-turquoise light.
+1.5-3 s: camera follows over his shoulder: the walk-in shower is running and EMPTY, its back wall shows a projected Bali jungle waterfall exactly like reference image 3, the small black projector from reference image 1 is on the left shower wall with its head turned toward the back wall (lens not visible, pose of reference image 2), the light floods the steamy bathroom.
+3-5 s: the boy turns his head back toward the camera, eyes wide, mouth open in surprise (natural, not cartoonish) and shouts toward downstairs.
+VOICE: the boy says ONLY these words, starting at 3.2 s: "Mom... why is there a JUNGLE in the bathroom?!" — no other words.
+ACTION SOUNDS: door handle click and creak at 0.2 s, shower water hiss, soft tropical song muffled coming from the bathroom speaker.
+FORBIDDEN: nobody in the shower, no nudity, no on-screen text, no captions, no logos, no extra fingers, no morphing, no second projector, projector never projects onto its own wall, no blur, no grain.
+REALISM: shower empty (just turned on, parent getting ready); boy stays at the doorway outside the projection → no shadow on the picture; light only from the projected wall.

@@ -1,0 +1,20 @@
+MODEL: seedance_2_5, omni_reference, 480p (draft), 9:16, 10 s, generate_audio true
+REFS (image_references): 1 = MASTER (4ec69bf6), 2 = pose ref head turned to wall (83ffcb74), 3 = final look reef corner (0e1a203e)
+
+PROMPT:
+Real handheld iPhone video, night, filmed from the open doorway of a normal American walk-in shower with white subway tile, rainfall shower already running, light steam. Bathroom light is OFF, it is dark.
+PRODUCT: exactly the projector from reference image 1 (matte black capsule, gunmetal ring, rotating black head, five buttons, knurled volume ring, black bracket with clear suction cup; never change it), 15 cm tall, a little bigger than a soda can. It is stuck on the LEFT side wall at about 1.9 m in the left foreground, in EXACTLY the pose of reference image 2: head turned AWAY from the camera toward the far right corner, the lens is NOT visible, we see the smooth black back of the head.
+SHOT TIMING:
+0-2 s: dark shower, only faint light from the hallway; water falling; the projector is off. A wet adult hand (normal, five fingers) enters from the left and presses the round power button on the projector's front-side once with the index finger, then leaves the frame.
+2-4 s: a soft click; the projection fades in on the far right corner: one continuous underwater coral reef image spreads across the back wall and the right side wall, folding naturally at the corner, exactly like reference image 3. Turquoise light floods the whole shower, the steam glows turquoise, the falling water drops sparkle blue.
+4-10 s: the camera slowly and steadily walks half a step closer (no zoom). In the projected video a big sea turtle glides slowly across the corner from the back wall to the right wall, small blue and yellow fish swim, sun rays shimmer from above, light ripples gently on the wet floor. The projector does not move. Count: one projector, one turtle.
+LIGHT PHYSICS: no visible beam toward the camera, only a faint turquoise haze in the steam ahead of the projector head; the projected picture sits on the tile with grout lines visible through it; bright and vivid but clearly light on tile, not a TV.
+SOUND: ABSOLUTELY NO MUSIC. Layer 1 action: shower water hissing and splashing the whole time, one soft plastic click at 1.5 s. Layer 2 from the projector speaker after 2 s: soft underwater ambience, gentle bubbles. No voice.
+FORBIDDEN: no on-screen text, no captions, no watermark, no logos, no extra fingers, no morphing, no second projector, no lens facing the camera, no blur, no grain, tack-sharp.
+
+REALISM CHECK (before sending):
+- Lens direction: away from camera toward the corner, consistent with image landing on the far corner. OK.
+- Beam: no flashlight cone. OK. Light source = picture on wall. OK.
+- Hand presses a button that exists (power) and leaves; no shadow problem because hand is near projector body, not in the beam path in front of the lens (lens faces away). OK.
+- Brightness of 2 walls = "wow" level (exaggerated ~40%), accepted by Szasz.
+- Camera moves by walking, no zoom. OK.

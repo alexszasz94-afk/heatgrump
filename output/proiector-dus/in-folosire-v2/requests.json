@@ -1,0 +1,104 @@
+[
+ {
+  "index": 0,
+  "params": {
+   "model": "nano_banana_3",
+   "use_case": "places",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "thinking_level": "high",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "4ec69bf6-a9af-49b9-84ad-4cad26aba732"
+    }
+   ],
+   "prompt": "GEOMETRY (must be physically correct): camera stands in the bathroom outside the open clear glass door, looking straight into the shower at the BACK wall. The projector from the reference image (exactly the same matte black body, gunmetal ring, black rotating head with oval lens, five buttons, warm glow strip underneath, black bracket with clear suction cup; never change the design) is stuck high (about 1.9 m) on the LEFT side wall, close to the camera. Its head is ROTATED so the LENS FACES THE BACK WALL: from the camera we see the head from the side/three-quarter back, the lens is pointing away from the camera toward the back wall, NOT toward the camera. The light beam starts exactly at the lens and travels diagonally through the steam to the back wall, widening like a cone. Projected scene: Ibiza beach at golden-pink sunset, turquoise waves breaking, palm trees leaning in, glowing sun on the horizon. The projection covers the ENTIRE BACK WALL edge to edge and floor to ceiling, immersive and spectacular, bright vivid colors, the light spills over the side walls, ceiling, wet floor and the falling water. Bathroom light off, night, steam in the air, rainfall shower head running.  REALISM: this must look like a real unedited iPhone photo taken by an ordinary American homeowner in their own lived-in bathroom, NOT a CGI render, NOT an ad, NOT a painting. Normal mid-range American bathroom: white subway tile with slightly uneven grout, a chrome shower valve, a niche with half-used shampoo and body wash bottles, a loofah hanging, water drops and streaks on the glass door, a bath mat and towel visible at the bottom edge. The projected image looks like REAL projector light on glossy wet tile: the grout grid clearly visible through the picture, glossy hotspot reflections of the light on the tiles, the image slightly softer than a TV, colors vivid but natural, the darkest parts of the scene are dark grey (not pure black) because it is light on a white wall. Natural phone exposure, true-to-life colors. No people. No text, no logos. Ultra realistic photo, crisp, tack-sharp, no blur, no grain."
+  }
+ },
+ {
+  "index": 1,
+  "params": {
+   "model": "nano_banana_3",
+   "use_case": "places",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "thinking_level": "high",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "4ec69bf6-a9af-49b9-84ad-4cad26aba732"
+    }
+   ],
+   "prompt": "GEOMETRY (must be physically correct): camera stands in the bathroom outside the open clear glass door, looking straight into the shower at the BACK wall. The projector from the reference image (exactly the same matte black body, gunmetal ring, black rotating head with oval lens, five buttons, warm glow strip underneath, black bracket with clear suction cup; never change the design) is stuck high (about 1.9 m) on the LEFT side wall, close to the camera. Its head is ROTATED so the LENS FACES THE BACK WALL: from the camera we see the head from the side/three-quarter back, the lens is pointing away from the camera toward the back wall, NOT toward the camera. The light beam starts exactly at the lens and travels diagonally through the steam to the back wall, widening like a cone. Projected scene: underwater coral reef with sun rays from the surface, a sea turtle and tropical fish in turquoise water; the whole shower glows turquoise like being underwater. The projection covers the ENTIRE BACK WALL edge to edge and floor to ceiling, immersive and spectacular, bright vivid colors, the light spills over the side walls, ceiling, wet floor and the falling water. Bathroom light off, night, steam in the air, rainfall shower head running.  REALISM: this must look like a real unedited iPhone photo taken by an ordinary American homeowner in their own lived-in bathroom, NOT a CGI render, NOT an ad, NOT a painting. Normal mid-range American bathroom: white subway tile with slightly uneven grout, a chrome shower valve, a niche with half-used shampoo and body wash bottles, a loofah hanging, water drops and streaks on the glass door, a bath mat and towel visible at the bottom edge. The projected image looks like REAL projector light on glossy wet tile: the grout grid clearly visible through the picture, glossy hotspot reflections of the light on the tiles, the image slightly softer than a TV, colors vivid but natural, the darkest parts of the scene are dark grey (not pure black) because it is light on a white wall. Natural phone exposure, true-to-life colors. No people. No text, no logos. Ultra realistic photo, crisp, tack-sharp, no blur, no grain."
+  }
+ },
+ {
+  "index": 2,
+  "params": {
+   "model": "nano_banana_3",
+   "use_case": "places",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "thinking_level": "high",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "4ec69bf6-a9af-49b9-84ad-4cad26aba732"
+    }
+   ],
+   "prompt": "GEOMETRY (must be physically correct): camera stands in the bathroom outside the open clear glass door, looking straight into the shower at the BACK wall. The projector from the reference image (exactly the same matte black body, gunmetal ring, black rotating head with oval lens, five buttons, warm glow strip underneath, black bracket with clear suction cup; never change the design) is stuck high (about 1.9 m) on the LEFT side wall, close to the camera. Its head is ROTATED so the LENS FACES THE BACK WALL: from the camera we see the head from the side/three-quarter back, the lens is pointing away from the camera toward the back wall, NOT toward the camera. The light beam starts exactly at the lens and travels diagonally through the steam to the back wall, widening like a cone. Projected scene: Bali jungle waterfall falling into a turquoise pool, lush green jungle, sun rays; the real shower water falls right in front of the projected waterfall. The projection covers the ENTIRE BACK WALL edge to edge and floor to ceiling, immersive and spectacular, bright vivid colors, the light spills over the side walls, ceiling, wet floor and the falling water. Bathroom light off, night, steam in the air, rainfall shower head running.  REALISM: this must look like a real unedited iPhone photo taken by an ordinary American homeowner in their own lived-in bathroom, NOT a CGI render, NOT an ad, NOT a painting. Normal mid-range American bathroom: white subway tile with slightly uneven grout, a chrome shower valve, a niche with half-used shampoo and body wash bottles, a loofah hanging, water drops and streaks on the glass door, a bath mat and towel visible at the bottom edge. The projected image looks like REAL projector light on glossy wet tile: the grout grid clearly visible through the picture, glossy hotspot reflections of the light on the tiles, the image slightly softer than a TV, colors vivid but natural, the darkest parts of the scene are dark grey (not pure black) because it is light on a white wall. Natural phone exposure, true-to-life colors. No people. No text, no logos. Ultra realistic photo, crisp, tack-sharp, no blur, no grain."
+  }
+ },
+ {
+  "index": 3,
+  "params": {
+   "model": "nano_banana_3",
+   "use_case": "places",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "thinking_level": "high",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "4ec69bf6-a9af-49b9-84ad-4cad26aba732"
+    }
+   ],
+   "prompt": "GEOMETRY (must be physically correct): camera stands in the bathroom outside the open clear glass door, looking straight into the shower at the BACK wall. The projector from the reference image (exactly the same matte black body, gunmetal ring, black rotating head with oval lens, five buttons, warm glow strip underneath, black bracket with clear suction cup; never change the design) is stuck high (about 1.9 m) on the LEFT side wall, close to the camera. Its head is ROTATED so the LENS FACES THE BACK WALL: from the camera we see the head from the side/three-quarter back, the lens is pointing away from the camera toward the back wall, NOT toward the camera. The light beam starts exactly at the lens and travels diagonally through the steam to the back wall, widening like a cone. Projected scene: Santorini at sunset, white houses with blue domes on the cliff, Aegean sea, big orange-pink sun. The projection covers the ENTIRE BACK WALL edge to edge and floor to ceiling, immersive and spectacular, bright vivid colors, the light spills over the side walls, ceiling, wet floor and the falling water. Bathroom light off, night, steam in the air, rainfall shower head running.  REALISM: this must look like a real unedited iPhone photo taken by an ordinary American homeowner in their own lived-in bathroom, NOT a CGI render, NOT an ad, NOT a painting. Normal mid-range American bathroom: white subway tile with slightly uneven grout, a chrome shower valve, a niche with half-used shampoo and body wash bottles, a loofah hanging, water drops and streaks on the glass door, a bath mat and towel visible at the bottom edge. The projected image looks like REAL projector light on glossy wet tile: the grout grid clearly visible through the picture, glossy hotspot reflections of the light on the tiles, the image slightly softer than a TV, colors vivid but natural, the darkest parts of the scene are dark grey (not pure black) because it is light on a white wall. Natural phone exposure, true-to-life colors. No people. No text, no logos. Ultra realistic photo, crisp, tack-sharp, no blur, no grain."
+  }
+ },
+ {
+  "index": 4,
+  "params": {
+   "model": "nano_banana_3",
+   "use_case": "places",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "thinking_level": "high",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "4ec69bf6-a9af-49b9-84ad-4cad26aba732"
+    }
+   ],
+   "prompt": "GEOMETRY (must be physically correct): camera stands in the bathroom outside the open clear glass door, looking straight into the shower at the BACK wall. The projector from the reference image (exactly the same matte black body, gunmetal ring, black rotating head with oval lens, five buttons, warm glow strip underneath, black bracket with clear suction cup; never change the design) is stuck high (about 1.9 m) on the LEFT side wall, close to the camera. Its head is ROTATED so the LENS FACES THE BACK WALL: from the camera we see the head from the side/three-quarter back, the lens is pointing away from the camera toward the back wall, NOT toward the camera. The light beam starts exactly at the lens and travels diagonally through the steam to the back wall, widening like a cone. Projected scene: Hawaii beach at night, full moon with a silver path on the ocean, palm silhouettes, tiki torches on the sand. The projection covers the ENTIRE BACK WALL edge to edge and floor to ceiling, immersive and spectacular, bright vivid colors, the light spills over the side walls, ceiling, wet floor and the falling water. Bathroom light off, night, steam in the air, rainfall shower head running.  REALISM: this must look like a real unedited iPhone photo taken by an ordinary American homeowner in their own lived-in bathroom, NOT a CGI render, NOT an ad, NOT a painting. Normal mid-range American bathroom: white subway tile with slightly uneven grout, a chrome shower valve, a niche with half-used shampoo and body wash bottles, a loofah hanging, water drops and streaks on the glass door, a bath mat and towel visible at the bottom edge. The projected image looks like REAL projector light on glossy wet tile: the grout grid clearly visible through the picture, glossy hotspot reflections of the light on the tiles, the image slightly softer than a TV, colors vivid but natural, the darkest parts of the scene are dark grey (not pure black) because it is light on a white wall. Natural phone exposure, true-to-life colors. No people. No text, no logos. Ultra realistic photo, crisp, tack-sharp, no blur, no grain."
+  }
+ },
+ {
+  "index": 5,
+  "params": {
+   "model": "nano_banana_3",
+   "use_case": "places",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "thinking_level": "high",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "4ec69bf6-a9af-49b9-84ad-4cad26aba732"
+    }
+   ],
+   "prompt": "GEOMETRY (must be physically correct): camera stands in the bathroom outside the open clear glass door, looking straight into the shower at the BACK wall. The projector from the reference image (exactly the same matte black body, gunmetal ring, black rotating head with oval lens, five buttons, warm glow strip underneath, black bracket with clear suction cup; never change the design) is stuck high (about 1.9 m) on the LEFT side wall, close to the camera. Its head is ROTATED so the LENS FACES THE BACK WALL: from the camera we see the head from the side/three-quarter back, the lens is pointing away from the camera toward the back wall, NOT toward the camera. The light beam starts exactly at the lens and travels diagonally through the steam to the back wall, widening like a cone. Projected scene: green and purple northern lights dancing over a snowy mountain lake under a starry sky. The projection covers the ENTIRE BACK WALL edge to edge and floor to ceiling, immersive and spectacular, bright vivid colors, the light spills over the side walls, ceiling, wet floor and the falling water. Bathroom light off, night, steam in the air, rainfall shower head running.  REALISM: this must look like a real unedited iPhone photo taken by an ordinary American homeowner in their own lived-in bathroom, NOT a CGI render, NOT an ad, NOT a painting. Normal mid-range American bathroom: white subway tile with slightly uneven grout, a chrome shower valve, a niche with half-used shampoo and body wash bottles, a loofah hanging, water drops and streaks on the glass door, a bath mat and towel visible at the bottom edge. The projected image looks like REAL projector light on glossy wet tile: the grout grid clearly visible through the picture, glossy hotspot reflections of the light on the tiles, the image slightly softer than a TV, colors vivid but natural, the darkest parts of the scene are dark grey (not pure black) because it is light on a white wall. Natural phone exposure, true-to-life colors. No people. No text, no logos. Ultra realistic photo, crisp, tack-sharp, no blur, no grain."
+  }
+ }
+]
