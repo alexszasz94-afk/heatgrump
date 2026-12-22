@@ -65,3 +65,10 @@ Pentru FIECARE video: personaj nou + cameră nouă → B-roll NOU (broll/prompt-
 - v11-dontshow (Ice, personaj_40, Denver) job a445184d-fc44-4078-ad14-7b4c5120b41f — „DON'T show this to a snow princess” — unboxing ASMR perfect.
 - v12-hide (Green Lily, personaj_45, Savannah) job 8c6d3a15-2be0-40b5-bd53-6741df3fe2c9 — „HIDE this from a princess girl”. Minor: coșul are logo Coca-Cola.
 Montaj: Let It Go, drop pe prima tăietură; text sus tot videoul (regula din pachet).
+
+## 22 dec — reparații v13-v15 (Happy Wan)
+Greșeli găsite în prima variantă (păstrată ca raw_v1.mp4 / prompt_v1.txt):
+- Ice: bretele în X pe spate (master-ul are bretele DREPTE), buzunare jos pe coapse, manșete nevizibile, iese pe ușă în papuci și apare în cizme.
+- Golden Rose: imprimeu cu prea mulți trandafiri (master = 5 trandafiri mari + petale), la parcare se schimbă cine e cărat în spate.
+- Green Lily: steag prea vizibil pe șemineu, sora nu râde de salopetă (pare încântată), „alunecarea” pe hol devine așezat pe jos, la final sora ține o a doua pereche fără logică.
+Reparat: prompturi cu detaliile exacte din master („exactly like @Image1”), roluri fixe („STAYS on A's back, never swap”), „never sits/falls”, final cu sora deja îmbrăcată în perechea ei, „NO American flag”.
