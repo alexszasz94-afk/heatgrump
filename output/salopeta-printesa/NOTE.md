@@ -59,3 +59,9 @@ Pentru FIECARE video: personaj nou + cameră nouă → B-roll NOU (broll/prompt-
 - „overalls only pulled up to mid-thighs at 0 s” nu e respectat complet de Wan (pornește aproape de talie).
 - Fermoarele laterale ies pe burtă, nu pe șold → în prompt: „zipper pockets on the SIDES of the hips, near the side seams”.
 - Pozele flat-lay arată puțin „de copil” (picioare scurte, croială lată). În video descriem explicit „women's adult size”.
+
+## 22 dec — 3 videouri cu hook-uri „gen reel-uri virale” (Seedance 480p 15 s, 45 cr fiecare)
+- v10-store (Golden Rose v2, personaj_29, NYC) job 8b1c5728-356b-4285-85b2-ae3bfc61f3e7 — „They opened a store for PRINCESSES”. Bun. Minor: în primul cadru ea are deja o pungă.
+- v11-dontshow (Ice, personaj_40, Denver) job a445184d-fc44-4078-ad14-7b4c5120b41f — „DON'T show this to a snow princess” — unboxing ASMR perfect.
+- v12-hide (Green Lily, personaj_45, Savannah) job 8c6d3a15-2be0-40b5-bd53-6741df3fe2c9 — „HIDE this from a princess girl”. Minor: coșul are logo Coca-Cola.
+Montaj: Let It Go, drop pe prima tăietură; text sus tot videoul (regula din pachet).

@@ -4,3 +4,9 @@ Workspace Higgsfield NOU (22 dec): W1 = media ea59d874-09e8-4d3d-b71a-571b8b6a1d
 Prompt: v1/prompt.txt (rețeta din pachet: hook frig → îmbrăcare până în talie → strânge sherpa → concho + mărgele turcoaz → mâini în buzunare → hrănește caii → pe gard → cafea).
 QA: logica corectă cadru cu cadru (la hook NU are salopeta; o trage de la glezne peste colanți; fără bretele prinse pe cameră). Minor: hanoracul e gri în hook și bleu-gri după (culoare ușor schimbată).
 Montaj: montaj/rodeo_v1_final.mp4 — text „Ranch chores at 6am / but make it cute 😍”, Bublé (buble-beginning) cu drop-ul (35,35 s) pe tăietura de la 2,5 s.
+
+## 22 dec — 3 videouri cu hook-uri „gen reel-uri virale” (Seedance 480p 15 s) + piesa „Choosin' Texas” (Ella Langley) — heatgrump-studio/music/country/choosin-texas.mp3, refrenul „She's from Texas” la 42,78 s
+- v2-store (personaj_21, Fort Worth Stockyards) job 2e4912bd-9a35-4dfb-a761-af1ff8507010 — GREȘEALĂ: în mulțime ea purta deja salopeta → hook refăcut 4 s (job 37c31555-1cfa-41a0-97f7-b30e8f5f4ff1, „NOBODY in the crowd wears overalls”) lipit peste primele 2,5 s.
+- v3-collab (personaj_32, Bozeman) job 1cd7713c-6c93-4f2a-91b3-c3dde7bc2afe — GREȘEALĂ: text inversat pe cutie („STJIAЯƎVO”) → hook refăcut 4 s cu cutia FĂRĂ text (job 2c88853e-2ab9-40fb-842f-0da2f65efe7d).
+- v4-feedstore (personaj_18, Amarillo) job fbc6ddc0-47fd-4664-a691-4f8889fc61ee — „Feed store girlies, RUN!!!” — bun din prima.
+Lecții: textul pe cutii/pungi iese uneori inversat → cutii fără text sau text foarte scurt; la mulțime scrie explicit cine NU poartă produsul.
