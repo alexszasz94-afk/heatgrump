@@ -1,0 +1,4 @@
+# v9 — Golden Rose v2 unboxing — Seedance 2.5 480p 15 s (45 cr) — job 2776250b-ec08-4e7d-aa58-fded3da9a0d3 — personaj_08 (workspace nou 80636255-e8cf-4e08-af58-ba0e6c11f225), Asheville NC
+Logica corectă: ia punga „PRINCESS OVERALLS” de pe preș (nu poartă salopeta) → o rupe → pe canapea scoate salopeta și o ține de bretele → bagă picioarele și o trage până în talie → îmbrăcată: tiara + perle pe clapă → trandafir + charm coroniță → merge în bucătărie → amestecă și toarnă cacao → pe canapea lângă brad cu cana și o carte.
+Lecția de la v6-ice aplicată (fără salopetă pe corp până la cadrul 3, „Count of mailer bags: 1”) → a mers. Minor: steagul din bucătărie e cam vizibil.
+Montaj: montaj/v9_golden_unboxing_final.mp4 — text „The princess overalls / finally came in the mail 😍”, Let It Go cu refrenul la 3 s.
