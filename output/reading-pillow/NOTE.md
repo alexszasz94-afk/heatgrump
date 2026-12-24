@@ -35,3 +35,8 @@
 
 ## Video1-gri – soțul fură perna (happy_wan)
 - 480p (job e94031cb): ✅ doza stă în suport, „It's mine now.” (Whisper). ❌ la 0–3 s TV-ul „vorbește” cuvinte inteligibile → „very faint indistinct TV sound with no intelligible words”. Refăcut 720p: job 0e13eec7.
+- 720p (job 0e13eec7, 30 cr): ✅ steagul pliat în cutie pe comodă, doza în suport, „It's mine now.”. ❌ TV-ul tot „vorbește” la 0–3,4 s → coborât la 0,15 în montaj. ❌ ultimul plan (12,5–15 s): cana dispare și apare un al doilea suport gol pe brațul cu buzunarul → am lipit ultimul plan din varianta 480p (corect). FINAL: `montaj/video1_FINAL.mp4`, text „Bought this for MYSELF... / he had other plans 🙄😂”.
+- Lecție: rândul de text max ~26 caractere la CAP 60, altfel iese din cadru.
+
+## Cheltuieli 24 dec
+master roz 2 + master gri 2 + video1 Wan3 19 + 2× happy_wan 480p 30 + 2× happy_wan 720p 60 ≈ **113 cr**.
