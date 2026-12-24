@@ -18,7 +18,7 @@
 
 ## Decizii Szasz 24 dec (continuare)
 - **Culoarea = GRI** (e în stoc): pluș gri-deschis reiat sus + catifea gri-mediu pe laterale. Master: `product/master-gri.png` (job 921aa6fd). Roz-ul (master-v1) NU se mai folosește.
-- **Video cu HAPPY WAN** (`happy_wan`, 480p, 9:16, audio, image_references = master gri). 15 s = 15 cr. Wan 3.0 Prime nu se mai folosește pentru produsul ăsta.
+- **Video cu HAPPY WAN la 720p** (Szasz, 24 dec; `happy_wan`, 720p, 9:16, audio, image_references = master gri). 15 s = 30 cr (480p = 15 cr). Wan 3.0 Prime nu se mai folosește pentru produsul ăsta.
 - Unghi nou: **durere de spate și gât, femei 45–60** (video2).
 
 ## Video1 (roz, wan3_0_prime, job af589d41) – QA
@@ -28,3 +28,10 @@
 - ❌ Cartea are text inventat pe copertă (de tăiat / acceptat, e mic).
 - ❌ Steagul american nu se vede.
 - Wan 3.0 Prime a stat ~40 min în coadă (Ajunul Crăciunului).
+
+## Video2 – durere gât/spate (happy_wan)
+- 480p (job 81590cdc, 15 cr): ❌ trepiedul cu telefonul vizibil în cadru (am scris „phone on a tripod”) → NU mai scrie „tripod” în plan; scrie „static camera… never visible” + „NO tripod, NO phone, NO camera visible”. ❌ pernele nu alunecau → „Clearly visible: the top two pillows slip sideways and fall flat… back bends into a C-shape”. ❌ fundal încețoșat în prim-planuri → „deep focus, background as sharp as the subject”.
+- 720p (job 50334812, 30 cr): ✅ toate 3 rezolvate, produs identic, cana în suport, cartea în buzunar, steag pe comodă. FINAL: `montaj/video2_FINAL.mp4`, text „My neck after 20 minutes / of reading in bed... 😩” (txt_original CAP 60, cy 0.185), Mariah de la 48,4 s.
+
+## Video1-gri – soțul fură perna (happy_wan)
+- 480p (job e94031cb): ✅ doza stă în suport, „It's mine now.” (Whisper). ❌ la 0–3 s TV-ul „vorbește” cuvinte inteligibile → „very faint indistinct TV sound with no intelligible words”. Refăcut 720p: job 0e13eec7.
