@@ -18,3 +18,8 @@ prompt cu vârstă, păr, ochi, haine simple, casă americană luminoasă. ID-ul
 | P2_prietena2 | printesa v14-run-golden | 3ec8e5e4-8de0-40ac-928e-0658b3347c5e |
 | P3_lead | printesa v15-sister-lily | be296b13-d3b1-4b12-98a6-e8930eb801d2 |
 | P3_sora | printesa v15-sister-lily | 646c39b7-6135-41ed-8bba-5ea10b5d8281 |
+| R7_vanzatoare1 | rodeo R7 | 032fb55b-bfa9-496c-b42a-e97e39dc615b |
+| R7_vanzatoare2 | rodeo R7 | 3f2f39d8-6821-4f53-8dcd-60c12400d766 |
+| R8_mama | rodeo R8 | e731f544-11c8-4e80-8046-d086204482a8 |
+| R9_lead | rodeo R9 | 7a7d5933-e68f-4af1-9e74-445db0d56d9c |
+| R10_lead | rodeo R10 | a199c782-44ba-4ec0-826e-e361805d91eb |
