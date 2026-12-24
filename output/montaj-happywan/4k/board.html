@@ -42,7 +42,7 @@ const GH='https://github.com/alexszasz94-afk/heatgrump/raw/heatgrump-studio/outp
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const sel=D.map(()=>0);
 const m=document.getElementById('m');
-const card=(v,i)=>{const c=v.v[sel[i]];return `<video controls playsinline preload="none" poster="${esc(v.p)}" src="${esc(c.f)}"></video>
+const card=(v,i)=>{const c=v.v[sel[i]];return `<video controls playsinline preload="none" poster="${esc(v.p)}" src="v/${esc(c.f)}"></video>
 <div class="b"><h2>${esc(v.t)}</h2>
 ${v.v.length>1?`<div class="sw">${v.v.map((o,j)=>`<button data-i="${i}" data-j="${j}" aria-pressed="${j===sel[i]}">${esc(o.k)}</button>`).join('')}</div>`:''}
 <p class="mus">Muzică: ${esc(c.m)}</p>
@@ -58,7 +58,7 @@ const msg=document.getElementById('msg'+i),c=v.v[sel[i]];
 if(b.classList.contains('cp')){try{await navigator.clipboard.writeText(v.cap);msg.textContent='Descriere copiată.'}catch(_){msg.textContent='Nu am putut copia; selectează textul de mai sus.'}return}
 if(!dls){msg.textContent='Descărcarea de aici nu merge în acest ecran — folosește butonul GitHub.';return}
 msg.textContent='Pregătesc fișierul…';
-try{const r=await fetch(c.f);const blob=await r.blob();await dls.save({filename:c.f,data:blob});msg.textContent='Salvat.'}
+try{const r=await fetch('v/'+c.f);const blob=await r.blob();await dls.save({filename:c.f,data:blob});msg.textContent='Salvat.'}
 catch(err){msg.textContent=err&&err.code==='declined'?'Anulat.':'Nu a mers; folosește butonul GitHub.'}});
 }
 </script></body></html>
