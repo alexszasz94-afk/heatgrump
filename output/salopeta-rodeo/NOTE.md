@@ -17,3 +17,8 @@ Lecții: textul pe cutii/pungi iese uneori inversat → cutii fără text sau te
 - v9 linedance: refăcut — hook = unboxing POV de sus, cutie crem cu fundă caramel, sticker turcoaz.
 - v10 crying: refăcut — trucul „prăjitură răsturnată” din r4: teanc + tavă de brioșe, „3,2,1 let's see how it turns out”, răstoarnă, ruloul în lentilă, tăietură la ea îmbrăcată.
 - Fără hambar/fân (comentarii: se prinde fânul în sherpa).
+- v9 refăcut (funda se refăcea singură, biletul se muta singur, față tăiată, obiect negru la mașină).
+- v10 refăcut (tava apărea de două ori) — acum o singură tavă aruncată pe canapea.
+- v11 „He said just 5 minutes” și v12 „Ranking my Christmas gifts” = hook-uri noi inventate.
+- v12: modelul a făcut de 2 ori „thumbs up” în loc de „thumbs down” → tăiat 0.6–1.4 s în montaj (raw_cut.mp4).
+- Textul de pe ecran: DOAR textul de la început, pe tot videoul.
