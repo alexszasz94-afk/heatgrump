@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ro"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Board salopete — videouri</title>
+<meta name="claude:search" content="Board cu videourile verticale gata de postat pentru salopetele sherpa rodeo și prințesă. Fiecare card arată videoul mare, textul de pe ecran, descrierea cu buton de copiere și un buton de descărcare MP4. Arată ca o galerie de reels.">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#04140d);--ink:light-dark(#111,#f2f2f2);--card:light-dark(#f4f4f4,#0d2419);--acc:#00a86b;--pink:light-dark(#ffd6e0,#5a2a36)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+header{background:var(--acc);color:#fff;padding:28px 16px 20px}
+header div,main{max-width:1240px;margin:0 auto}
+h1{font-size:clamp(32px,6vw,48px);line-height:1.05;margin:0 0 8px;font-weight:800}
+header p{margin:0;opacity:.95}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+nav button{font:600 16px "Schibsted Grotesk",sans-serif;min-height:44px;padding:0 18px;border-radius:22px;border:2px solid #fff;background:transparent;color:#fff;cursor:pointer}
+nav button[aria-pressed=true]{background:#fff;color:#04140d}
+main{padding:20px 16px 60px;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:22px}
+article{background:var(--card);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+video{width:100%;aspect-ratio:9/16;background:#000;display:block}
+.b{padding:14px 14px 16px;display:flex;flex-direction:column;gap:10px;flex:1}
+h2{font-size:20px;margin:0;line-height:1.2}
+.tag{display:inline-block;font-size:13px;font-weight:600;padding:2px 10px;border-radius:12px;background:var(--pink);margin-left:6px;vertical-align:middle}
+.lbl{font-size:13px;opacity:.7;margin:0}
+.txt{font-weight:600;margin:0}
+.cap{margin:0;font-size:15px}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto}
+.row button,.row a{flex:1 1 140px;min-height:48px;border-radius:12px;border:0;font:700 16px "Schibsted Grotesk",sans-serif;cursor:pointer;display:flex;align-items:center;justify-content:center;text-decoration:none}
+.dl{background:var(--acc);color:#fff}
+.cp{background:var(--ink);color:var(--bg)}
+.gh{background:transparent;color:var(--ink);border:2px solid currentColor!important;flex-basis:100%!important;min-height:44px!important;font-size:14px!important}
+.msg{font-size:14px;min-height:1.2em;margin:0}
+button:focus-visible,a:focus-visible{outline:3px solid #ff5c8a;outline-offset:2px}
+</style></head><body>
+<header><div><h1>Salopete sherpa — videouri gata de postat</h1>
+<p>11 videouri Happy Wan 720p, montate cu text și muzică. Apasă pe video ca să-l vezi, „Descarcă MP4” ca să-l salvezi.</p>
+<nav id="f"><button data-g="all" aria-pressed="true">Toate</button><button data-g="rodeo" aria-pressed="false">Rodeo (8)</button><button data-g="printesa" aria-pressed="false">Prințesă (3)</button></nav></div></header>
+<main id="m"></main>
+<script>
+{
+const D=[{"g": "rodeo", "f": "rodeo_v7_reveal_final.mp4", "p": "poster/rodeo_v7_reveal_final.jpg", "t": "Dezvăluirea din magazin", "txt": "DON'T show this to a COWGIRL lover 👀🤠", "cap": "DON'T show this to a cowgirl lover 👀🤠 Comment \"HOWDY\" and I'll send you the link 💌 #cowgirl #rodeooveralls #westernstyle #sherpa #christmasgift", "s": "aprobat"}, {"g": "rodeo", "f": "rodeo_v8_mom_final.mp4", "p": "poster/rodeo_v8_mom_final.jpg", "t": "Mama, 3-2-1", "txt": "DON'T send this to your mom... 🤠❄️", "cap": "Mom said she's never taking these off 😂🤠 Comment \"MOM\" for the link 💌 #giftsformom #cowgirl #rodeooveralls #sherpaoveralls #christmasgift", "s": "aprobat"}, {"g": "rodeo", "f": "rodeo_v9_linedance_final.mp4", "p": "poster/rodeo_v9_linedance_final.jpg", "t": "Unboxing POV + line dancing", "txt": "Don't show this to a girl who loves line dancing... 🤫🤠", "cap": "Line dancing just got cozier 🤫🤠 Comment \"HOWDY\" if you want the link 💌 #linedancing #cowgirl #rodeooveralls #westernfashion #honkytonk", "s": "reparat"}, {"g": "rodeo", "f": "rodeo_v10_crying_final.mp4", "p": "poster/rodeo_v10_crying_final.jpg", "t": "Trucul cu tava", "txt": "I'm literally crying 😭🤠", "cap": "I'm literally crying 😭🤠 Comment \"HOWDY\" if you want one 💌 #cowgirl #rodeooveralls #sherpaoveralls #cozyseason #christmasgift", "s": "reparat"}, {"g": "rodeo", "f": "rodeo_v11_5min_final.mp4", "p": "poster/rodeo_v11_5min_final.jpg", "t": "Iubitul care așteaptă", "txt": "He said \"just 5 minutes\"... 🙄🤠", "cap": "He said \"just 5 minutes\"... 🙄🤠 Comment \"HOWDY\" and I'll send you the link 💌 #cowgirl #rodeooveralls #couplegoals #westernstyle #sherpa", "s": "nou"}, {"g": "rodeo", "f": "rodeo_v12_ranking_final.mp4", "p": "poster/rodeo_v12_ranking_final.jpg", "t": "Clasamentul cadourilor", "txt": "Ranking my Christmas gifts 🎁🤠", "cap": "Ranking my Christmas gifts 🎁🤠 Comment \"HOWDY\" if you want the winner 💌 #christmasgifts #cowgirl #rodeooveralls #sherpaoveralls #giftideas", "s": "nou"}, {"g": "rodeo", "f": "rodeo_v5_gift_final.mp4", "p": "poster/rodeo_v5_gift_final.jpg", "t": "Cadoul de la cowboy", "txt": "\"The Best Gift For A Cowgirl Doesn't Exis-\" 😍🤠", "cap": "My cowboy said \"open it\" 🤠 Best gift ever. Comment \"HOWDY\" and I'll send you the link 💌 #cowgirl #rodeooveralls #westernstyle #giftideas #christmasgift", "s": ""}, {"g": "rodeo", "f": "rodeo_v6_run_final.mp4", "p": "poster/rodeo_v6_run_final.jpg", "t": "Fuga prin magazin", "txt": "Cowgirls, don't walk... RUN to Walmart 🏃‍♀️🤠", "cap": "We ran. No regrets 🏃‍♀️🤠 Comment \"HOWDY\" if you want one 💌 #cowgirl #rodeooveralls #westernfashion #bestfriends #winteroutfit", "s": ""}, {"g": "printesa", "f": "printesa_v13_gift_ice_final.mp4", "p": "poster/printesa_v13_gift_ice_final.jpg", "t": "Ice — cadoul de la soț", "txt": "\"The Best Gift For A Princess Doesn't Exis-\" 😍👑", "cap": "He said \"open it\" and I turned into a winter princess 👑❄️ Comment \"PRINCESS\" and I'll send you the link 💌 #princess #sherpaoveralls #christmasgift #giftforher #cozyseason", "s": ""}, {"g": "printesa", "f": "printesa_v14_run_golden_final.mp4", "p": "poster/printesa_v14_run_golden_final.jpg", "t": "Golden Rose — fuga", "txt": "Princesses, don't walk... RUN to Walmart 🏃‍♀️👑", "cap": "When your girls find princess overalls, you RUN 🏃‍♀️🌹 Comment \"PRINCESS\" if you want one 👑 #princess #sherpaoveralls #bestfriends #winteroutfit #girlsday", "s": ""}, {"g": "printesa", "f": "printesa_v15_sister_lily_final.mp4", "p": "poster/printesa_v15_sister_lily_final.jpg", "t": "Green Lily — sora", "txt": "My sister: \"You're 30, you can't wear princess overalls\" 🙄", "cap": "She said I'm too old for princess overalls... 5 minutes later 👀 Comment \"SISTER\" and I'll send you the link 💌 #sisters #princess #sherpaoveralls #cozy #christmas", "s": ""}];
+const GH='https://github.com/alexszasz94-afk/heatgrump/raw/heatgrump-studio/output/montaj-happywan/';
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const m=document.getElementById('m');
+m.innerHTML=D.map((v,i)=>`<article data-g="${v.g}"><video controls playsinline preload="none" poster="${esc(v.p)}" src="${esc(v.f)}"></video>
+<div class="b"><h2>${esc(v.t)}${v.s?`<span class="tag">${esc(v.s)}</span>`:''}</h2>
+<p class="lbl">Text pe ecran</p><p class="txt">${esc(v.txt)}</p>
+<p class="lbl">Descriere</p><p class="cap">${esc(v.cap)}</p>
+<div class="row"><button class="dl" data-i="${i}">Descarcă MP4</button><button class="cp" data-i="${i}">Copiază descrierea</button>
+<a class="gh" href="${GH+esc(v.f)}">Descarcă de pe GitHub</a></div><p class="msg" id="msg${i}"></p></div></article>`).join('');
+let dls=null;(async()=>{try{dls=await window.claude?.use?.('downloads')}catch(e){}})();
+m.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.i,v=D[i],msg=document.getElementById('msg'+i);
+if(b.classList.contains('cp')){try{await navigator.clipboard.writeText(v.cap);msg.textContent='Descriere copiată.'}catch(_){msg.textContent='Nu am putut copia; selectează textul de mai sus.'}return}
+if(!dls){msg.textContent='Descărcarea de aici nu merge în acest ecran — folosește butonul GitHub.';return}
+msg.textContent='Pregătesc fișierul…';
+try{const r=await fetch(v.f);const blob=await r.blob();await dls.save({filename:v.f,data:blob});msg.textContent='Salvat.'}
+catch(err){msg.textContent=err&&err.code==='declined'?'Anulat.':'Nu a mers; folosește butonul GitHub.'}});
+document.getElementById('f').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+for(const x of document.querySelectorAll('nav button'))x.setAttribute('aria-pressed',x===b);
+for(const a of m.children)a.style.display=(b.dataset.g==='all'||a.dataset.g===b.dataset.g)?'':'none'});
+}
+</script></body></html>
