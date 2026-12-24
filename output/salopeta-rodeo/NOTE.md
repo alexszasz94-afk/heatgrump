@@ -10,3 +10,10 @@ Montaj: montaj/rodeo_v1_final.mp4 — text „Ranch chores at 6am / but make it 
 - v3-collab (personaj_32, Bozeman) job 1cd7713c-6c93-4f2a-91b3-c3dde7bc2afe — GREȘEALĂ: text inversat pe cutie („STJIAЯƎVO”) → hook refăcut 4 s cu cutia FĂRĂ text (job 2c88853e-2ab9-40fb-842f-0da2f65efe7d).
 - v4-feedstore (personaj_18, Amarillo) job fbc6ddc0-47fd-4664-a691-4f8889fc61ee — „Feed store girlies, RUN!!!” — bun din prima.
 Lecții: textul pe cutii/pungi iese uneori inversat → cutii fără text sau text foarte scurt; la mulțime scrie explicit cine NU poartă produsul.
+
+## 24 dec — v7-v10 (Happy Wan, hook-uri din 6 reel-uri IG)
+- v7 reveal (cearșaf tras de pe teancul de salopete) — aprobat de Szasz.
+- v8 mom: refăcut — zice „Three, two, one... let's see how it turns out!” și lasă salopeta rulată să se desfacă (ca r6). Muzica intră după voce (mont2.sh).
+- v9 linedance: refăcut — hook = unboxing POV de sus, cutie crem cu fundă caramel, sticker turcoaz.
+- v10 crying: refăcut — trucul „prăjitură răsturnată” din r4: teanc + tavă de brioșe, „3,2,1 let's see how it turns out”, răstoarnă, ruloul în lentilă, tăietură la ea îmbrăcată.
+- Fără hambar/fân (comentarii: se prinde fânul în sherpa).
