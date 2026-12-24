@@ -48,3 +48,15 @@ master roz 2 + master gri 2 + video1 Wan3 19 + 2× happy_wan 480p 30 + 2× happy
 - video4 „He said he'd just try it” (hook beca9d64 „Get your own.” ✅ Whisper + showcase fffa1b6c): ✅. Showcase-ul avea vorbe inventate („put it in the fridge”) → sunet original oprit pe showcase. Mariah drop la 5 s.
 - video1/video2 refăcute cu textul nou („Bought this for MYSELF 🙄😂”, „My neck after 20 min of reading 😩”).
 - Cost lot: 4 clipuri = 60 cr. Total zi ≈ 173 cr.
+
+## 24 dec seara — Szasz: „fișa produsului mereu la fel” + problem vs solution (gât/spate, femei mai în vârstă, citit în pat / la birou) + unboxing la mijloc
+- Analiza greșelilor v1–v4: `ANALIZA-greseli-v1-v4.md` (suportul de pahar sărea pe brațul greșit, cana dispărea, apăreau 2 suporturi).
+- FIȘA: `product/fisa-produs.png` (job 0bafb637) = față / latura cu suport (fără buzunar) / latura cu buzunar / spate. Se dă MEREU ca @Image2 lângă master @Image1.
+- Regula fixă: SUPORT = brațul STÂNG al persoanei = DREAPTA cadrului frontal; BUZUNAR = exteriorul brațului DREPT = STÂNGA cadrului; „COUNT OF CUP HOLDER HOLES: 1”; după ce pune cana: „from now on the mug stays in that cup holder in every shot”.
+- Structura problem→solution: HOOK 5 s (problema, text sus) → UNBOXING 4 s (text „Vs.”) → SHOWCASE 10 s (text soluție). `montaj/mont3.sh`. ≈ 38 cr/video.
+- ❌ Unboxing v1 (8bf601c2, b51e4598): 2 suporturi de pahar (unul pe fiecare braț) când e ținută frontal. ❌ Refacerea (e434d8eb, e825872d) cu cutie maro → Szasz: „cutie urată, produsul pare mic”.
+- ✅ De acum unboxing PREMIUM: cutie rigidă mare albă-mat (70×60×45 cm), hârtie de mătase albă, panglică satin gri, fără text; „REAL SIZE: ~60 cm tall, 55 wide, as big as her upper body, both arms to lift, never toy-sized”; LOOK: „clean, aspirational… like a high-end home brand's real customer video”. (4186e9b9, 29bd188f)
+- ✅ Showcase v5 (f5e7a23f) și v6 (285f4183): cana stă în suportul din dreapta cadrului până la final, buzunarul pe stânga — fișa a funcționat.
+- ✅ Unboxing v5 premium (4186e9b9) aprobat la QA. ❌ Unboxing v6 premium (29bd188f): femeia avea păr cărunt creț (în hook/showcase păr brun drept) → refăcut cu cadru din showcase ca @Image3 („exactly the woman in @Image3… NOT grey, NOT curly”) = 2274110f ✅. Lecție: pentru consistență, după primul clip bun, dă cadrul cu fața ca image_reference la clipurile următoare.
+- FINAL: `montaj/video5_FINAL.mp4` („Reading at my desk for 2 hours 😩” → „Vs.” → „My back now 😍”, Bublé), `montaj/video6_FINAL.mp4` („Fell asleep reading again 😩” → „Vs.” → „My neck now 😍”, Mariah). 19 s fiecare.
+- Cost lot v5+v6: 6 clipuri 76 + refaceri unboxing 4×8 = 32 + fișă 2 ≈ 110 cr. Total zi ≈ 283 cr.
