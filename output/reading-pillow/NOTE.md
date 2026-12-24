@@ -40,3 +40,11 @@
 
 ## Cheltuieli 24 dec
 master roz 2 + master gri 2 + video1 Wan3 19 + 2× happy_wan 480p 30 + 2× happy_wan 720p 60 ≈ **113 cr**.
+
+## 24 dec — Szasz: „hook clar + showcase clar, text mai mic, ca la salopetă”
+- STRUCTURA nouă: 2 clipuri Happy Wan 720p separate = HOOK 5 s (2 părți, tăietură la 2,2 s, WTF) + SHOWCASE 10 s (pune perna → se așază → mângâie brațul → cana în suport → obiect în buzunar → reacție). 30 cr/video. Aceleași blocuri PEOPLE/PLACE cuvânt cu cuvânt în ambele prompturi.
+- TEXT ca la salopetă (rodeo v12, `montaj-happywan/r12a.png`): `txt_original.py 1080 1920 out.png 0.1063 33 700 "un singur rând" "emoji"` — un rând, mic, sus; DOAR la început, pe tot videoul. Montaj: `montaj/mont.sh`.
+- video3 „turnul de perne” (hook 0811b31f + showcase 752ca145): ✅ turnul de 6 perne se dărâmă, cartea pe față = WTF bun; showcase complet. Text „Reading in bed after 50 be like 😩😂”, Bublé drop pe tăietura de la 5 s.
+- video4 „He said he'd just try it” (hook beca9d64 „Get your own.” ✅ Whisper + showcase fffa1b6c): ✅. Showcase-ul avea vorbe inventate („put it in the fridge”) → sunet original oprit pe showcase. Mariah drop la 5 s.
+- video1/video2 refăcute cu textul nou („Bought this for MYSELF 🙄😂”, „My neck after 20 min of reading 😩”).
+- Cost lot: 4 clipuri = 60 cr. Total zi ≈ 173 cr.
