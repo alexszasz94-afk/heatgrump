@@ -22,3 +22,9 @@ Lecții: textul pe cutii/pungi iese uneori inversat → cutii fără text sau te
 - v11 „He said just 5 minutes” și v12 „Ranking my Christmas gifts” = hook-uri noi inventate.
 - v12: modelul a făcut de 2 ori „thumbs up” în loc de „thumbs down” → tăiat 0.6–1.4 s în montaj (raw_cut.mp4).
 - Textul de pe ecran: DOAR textul de la început, pe tot videoul.
+
+## 24 dec — 4K + Crăciun
+- Toate videourile de azi (v7–v15) au upscale Topaz 2160p (din video-ul brut 720p), apoi text + muzică la 4K: output/montaj-happywan/4k/*_4k.mp4.
+- Variante Crăciun (*_4k_craciun.mp4): v8 mom = Last Christmas (versul pe tăietură), v10 crying = Mariah (drop „You”), v12 ranking = Bublé, v13 office = Last Christmas, v15 grandma = Mariah.
+- Board: doar videourile de azi; copii 4K la 7.5 Mbps (limita board 256 MB); originalele 4K la calitate maximă rămân pe GitHub.
+- Hook-uri noi: v13 „only cowgirl at the office Christmas party”, v14 „heating bill”, v15 „grandma asked for ONE thing”.

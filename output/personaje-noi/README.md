@@ -26,3 +26,7 @@ prompt cu vârstă, păr, ochi, haine simple, casă americană luminoasă. ID-ul
 | R11_ea | rodeo R11 | 5a178bd8-2e89-4053-a090-e1f45639cb31 |
 | R11_iubit | rodeo R11 | cf6f12d1-7fa5-4b53-abc2-f2a97544d630 |
 | R12_lead | rodeo R12 | 043839c1-6663-47fe-aa5c-829305682bf5 |
+| R13_office | rodeo R13 | 52d57a4a-3a60-4d67-a2b4-9a811a4aa467 |
+| R14_heating | rodeo R14 | b75c8dcf-be21-44e1-b4af-4ab6f3c8d8e6 |
+| R15_bunica | rodeo R15 | c70e5db3-d218-4c21-918c-67af397c39c0 |
+| R15_nepoata | rodeo R15 | 13321bb6-7074-4e16-af9c-b2755df63bea |
