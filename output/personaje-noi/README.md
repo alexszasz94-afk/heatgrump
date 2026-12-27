@@ -30,3 +30,9 @@ prompt cu vârstă, păr, ochi, haine simple, casă americană luminoasă. ID-ul
 | R14_heating | rodeo R14 | b75c8dcf-be21-44e1-b4af-4ab6f3c8d8e6 |
 | R15_bunica | rodeo R15 | c70e5db3-d218-4c21-918c-67af397c39c0 |
 | R15_nepoata | rodeo R15 | 13321bb6-7074-4e16-af9c-b2755df63bea |
+| R16_ea | rodeo R16 | 16e7cf00-cf25-4a45-ba33-800b18ecf038 |
+| R16_iubit | rodeo R16 | a2268ac0-80c0-4f8f-afb8-1ec2a0439c30 |
+| R17_day1 | rodeo R17 | c70e8ba6-d497-446c-aae9-5c7581e2804d |
+| R18_toocold | rodeo R18 | 58e0339b-61b8-4732-a95c-576ec410146d |
+| R19_fiica | rodeo R19 | a70f019c-e753-43a5-9bd7-dd7b0eeffc4d |
+| R19_mama | rodeo R19 | f6e43da4-c3bc-42f4-a613-ddc5ffdccc68 |
