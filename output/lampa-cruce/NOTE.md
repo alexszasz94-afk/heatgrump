@@ -17,6 +17,10 @@
 - Hook WTF: bunica iese noaptea pe hol, vede umbra cu brațele deschise pe perete, „Lord have mercy...”, nepotul: „Grandma... it's a night light.” — „Hush.”
 - Referințe: master (@Image1) + ref-perete-aprins (@Image2, doar pentru efect).
 
+## Video2 — hook WOW + showcase (cerut de Szasz 27 dec)
+- Hook 5 s (job 8ec92552, 6,25 cr) + showcase 12 s (job a2fee762, 15 cr), referințe master + ref-perete-aprins.
+- Final: `video2/montaj/FINAL-video2-bubletemp.mp4` (muzică temporară Bublé). Muzica recomandată: „Hallelujah” / „O Holy Night” (Szasz trebuie să dea mp3-ul).
+
 ## Ce merge / ce nu merge
 | Data | ✅/❌ | Ce a fost | Motiv | Formulare |
 |---|---|---|---|---|
@@ -26,6 +30,13 @@
 | 27 dec | ❌ | video1 prim-plan: crucea iese aurie-metalică (copiată din @Image2), nu neagră mat | nu e master-ul | de scris: „matte black cross, only its edges catch the light, never gold, never metallic” |
 | 27 dec | ❌ | video1 ultimul plan: crucea mutată pe peretele lateral lângă bunică | continuitate | de scris: „the cross stays on the END wall behind her, far away” |
 
+| 27 dec | ✅ | hook: degetul atinge pucul → tăietură → plan larg cu umbra uriașă, ea duce mâna la gură | WOW din produs | video2/hook.txt (2 părți, tăietură la 2,2 s) |
+| 27 dec | ✅ | „It stays matte black at all times… Never gold, never metallic” | crucea a rămas neagră stinsă; aprinsă apare argintie (ca în pozele reale) | blocul THE PRODUCT din video2 |
+| 27 dec | ❌ | showcase plan fetiță: umbra pe perete fără cruce | efect fără sursă | de scris „the black cross itself is clearly visible on the wall in the centre of the silhouette in EVERY shot” |
+| 27 dec | ✅ | plan cuplu pe canapea sub umbră, brad + steag în cutie | frumos, real | video2/showcase.txt plan 3 |
+
 ## Costuri
 - master: 4 cr
 - video1: 15 cr
+- video2: 21,25 cr
+- TOTAL: 40,25 cr

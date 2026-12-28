@@ -1,0 +1,71 @@
+# Captions (EN) — cuvânt de comentariu: GLIDE
+
+## Video 1 — „my back is done” vs Me
+Cleaning on your knees or cleaning like this? Be honest 👇 Comment "GLIDE" if you want one 🤍
+#cleaningtok #cleaninghacks #backpain #baseboards #cleanwithme #momhacks #over40 #homehacks
+— Split B: Your mom NEEDS this and you know it 😂 Tag her 👇 Comment "GLIDE" for the link
+
+## Video 2 — găsit în magazin („wait… what?!”)
+Would you have walked past it or stopped too? 👀👇 Comment "GLIDE" if you want one 🤍
+#founditonline #cleaningfinds #cleaningtok #homefinds #baseboards #backpain #musthave
+— Split B: The aisle you never check has the best stuff 😮‍💨 Comment "GLIDE" for the link
+
+## Video 3 — mama + copilul
+Moms, how many times a day are YOU on the floor? 😩👇 Comment "GLIDE" if you want one 🤍
+#momlife #toddlermom #momhacks #cleaningtok #cleaninghacks #momsofinstagram #backpain
+— Split B: Bought it for cleaning, the toddler has other plans 😂 Comment "GLIDE" for the link
+
+## Video 4 — bunicul în garaj
+Who's the grandpa in YOUR family that needs this? Tag him 👇 Comment "GLIDE" if you want one 🤍
+#grandpa #garagelife #carcare #kneepain #backpain #giftfordad #homehacks
+— Split B: His knees said no, this said yes 😂 Comment "GLIDE" for the link
+
+## Video 5 — POV toate plintele în 5 minute
+When did you LAST clean your baseboards? Wrong answers only 👇 Comment "GLIDE" if you want one 🤍
+#baseboards #cleaningtok #satisfyingclean #cleaningmotivation #resetday #newyearreset #cleanwithme
+— Split B: New year, clean baseboards, zero back pain 🧼 Comment "GLIDE" for the link
+
+## Video 6 — reveal în magazin (angajații trag pânza)
+Be honest, would you run to grab one? 🏃‍♀️👇 Comment "GLIDE" if you want one 🤍
+#cleaningtok #cleaninghacks #homefinds #backpain #kneepain #satisfying #musthave
+— Split B: 3… 2… 1… and my back said THANK YOU 😮‍💨 Comment "GLIDE" for the link
+
+## Video 7 — The Problem / Vs… / Solution
+Which one are YOU right now? Problem or solution? 👇 Comment "GLIDE" if you want one 🤍
+#cleaningtok #kneepain #backpain #cleaninghacks #momhacks #homehacks #over40
+— Split B: My knees after cleaning day vs. now 😮‍💨 Comment "GLIDE" for the link
+
+## Video 8 — „Cleaning is killing my back” vs Me
+Tag the person who complains about their back every cleaning day 😂👇 Comment "GLIDE" if you want one 🤍
+#cleaningtok #backpain #dadjokes #cleaninghacks #homehacks #baseboards #cleanwithme
+— Split B: Dad's on his knees, I'm on wheels 😂 Comment "GLIDE" for the link
+
+## Video 9 — „my back is done” vs Me (copie 3)
+Who's still cleaning on their knees? Be honest 😅👇 Comment "GLIDE" if you want one 💚
+#cleaningtok #backpain #cleaninghacks #baseboards #cleanwithme #homehacks #over40
+— Split B: My mom watching me clean like this 😂 Tag her 👇 Comment "GLIDE" for the link
+
+## Video 10 — The Problem / Vs… / Solution (copie 2)
+Problem or solution, which one is your Saturday? 👇 Comment "GLIDE" if you want one 💚
+#cleaningtok #kneepain #backpain #cleaninghacks #laundryroom #homehacks #momhacks
+— Split B: Cleaning day hits different now 😮‍💨 Comment "GLIDE" for the link
+
+## Video 11 — bunica în grădină
+Tag the grandma who will NOT stop gardening 🌺👇 Comment "GLIDE" if you want one 💚
+#gardening #grandma #gardentok #kneepain #giftformom #giftforgrandma #flowergarden
+— Split B: Her knees finally said thank you 😂🌺 Comment "GLIDE" for the link
+
+## Video 12 — soțul a furat scaunul
+Does your husband steal your stuff too or just mine? 🙄👇 Comment "GLIDE" if you want one 💚
+#husbandwife #marriedlife #cleaningtok #funnycouple #homehacks #backpain #relatable
+— Split B: Bought it for the baseboards, lost it to the PlayStation 😂 Comment "GLIDE" for the link
+
+## Video 13 — cadou pentru mama
+Would YOUR mom laugh or love it? 😂👇 Comment "GLIDE" if you want one 💚
+#giftformom #momgift #giftideas #cleaningtok #momsofinstagram #backpain #mothersday
+— Split B: Weirdest gift I ever gave, best reaction ever 🥹 Comment "GLIDE" for the link
+
+## Video 14 — baia fără dureri de spate
+What's the WORST chore for your back? Wrong answers only 👇 Comment "GLIDE" if you want one 💚
+#bathroomcleaning #cleaningtok #cleaninghacks #backpain #over50 #cleanwithme #homehacks
+— Split B: Bathroom day used to wreck my back 😩 not anymore Comment "GLIDE" for the link
