@@ -28,3 +28,8 @@ Lecții: textul pe cutii/pungi iese uneori inversat → cutii fără text sau te
 - Variante Crăciun (*_4k_craciun.mp4): v8 mom = Last Christmas (versul pe tăietură), v10 crying = Mariah (drop „You”), v12 ranking = Bublé, v13 office = Last Christmas, v15 grandma = Mariah.
 - Board: doar videourile de azi; copii 4K la 7.5 Mbps (limita board 256 MB); originalele 4K la calitate maximă rămân pe GitHub.
 - Hook-uri noi: v13 „only cowgirl at the office Christmas party”, v14 „heating bill”, v15 „grandma asked for ONE thing”.
+
+## 27 dec — lot nou (v16–v19), 4K, board „Rodeo — lot 27 dec”
+- v16 „He said I look like a cow” (iubit), v17 „Day 1 of wearing these until spring”, v18 „Me telling everyone it's too cold to go outside”, v19 „When mom and I bought the same thing” (mamă + fiică, 2 perechi).
+- Toate verificate cadru cu cadru, Topaz 2160p, text unic, Choosin' Texas, descrieri cu Shop 👉 www.heatsnug.com primul.
+- Finale: output/montaj-happywan/lot-27dec/*_4k.mp4.

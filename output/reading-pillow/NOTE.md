@@ -60,3 +60,7 @@ master roz 2 + master gri 2 + video1 Wan3 19 + 2× happy_wan 480p 30 + 2× happy
 - ✅ Unboxing v5 premium (4186e9b9) aprobat la QA. ❌ Unboxing v6 premium (29bd188f): femeia avea păr cărunt creț (în hook/showcase păr brun drept) → refăcut cu cadru din showcase ca @Image3 („exactly the woman in @Image3… NOT grey, NOT curly”) = 2274110f ✅. Lecție: pentru consistență, după primul clip bun, dă cadrul cu fața ca image_reference la clipurile următoare.
 - FINAL: `montaj/video5_FINAL.mp4` („Reading at my desk for 2 hours 😩” → „Vs.” → „My back now 😍”, Bublé), `montaj/video6_FINAL.mp4` („Fell asleep reading again 😩” → „Vs.” → „My neck now 😍”, Mariah). 19 s fiecare.
 - Cost lot v5+v6: 6 clipuri 76 + refaceri unboxing 4×8 = 32 + fișă 2 ≈ 110 cr. Total zi ≈ 283 cr.
+
+## 27 dec — 4K + board
+- Upscale Topaz 2160p (9:16) pe video4/5/6 FINAL: joburi 35103ef9, 0e11a5c0, 027cd0f3 → `4k/video{4,5,6}_4K.mp4` (2160×3840, cu sunet). Linkuri în `4k/links.json`.
+- Board: artifact „Reading pillow reels board” https://claude.ai/artifact/FuEvisobqK7bAGT7CHHwum (sursa `board/index.html`): cadre, download 4K + 1080p, text, muzică, caption A/B cu Copy.
