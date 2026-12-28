@@ -24,3 +24,18 @@ Who's the grandpa in YOUR family that needs this? Tag him 👇 Comment "GLIDE" i
 When did you LAST clean your baseboards? Wrong answers only 👇 Comment "GLIDE" if you want one 🤍
 #baseboards #cleaningtok #satisfyingclean #cleaningmotivation #resetday #newyearreset #cleanwithme
 — Split B: New year, clean baseboards, zero back pain 🧼 Comment "GLIDE" for the link
+
+## Video 6 — reveal în magazin (angajații trag pânza)
+Be honest, would you run to grab one? 🏃‍♀️👇 Comment "GLIDE" if you want one 🤍
+#cleaningtok #cleaninghacks #homefinds #backpain #kneepain #satisfying #musthave
+— Split B: 3… 2… 1… and my back said THANK YOU 😮‍💨 Comment "GLIDE" for the link
+
+## Video 7 — The Problem / Vs… / Solution
+Which one are YOU right now? Problem or solution? 👇 Comment "GLIDE" if you want one 🤍
+#cleaningtok #kneepain #backpain #cleaninghacks #momhacks #homehacks #over40
+— Split B: My knees after cleaning day vs. now 😮‍💨 Comment "GLIDE" for the link
+
+## Video 8 — „Cleaning is killing my back” vs Me
+Tag the person who complains about their back every cleaning day 😂👇 Comment "GLIDE" if you want one 🤍
+#cleaningtok #backpain #dadjokes #cleaninghacks #homehacks #baseboards #cleanwithme
+— Split B: Dad's on his knees, I'm on wheels 😂 Comment "GLIDE" for the link
