@@ -1,0 +1,29 @@
+# Scaun jos pe roți (brand: glidey) — NOTE (ce merge / ce nu merge)
+
+## Status 28 dec 2026
+- Reel referință: `original/reel.mp4` + `original/ANALIZA.md` (prima încercare yt-dlp: 429; a mers la a 3-a).
+- Sursa + preț: `SURSA.md` (AliExpress ~$9,79, livrare neverificată; vânzare propusă $49,95, livrare gratuită).
+- Brand: **glidey**, pagini @glidey.home / „Glidey Home”, logo în `brand/`, texte în `brand/BRAND.md`. Cuvânt de comentariu: GLIDE.
+- Master v1 (job b2785f2a) + fișă (job 0da25268): scaun rotund cu spătar JOS, bază în X, 4 roți gri.
+- ⚠️ Produsul REAL din reel e altul: scaun-coajă cu spătar ÎNALT, 4 picioare curbate în arc, roți negre cu dungă albă. Master v2 de generat (`product/master-v2-prompt.txt`) — Szasz alege ce model comandă, iar videourile se fac cu masterul modelului comandat.
+- ⛔ Higgsfield: „daily generation limit for your grace period” după 2 videouri + 3 imagini (credite: 7.076, plan Ultra în perioadă de grație = probabil plată restantă). Videourile 1, 4, 5 și master v2 NU s-au putut porni; prompturile sunt gata în `videoN/prompt.txt`.
+
+## Video 2 — magazin big-box „wait… what?!” (happy_wan 720p 15 s, job 33d6927a) ✅
+- ✅ Magazin american curat, coșuri roșii, FĂRĂ nume/logo; cutiile au doar poza scaunului + cercul verde, fără text lizibil.
+- ✅ Scaunul identic cu master-ul; acasă: șterge plinta, steag pliat în cutie pe raft.
+- ❌ minor: coșul se schimbă din roșu în coș de sârmă gri la 6–8 s; pe cutie scaunul apare fără spătar.
+- FINAL: `montaj/video2_FINAL.mp4` — „Found this in the cleaning aisle... 👀” → „Now I clean sitting down 😮‍💨🧼” → „Comment "GLIDE" if you want one! 🤍”. Muzică: anotr-talk-to-you de la 40 s.
+
+## Video 3 — mama + copil sub masă (happy_wan 720p 15 s, job df9cb12b) ✅
+- ✅ Hook bun: se lovește la cap de masă, copilul aruncă cereale și râde. Scaunul identic cu master-ul în toate planurile, 4 roți.
+- ❌ minor: reacția de la 1–3 s e prea „plâns” (exagerată) — rămâne, e amuzantă.
+- FINAL: `montaj/video3_FINAL.mp4` — „Cleaning under the table with a toddler 😩” → „Mom hack I wish I knew sooner 🧼” → CTA.
+
+## Ce merge
+- Blocul PRODUS cu „Count of wheels: 4” + „REAL SIZE: seat at mid-shin height” → scaunul a ieșit corect și jos în ambele.
+- Un singur clip de 15 s cu planuri pe secunde, la Happy Wan 720p, ține aceeași persoană în toate planurile.
+## Ce nu merge
+- Muzica de Crăciun nu mai are sens după 25 dec → am folosit anotr-talk-to-you (veselă).
+
+## Cost
+- master 2 + fișă 2 + logo 2 + 2 × happy_wan 720p 15 s (~30 cr) ≈ **66 cr** (de verificat în `transactions`).
