@@ -32,6 +32,14 @@
 - ✅ REPARAT: când stă jos, ține doar mânerul scaunului, iar tubul e gol, fără pânză. Nu mai există un al doilea baston. Pânza iese de sub mâner și se întinde ca șezut (exact ca produsul real).
 - Ce s-a schimbat: (1) referință DOAR master-ul deschis (0cf73cec), FĂRĂ fișa de unghiuri; (2) blocul nou `product/BLOC-PRODUS-v2.txt`: „ONE SINGLE OBJECT THAT TRANSFORMS… After this the cane NO LONGER EXISTS as a cane: it has become the stool… His hands hold ONLY that T-handle. NO second cane”.
 - Pe board, video 5 e primul (îl înlocuiește pe video 1).
+- ❌ Szasz (28 dec): „în ultimele secvențe tot se vede greșit și s-a văzut nerealist, nu cum avem noi de obicei”. QA mărit: (1) la 9–15 s tubul cu mânerul iese DREPT prin MIJLOCUL șezutului, ca un stâlp central (4 tuburi) — fraza „the long tube rises from the front corner of the seat between his knees” l-a pus în centru; (2) planul de jos dintre picioare nu l-ar filma nimeni; (3) Wan 3.0 Prime 480p arată moale și „lustruit” față de Glidey (Happy Wan 720p, aspect real de iPhone).
+
+## Video 6 — retest: Happy Wan 720p 15 s (ca Glidey), geometrie scrisă exact (job 306f2c69, ~30 cr)
+- Tubul lung = unul din cele 3 picioare, DIAGONAL, pe lângă un colț, „NOTHING passes through the middle of the seat, NO vertical center pole”; plan lateral la înălțimea șoldului în loc de cel dintre picioare; realism „real iPhone footage, handheld, real skin with pores…”.
+
+- ✅ REZULTAT video 6: aspect real de iPhone (ca Glidey); geometria corectă: în profil se văd 3 picioare în X la inel, iar tubul lung urcă oblic de la colțul din față la mânerul din fața genunchiului; fără stâlp central și fără al doilea baston. Whisper ✅ „Wait, where'd you get that?” (7,2 s) / „My granddaughter.” (13,5 s). ❌ minor: pe coșul roșu e un scris mic inventat, neclar.
+- Concluzie: pentru produsul ăsta folosim **Happy Wan 720p** (~30 cr / 15 s) + doar master-ul ca referință + blocul de geometrie din `video6/prompt.txt` (copiat în `product/BLOC-PRODUS-v3.txt`).
+- Board: video 6 e primul; videourile 1 și 5 sunt scoase.
 
 ## Ce merge
 - Poza Mutual ca referință pentru master → produsul a ieșit identic din prima (3 picioare, inel, șezut triunghiular, mâner T).
