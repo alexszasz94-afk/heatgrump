@@ -36,3 +36,7 @@ prompt cu vârstă, păr, ochi, haine simple, casă americană luminoasă. ID-ul
 | R18_toocold | rodeo R18 | 58e0339b-61b8-4732-a95c-576ec410146d |
 | R19_fiica | rodeo R19 | a70f019c-e753-43a5-9bd7-dd7b0eeffc4d |
 | R19_mama | rodeo R19 | f6e43da4-c3bc-42f4-a613-ddc5ffdccc68 |
+| R20_vanzA | rodeo R20 | 7c1d05b8-a690-4733-ae64-cc25d626b731 |
+| R20_vanzB | rodeo R20 | d0bb4ecc-3a58-4d50-a6f3-4ae0e6c2a5ce |
+| R21_cowgirl | rodeo R21 | 7eda2f57-8e4d-4a2a-995a-388ea4eec1d4 |
+| R22_vanz | rodeo R22 | 35f01086-e2c1-4855-a003-deb21120bb89 |
