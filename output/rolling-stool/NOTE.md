@@ -19,6 +19,16 @@
 - ❌ minor: reacția de la 1–3 s e prea „plâns” (exagerată) — rămâne, e amuzantă.
 - FINAL: `montaj/video3_FINAL.mp4` — „Cleaning under the table with a toddler 😩” → „Mom hack I wish I knew sooner 🧼” → CTA.
 
+## Lot 2 (după trecerea pe Plus, 28 dec) — toate happy_wan 720p 15 s, ~30 cr
+- Video 1 „my back is done” vs Me (b2dc9810) ✅ Whisper „Ah...” + sunete; scaunul corect.
+- Video 4 bunicul în garaj (3bba0337) ✅ „Where was this 30 years ago?” exact; ❌ minor: spătarul pare puțin mai înalt decât la master în 2 planuri.
+- Video 5 POV plinte (28d7a0cf) ✅ linia de praf dispare, steag.
+- Video 6 reveal cu angajați + pânză roșie (846681bb) ✅ „Three, two, one. Woo!”; tricouri roșii fără ecuson/logo.
+- Video 7 după reel-ul 2 „Problem / Vs / Solution” (623f4f73) ✅ aceeași femeie în toate planurile.
+- Video 8 a doua copie a reel-ului 1, cu bărbat 60 vs fată 30 (d1324c71) ✅ „Oh, my back.”
+- Kit pagini: `brand/poza-profil.png` (760×760), `brand/coperta-facebook.png` (1640×624), About/Intro/categorie în BRAND.md și pe board.
+- Plan Higgsfield: Ultra → Plus ($49); top-up-ul s-a păstrat (8.010 cr după schimbare).
+
 ## Ce merge
 - Blocul PRODUS cu „Count of wheels: 4” + „REAL SIZE: seat at mid-shin height” → scaunul a ieșit corect și jos în ambele.
 - Un singur clip de 15 s cu planuri pe secunde, la Happy Wan 720p, ține aceeași persoană în toate planurile.
@@ -26,5 +36,5 @@
 - Muzica de Crăciun nu mai are sens după 25 dec → am folosit anotr-talk-to-you (veselă).
 
 ## Cost
-- master 2 + fișă 2 + logo 2 + 2 × happy_wan 720p 15 s (~30 cr) ≈ **66 cr** (de verificat în `transactions`).
+- master 2 + fișă 2 + logo 2 + 2 × happy_wan 720p 15 s (~30 cr) = **66 cr** (verificat). Lot 2: 6 × 30 = 180 cr. **Total produs: ~246 cr.**
 - Board: https://claude.ai/artifact/MQoAbfN4aPALn7xDKYvGHn (sursă board/index.html). Whisper video2: „Wait, what?!” ✅ + un „Thank you!” inventat la 5,5–9,5 s (acoperit de muzică).
