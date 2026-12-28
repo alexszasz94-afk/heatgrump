@@ -56,3 +56,15 @@
 - Video 13 cadou pentru mama, „Okay, I love it.” ✅ (Whisper nu prinde „a... chair?”), job 26350f44 ✅
 - Video 14 baia (cadă, toaletă, dulap), job 4ef4e164 ✅
 - Cost lot 4: 90 cr. Total produs ≈ 426 cr.
+
+## Lot 5 (28 dec) — 3 videouri, board separat (board/board4.html)
+- Video 15: tatăl vopsește plintele (f2d3d5e5) ✅; ❌ minor: în unele planuri scaunul pare puțin mai înalt.
+- Video 16: periatul câinelui golden retriever (019181ed) ✅. Foarte bun, câinele adulmecă roțile.
+- Video 17: copie 3 după „Problem / Vs / Solution”, doamnă de 64 de ani la frigider și cuptor (f79eb7cf) ✅
+- Cost lot 5: 90 cr. Total produs ≈ 516 cr.
+
+## Lot 6 (28 dec) — tipul de video „My sister:” (reel IG Dhe_7hBCrBP, brand SCOOT), board/board5.html
+- Analiză: `original3/ANALIZA.md`. Muzica lor („9 to 5”, Dolly Parton) = sunetul original al reel-ului, `heatgrump-studio/music/other/scoot-reel-audio.mp3` (10,46 s); videoul se taie la 10,46 s, tăietura la 4,5 s ca la ei.
+- Text identic cu al lor (CAP 50), alte emoji: 😖 / 🤣🛞 / 🧽💚; „SCOOT” → „GLIDE”.
+- Video 18 (8815ae90, 11 s, ~22 cr) ✅ aproape identic cu referința. Video 19 (772de90d) ✅.
+- Cost lot 6: ~44 cr. Total produs ≈ 560 cr.

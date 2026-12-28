@@ -35,8 +35,15 @@
 | 27 dec | ❌ | showcase plan fetiță: umbra pe perete fără cruce | efect fără sursă | de scris „the black cross itself is clearly visible on the wall in the centre of the silhouette in EVERY shot” |
 | 27 dec | ✅ | plan cuplu pe canapea sub umbră, brad + steag în cutie | frumos, real | video2/showcase.txt plan 3 |
 
+| 28 dec | ❌ | wan3_0_prime cu video_references (reel IG, 16,6 s, 540x960) | „Something went wrong” de 2 ori | — de încercat reel tăiat ≤10 s sau fără |
+| 28 dec | ✅ | unboxing ASMR de sus descris doar în text (pungă cu folie bleumarin + cruce albă, racletă, foarfecă) → perete → dormitor | stilul reel-ului Szasz (Dgxe_zVtJcY), produs identic | video3/prompt.txt (fără @Video1) |
+
+## Direcția (Szasz, 28 dec)
+- Videourile se fac ca reel-ul instagram.com/reel/Dgxe_zVtJcY: unboxing satisfying de sus + montaj pe perete + umbra noaptea, text „It's JUST a lamp👀”, muzica „Ordinary”.
+
 ## Costuri
 - master: 4 cr
 - video1: 15 cr
 - video2: 21,25 cr
-- TOTAL: 40,25 cr
+- video3 (test stil reel): 20 cr (+2 joburi picate, ar trebui returnate)
+- TOTAL: 60,25 cr

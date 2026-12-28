@@ -21,17 +21,25 @@ V={
 12:(3,[(0,[T1("Bought this for cleaning... :1f9fc:",0.20)]),(3,[T1("he had other plans :1f644::1f602:",0.20)]),(12.5,[T1(CTA[0])])]),
 13:(3,[(0,[T1("Got my mom the|weirdest gift :1f381::1f602:",0.20)]),(5,[T1("Now she won\u2019t|stop cleaning :1f62d:",0.20)]),(12.8,[T1(CTA[0])])]),
 14:(3,[(0,[T1("Cleaning the bathroom|at 50 be like :1f629:",0.20)]),(3,[T1("Vs. now :1f60c::1f9fd:",0.20)]),(12.5,[T1(CTA[0])])]),
+15:(3,[(0,[T1("Painting baseboards on|your knees be like :1f629:",0.20)]),(3,[T1("Work smarter|not harder :1f60e::1f3a8:",0.20)]),(12.5,[T1(CTA[0])])]),
+16:(3,[(0,[T1("Brushing my dog|on the floor :1f629:",0.20)]),(3,[T1("Now we both|love brush day :1f436::1f49b:",0.20)]),(12.5,[T1(CTA[0])])]),
+17:(3,[(0,[T1("The Problem :1f616:",0.198)]),(3,[T1("Vs...",0.198)]),(4.5,[T1("Solution :1f60d::1f44c:",0.198)]),(10.5,[T1("No more kneeling :1f64c::1f9fd:",0.198)]),(13,[T1(CTA[0])])]),
+18:(4.5,[(0,[T1("I can\u2019t clean anymore..|my back is done :1f616:",0.189)]),(4.5,[T1("My sister: :1f923::1f6de:",0.17)]),(8.5,[T1("Comment \u201cGLIDE\u201d|if you need one! :1f9fd::1f49a:",0.189)])]),
+19:(4.5,[(0,[T1("I can\u2019t clean anymore..|my back is done :1f616:",0.189)]),(4.5,[T1("My sister: :1f923::1f6de:",0.17)]),(8.5,[T1("Comment \u201cGLIDE\u201d|if you need one! :1f9fd::1f49a:",0.189)])]),
 }
+# per-video overrides: (music, start, cap, music_vol, raw_vol, max_dur)
+OVR={18:("/home/user/heatgrump/heatgrump-studio/music/other/scoot-reel-audio.mp3",0,50,1.0,0.4,10.46),19:("/home/user/heatgrump/heatgrump-studio/music/other/scoot-reel-audio.mp3",0,50,1.0,0.4,10.46)}
 CAP=41
 for n in [int(a) for a in sys.argv[1:]] or sorted(V):
     cut,segs=V[n]; vid=f"{R}/video{n}/raw.mp4"; out=f"{R}/montaj/video{n}_FINAL.mp4"
     dur=float(subprocess.check_output(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0",vid]))
-    ms=max(0,CH-cut); inputs=["-i",vid,"-ss",str(ms),"-i",MUS]; fc=["[0:v]scale=1080:1920:flags=lanczos,fps=30,setsar=1[v0]"]; k=0
+    mus,ms,cap,mv,rv,md=OVR.get(n,(MUS,max(0,CH-cut),41,0.6,1.3,999)); dur=min(dur,md)
+    inputs=["-i",vid,"-ss",str(ms),"-i",mus]; fc=["[0:v]scale=1080:1920:flags=lanczos,fps=30,setsar=1[v0]"]; k=0
     for i,(t,ovs) in enumerate(segs):
         a=t; b=segs[i+1][0] if i+1<len(segs) else dur+1
         for j,(txt,cy,al) in enumerate(ovs):
-            p=f"{TMP}/v{n}_{i}_{j}.png"; subprocess.run(["python3",T,p,str(cy),str(CAP),txt,al,"0.135"],check=True)
+            p=f"{TMP}/v{n}_{i}_{j}.png"; subprocess.run(["python3",T,p,str(cy),str(cap),txt,al,"0.135"],check=True)
             inputs+=["-i",p]; fc.append(f"[v{k}][{k+2}:v]overlay=0:0:enable='between(t,{a},{b-0.001})'[v{k+1}]"); k+=1
-    fc.append(f"[0:a]aresample=48000,volume=1.3[a0];[1:a]aresample=48000,volume=0.6,afade=t=out:st={dur-1}:d=1[m];[a0][m]amix=inputs=2:duration=first:normalize=0[ao]")
+    fc.append(f"[0:a]aresample=48000,volume={rv}[a0];[1:a]aresample=48000,volume={mv},afade=t=out:st={dur-1}:d=1[m];[a0][m]amix=inputs=2:duration=first:normalize=0[ao]")
     subprocess.run(["ffmpeg","-v","error","-y",*inputs,"-filter_complex",";".join(fc),"-map",f"[v{k}]","-map","[ao]","-t",str(dur),"-c:v","libx264","-crf","18","-preset","veryfast","-pix_fmt","yuv420p","-c:a","aac",out],check=True)
     print("ok",n,flush=True)
