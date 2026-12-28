@@ -1,0 +1,18 @@
+# Mutual Dropship — produse similare cu scaunul pe roți pentru curățenie („Rolli”) — 28 dec 2026
+
+Căutare pe cuvinte în tot catalogul Mutual (85.000+ produse: stool, seat, chair, kneel, mop, scrub, floor, wheel, garden, wear seat etc.).
+**Scaunul pe roți propriu-zis NU există pe Mutual** (niciun „rolling/wheel/pulley stool”). Mai jos: produse din aceeași familie = „curăț / lucrez jos fără să mă aplec sau să stau în genunchi”.
+Transportul exact se vede doar cu cont Mutual (Get Quote); estimările de mai jos sunt după greutate și pot fi greșite. Livrare din China, ~20–30 zile lucrătoare.
+
+| # | Produs | Cost Mutual | Greutate | Cost total estimat | Vânzare | Dovadă | Hook (primele 3 s) | Riscuri | Scor |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | Scaun purtat pe picioare („wearable chair”), pliabil — [varianta 1](https://www.mutualdropship.com/product/detail/G202612329238) 26,10 $ · [varianta 2](https://www.mutualdropship.com/product/detail/G202607606964) 22,50 $ · [exoschelet 150 kg](https://www.mutualdropship.com/product/detail/G202611892038) 29,05 $ | 22,50–29,05 $ | 1,6–2,2 kg | ~43–50 $ | 89–99 $ | YouTube: „wearable chair of the future” 2,56M, „take a seat anywhere” 1,99M, SitPack 690k | Mama spală podeaua/plivește grădina, se lasă pe vine și „stă pe aer” | greu → transport scump; trebuie să țină greutatea cum promite; mărimi | **9** |
+| 2 | Perie electrică rotativă cu coadă lungă (cadă, duș, gresie) — [link](https://www.mutualdropship.com/product/detail/G202612687294) | 8,10 $ | 765 g | ~21 $ | 49,99 $ | categorie dovedită: pe AliExpress 6.000+ și 800+ vândute la listări noi (research 22 dec) | Bunica stă aplecată peste cadă → apoi dreaptă, peria rotativă albește rosturile | concurență mare | **8** |
+| 3 | Baston-scaun care se deschide dintr-un buton — [link](https://www.mutualdropship.com/product/detail/G202612358261) | 31,41 $ | 1,6 kg | ~50 $ | 89 $ | Ta-Da Chair (brand cu reclame) 110k pe YouTube | Bunicul obosit la coadă, un clic și bastonul devine scaun | preț de cost mare; siguranță | **7** |
+| 4 | Mop electric fără fir cu discuri rotative — [link](https://www.mutualdropship.com/product/detail/G202510698819) (variantă mare: [Electric Lazy Mop](https://www.mutualdropship.com/product/detail/G202507520109) 25,20 $) | 9,00 $ | 1,45 kg | ~27 $ | 59 $ | categorie mare pe Amazon/TikTok | Mopul „merge singur” pe podea, fără stors | greutate; calitate motor de verificat | **7** |
+| 5 | Perie electrică de podea, de mână — [link](https://www.mutualdropship.com/product/detail/G202612257412) | 12,30 $ | 1,41 kg | ~30 $ | 59 $ | aceeași categorie ca #2 | Pete vechi pe gresie dispar în câteva secunde | se suprapune cu #2 | **6** |
+| 6 | Scăunel-pernă de îngenunchiat care se întoarce în scaun (grădină + curățenie jos) — [link](https://www.mutualdropship.com/product/detail/G202605314394) (și [G202412769517](https://www.mutualdropship.com/product/detail/G202412769517)) | 5,30–7,00 $ | 2,7–3 kg | ~35 $ | 59–69 $ | categorie clasică pe Amazon | Te ridici greu din genunchi → te sprijini pe mânere / îl întorci și stai pe el | pe Amazon se vinde la 30–40 $, transportul îl face scump | **5** |
+| + | Genunchiere de grădină/curățenie — [link](https://www.mutualdropship.com/product/detail/G202611710118) | 1,60 $ | 90 g | ~6 $ | cadou în pachet | — | — | doar ca adaos la pachet | — |
+
+Recomandare: **#1 (scaunul purtat)** are cel mai mare „wow” și dovadă (milioane de vizualizări), dar e greu → cere prețul exact cu transport înainte. **#2** e cel mai sigur (ușor, ieftin, categorie dovedită).
+Pentru scaunul pe roți original („Rolli”): de căutat pe AliExpress/CJ după 1 ianuarie (când se resetează Apify).
