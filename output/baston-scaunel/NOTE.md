@@ -22,7 +22,7 @@
 - Video 4 (job 53639a50): parcul de distracții din Florida, „Grandma, can I sit?” / „Get your own.”, cu blocul de produs reparat (SEATED: tub argintiu gol).
 - Montaj: `montaj/mont.py` (TikTok Sans prin txt_ref.py, CAP 41, emoji Apple, muzica „This Will Be” cu refrenul la 31,6 s pe prima tăietură). Finale: `montaj/videoN_FINAL.mp4`. Caption-uri: `montaj/captions.md` + `caption_videoN.txt`.
 - QA complet: `ANALIZA-lot1.md`. Whisper ✅ la toate 4.
-- Pagina de descărcare: `board/index.html` (build: `python3 board/build.py 1,2,3,4 index.html`).
+- Pagina de descărcare: https://claude.ai/artifact/SVFDuMF55U9dnEWNFTcUBz (sursă `board/index.html`) (build: `python3 board/build.py 1,2,3,4 index.html`).
 - Cost lot 1: master 2 + fișă 2 + logo 2 + 4 × 18,75 = **~81 cr**.
 
 ## Ce merge
