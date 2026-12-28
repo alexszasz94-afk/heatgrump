@@ -33,3 +33,10 @@ Lecții: textul pe cutii/pungi iese uneori inversat → cutii fără text sau te
 - v16 „He said I look like a cow” (iubit), v17 „Day 1 of wearing these until spring”, v18 „Me telling everyone it's too cold to go outside”, v19 „When mom and I bought the same thing” (mamă + fiică, 2 perechi).
 - Toate verificate cadru cu cadru, Topaz 2160p, text unic, Choosin' Texas, descrieri cu Shop 👉 www.heatsnug.com primul.
 - Finale: output/montaj-happywan/lot-27dec/*_4k.mp4.
+
+## 28 dec — store reveal (v20–v22), board separat „Rodeo — store reveal”
+- v20 Target (masa cu pânză roșie), v21 Walmart (palet cu prelată), v22 Target manechin. Toate: „3, 2, 1, let's see how it turns out!” → reveal → showcase.
+- v21: Happy Wan a tăiat replica de 2 ori (trage prelata la 2 s). Rezolvat: voce clonată din primele 2 s (seed_audio) „Let's see how it turns out!” pusă la 2,05 s, când vânzătorul iese din cadru.
+- v20: în parcare se vede mic o siglă de mașină (Chevrolet) în fundal, 12–15 s. De acum în prompt: „no car brand emblems, no text on bags”.
+- v20 refăcut (28 dec): standul avea salopetă pe umeraș care plutea deasupra teancului. Acum: un singur teanc sub pânză, pânza cade pe jos. Ales varianta B din 2.
+- 28 dec, lot 2 store reveal: v23 Costco (2 prietene, pătură gri, 4 teancuri), v24 Target (raft end-cap cu pânză roșie), v25 Walmart (stand cu roți + cearșaf albastru). Toate trecute din prima; la v24 lipsea „one” → voce clonată „One!” pusă la 1,15 s.

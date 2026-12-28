@@ -22,5 +22,7 @@ for i,t in enumerate(lines):
         for e in emos: emo_pos.append((e,ex,int(y+ct+ch/2-es/2))); ex+=es+int(size*.04)
 img=Image.alpha_composite(sh.filter(ImageFilter.GaussianBlur(3)),txt)
 for e,ex,ey in emo_pos:
-    em=Image.open(f"{D}/emoji/{e}.png").convert("RGBA").resize((es,es),Image.LANCZOS); img.alpha_composite(em,(ex,ey))
+    import os
+    ep=f"{D}/emoji_apple/{e}.png"; ep=ep if os.path.exists(ep) else f"{D}/emoji/{e}.png"
+    em=Image.open(ep).convert("RGBA").resize((es,es),Image.LANCZOS); img.alpha_composite(em,(ex,ey))
 img.save(out); print(size)
