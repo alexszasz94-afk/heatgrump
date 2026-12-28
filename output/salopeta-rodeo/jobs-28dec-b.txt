@@ -1,3 +1,5 @@
 378cfc57-41e6-47fc-acb0-9dfb549a7792 v23-warehouse
 19a2367f-bca8-442f-a16d-4dbbf5630daf v24-endcap
 7730d95d-9f18-41b5-b5e5-842993fc8741 v25-rack
+b60871e4-399d-4d73-8790-e43de4774ea0 v26-3ways
+d025e80d-dadd-4112-b730-435f37e414ff v27-blanket
