@@ -27,3 +27,4 @@
 
 ## Cost
 - master 2 + fișă 2 + logo 2 + 2 × happy_wan 720p 15 s (~30 cr) ≈ **66 cr** (de verificat în `transactions`).
+- Board: https://claude.ai/artifact/MQoAbfN4aPALn7xDKYvGHn (sursă board/index.html). Whisper video2: „Wait, what?!” ✅ + un „Thank you!” inventat la 5,5–9,5 s (acoperit de muzică).
