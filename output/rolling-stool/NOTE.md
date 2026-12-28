@@ -44,3 +44,9 @@
 - Muzică nouă: `heatgrump-studio/music/other/this-will-be.mp3` („This Will Be (An Everlasting Love)”). Refrenul „This will be” începe la 31,6 s și cade pe prima tăietură.
 - La videourile copiate după reel-urile lor (1, 8 după Dhdps9bR5LW și 7 după DhdXBxDxstC), textul e identic cu al lor (cuvinte, poziție, mărime CAP 41), doar emoji-urile sunt altele: 😖 / 🥹✨ / 😍👌 / 🙌🧽 / 💚. Script: `workflow-ugc/scripturi/txt_ref.py` (emoji inline cu :hex:, „Me:” aliniat la stânga), montaj `montaj/mont_all.py`.
 - La CAP 41, rândurile peste ~24 de caractere se împart pe 2 rânduri.
+
+## Lot 3 (28 dec) — 3 videouri, board separat (board/board2.html)
+- Video 9 copie reel 1 (latina 38 vs femeie 58, bucătărie bleumarin), job e8ba6bce ✅
+- Video 10 copie reel 2 (blondă 47, mașina de vase + mașina de spălat), job cd0ac5a1 ✅; ❌ minor: în prim-planul de la final baza pare să aibă 5 brațe.
+- Video 11 unghi nou: bunica în grădină, „My knees thank me.” (Whisper ✅), job 17ae0e8e; ❌ minor: o manetă mică sub șezut și un spătar puțin mai înalt.
+- Cost lot 3: 3 × 30 = 90 cr. Total produs ≈ 336 cr.

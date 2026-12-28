@@ -1,4 +1,7 @@
-import base64,html,re
+import base64,html,re,sys
+NUMS=[int(x) for x in sys.argv[1].split(',')] if len(sys.argv)>1 else list(range(1,9))
+OUT=sys.argv[2] if len(sys.argv)>2 else 'index.html'
+H1=sys.argv[3] if len(sys.argv)>3 else '8 reels glidey, gata de postat'
 b=lambda f:"data:image/jpeg;base64,"+base64.b64encode(open(f,'rb').read()).decode()
 e=html.escape
 GH="https://raw.githubusercontent.com/alexszasz94-afk/heatgrump/heatgrump-studio/output/rolling-stool/"
@@ -8,7 +11,7 @@ for blk in re.split(r"\n## ",md)[1:]:
     n=int(re.match(r"Video (\d+)",blk).group(1)); lines=[l for l in blk.split("\n")[1:] if l.strip()]
     caps[n]=dict(a="\n".join(l for l in lines if not l.startswith("—")),b=next((l[2:] for l in lines if l.startswith("—")),"").replace("Split B: ",""),t=blk.split("\n")[0].split("— ",1)[1])
 cards=""
-for n in range(1,9):
+for n in NUMS:
     c=caps[n]
     cards+=f'''<article class="card"><img src="{b(f'v{n}.jpg')}" alt="Video {n}"><div class="body"><h3>Video {n}</h3><p class="t">{e(c['t'])}</p>
 <a class="dl" href="{GH}montaj/video{n}_FINAL.mp4">Descarcă MP4</a>
@@ -21,7 +24,7 @@ kit=[("n1","Nume pagină Facebook","Glidey Home"),("n2","Username (Facebook, Ins
 kits="".join(f'<div class="kv"><p class="lbl">{e(l)}</p><pre id="{i}">{e(v)}</pre><button data-c="{i}">Copiază</button></div>' for i,l,v in kit)
 page=f'''<!DOCTYPE html><html lang="ro"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Glidey board</title>
-<meta name="claude:search" content="A download board for a low rolling cleaning stool brand called glidey: eight finished vertical reels with download buttons and English captions to copy, plus a page kit with the logo, profile picture, Facebook cover, page name, category, intro, about text and bio. Clean white and sage-green look, like a social media posting kit.">
+<meta name="claude:search" content="A download board for a low rolling cleaning stool brand called glidey: finished vertical reels with download buttons and English captions to copy, plus a page kit with the logo, profile picture, Facebook cover, page name, category, intro, about text and bio. Clean white and sage-green look, like a social media posting kit.">
 <style>
 :root{{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1412);--panel:light-dark(#f2f7f3,#17201c);--ink:light-dark(#1d2421,#eef3f0);--mute:light-dark(#5b6762,#a8b5af);--line:light-dark(#dfe8e2,#26322d);--g:#4f9e6b;--g2:light-dark(#2f7d4c,#8fd3a6)}}
 :root[data-theme=light]{{color-scheme:light}}:root[data-theme=dark]{{color-scheme:dark}}
@@ -51,7 +54,7 @@ button:focus-visible,.dl:focus-visible{{outline:3px solid var(--g2);outline-offs
 .note{{font-size:14px;color:var(--mute);margin:0}}
 .box{{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px}}.box p{{margin:6px 0}}
 </style></head><body>
-<header class="band hero"><div class="wrap top"><div><h1>8 reels glidey, gata de postat</h1>
+<header class="band hero"><div class="wrap top"><div><h1>{e(H1)}</h1>
 <p class="lede">Scaunul jos pe roți. Fiecare video are text, muzică, caption cu „Comment GLIDE” și o variantă B. Mai jos ai kitul complet pentru paginile de Facebook, Instagram și TikTok.</p>
 <div class="nav"><a href="#videouri">Videouri</a><a href="#pagini">Kit pagini</a><a href="#sursa">Sursă</a></div></div>
 <img class="logo" src="{b('logo.jpg')}" alt="Logo glidey"></div></header>
@@ -71,4 +74,4 @@ button:focus-visible,.dl:focus-visible{{outline:3px solid var(--g2);outline-offs
 <a href="https://www.aliexpress.us/item/3256812294052081.html">Deschide furnizorul</a></div></div></section>
 <script>{{document.querySelectorAll('button[data-c]').forEach(x=>x.addEventListener('click',async()=>{{const t=document.getElementById(x.dataset.c).textContent,o=x.textContent;try{{await navigator.clipboard.writeText(t);x.textContent='Copiat ✓'}}catch(err){{x.textContent='Selectează textul manual'}}setTimeout(()=>x.textContent=o,1800)}}))}}</script>
 </body></html>'''
-open("index.html","w").write(page); print(len(page), sorted(caps))
+open(OUT,"w").write(page); print(len(page), sorted(caps))

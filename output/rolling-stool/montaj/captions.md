@@ -39,3 +39,18 @@ Which one are YOU right now? Problem or solution? 👇 Comment "GLIDE" if you wa
 Tag the person who complains about their back every cleaning day 😂👇 Comment "GLIDE" if you want one 🤍
 #cleaningtok #backpain #dadjokes #cleaninghacks #homehacks #baseboards #cleanwithme
 — Split B: Dad's on his knees, I'm on wheels 😂 Comment "GLIDE" for the link
+
+## Video 9 — „my back is done” vs Me (copie 3)
+Who's still cleaning on their knees? Be honest 😅👇 Comment "GLIDE" if you want one 💚
+#cleaningtok #backpain #cleaninghacks #baseboards #cleanwithme #homehacks #over40
+— Split B: My mom watching me clean like this 😂 Tag her 👇 Comment "GLIDE" for the link
+
+## Video 10 — The Problem / Vs… / Solution (copie 2)
+Problem or solution, which one is your Saturday? 👇 Comment "GLIDE" if you want one 💚
+#cleaningtok #kneepain #backpain #cleaninghacks #laundryroom #homehacks #momhacks
+— Split B: Cleaning day hits different now 😮‍💨 Comment "GLIDE" for the link
+
+## Video 11 — bunica în grădină
+Tag the grandma who will NOT stop gardening 🌺👇 Comment "GLIDE" if you want one 💚
+#gardening #grandma #gardentok #kneepain #giftformom #giftforgrandma #flowergarden
+— Split B: Her knees finally said thank you 😂🌺 Comment "GLIDE" for the link
