@@ -68,8 +68,8 @@ button:focus-visible,.dl:focus-visible{{outline:3px solid var(--g2);outline-offs
 <div class="kits">{kits}</div></div></section>
 <section class="band" id="sursa"><div class="wrap"><div class="box"><h3>Sursă și preț</h3>
 <p>Mutual Dropship (din research): cost ≈ $37,58. Preț propus: <b>$175</b> (în SUA se vinde la $77–208).</p>
-<p class="note">De verificat la furnizor înainte de postare: are pulverizare singur? ștecher US? cablu de siguranță inclus? Videourile arată spray, cablu de siguranță și telecomandă.</p>
-<a href="{GH}SURSA.md">Deschide SURSA.md</a></div></div></section>
+<p class="note">De verificat la furnizor înainte de postare: are pulverizare singur? ștecher US? cablu de siguranță inclus? Varianta aleasă: <b>CCJ-14 intelligent water spray</b> (cu pulverizare), ștecher „American regulations”. Livrare 8–12 zile lucrătoare.</p>
+<a href="https://www.mutualdropship.com/product/detail/G202504858842">Deschide produsul pe Mutual</a></div></div></section>
 <script>{{document.querySelectorAll('button[data-c]').forEach(x=>x.addEventListener('click',async()=>{{const t=document.getElementById(x.dataset.c).textContent,o=x.textContent;try{{await navigator.clipboard.writeText(t);x.textContent='Copiat ✓'}}catch(err){{x.textContent='Selectează textul manual'}}setTimeout(()=>x.textContent=o,1800)}}))}}</script>
 </body></html>'''
 open(OUT,"w").write(page); print(len(page), sorted(caps))

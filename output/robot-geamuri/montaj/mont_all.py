@@ -8,13 +8,13 @@ CTA="Comment \u201cSHINE\u201d if|you want one! :1f49a:"
 def T1(s,cy=0.20): return (s,cy,"center")
 # raw: list of (file, ss, to)
 RAW={
-1:[("video1/v1.mp4",0,5.0),("video1/shot3.mp4",0.2,4.2),("video1/v1.mp4",9.0,12.0)],
-2:[("video2/v1.mp4",0,6.0),("video2/shot3.mp4",0.3,3.8),("video2/v1.mp4",9.0,12.0)],
-3:[("video3/v1.mp4",0,12.0)],
+1:[("video1/v2.mp4",0,5.0),("video1/shot3_v2.mp4",0.2,4.2),("video1/v2.mp4",9.0,12.0)],
+2:[("video2/v2.mp4",0,12.0)],
+3:[("video3/v2.mp4",0,12.0)],
 }
 V={
-1:(2.5,[(0,[T1("My Lab vs. our|patio door :1f436::1f629:")]),(2.5,[T1("So I got a robot|to fix it :1f440:")]),(9.5,[T1(CTA)])]),
-2:(3.0,[(0,[T1("He said he\u2019d do the|windows himself :1f644:")]),(3.0,[T1("So I got a robot :1f602:")]),(9.5,[T1(CTA)])]),
+1:(2.5,[(0,[T1("My Lab vs. our|patio door :1f436::1f629:")]),(2.5,[T1("So I got a robot|to fix it :1f440:")]),(5.0,[T1("So I got a robot|to fix it :1f440:",0.075)]),(9.0,[T1("So I got a robot|to fix it :1f440:")]),(9.5,[T1(CTA)])]),
+2:(3.0,[(0,[T1("He said he\u2019d do the|windows himself :1f644:")]),(3.0,[T1("So I got a robot :1f602:")]),(6.0,[T1("So I got a robot :1f602:",0.42)]),(9.0,[T1("So I got a robot :1f602:")]),(9.5,[T1(CTA)])]),
 3:(2.5,[(0,[T1("Wait for it... :1f440:")]),(2.5,[T1("Nana hasn\u2019t wiped a|window in months :1f60e:",0.13)]),(9.5,[T1(CTA)])]),
 }
 CAP=41
