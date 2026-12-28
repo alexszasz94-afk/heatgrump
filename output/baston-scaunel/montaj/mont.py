@@ -9,6 +9,8 @@ V={
 1:(3.5,[(0,[T1("Grandpa vs. the 40-minute|checkout line :1f62e-200d-1f4a8:")]),(3.5,[T1("Wait for it... :1f440:")]),(5.5,[T1("His cane is a CHAIR :1f923::1fa91:")]),(12.5,[T1(CTA)])]),
 2:(3.5,[(0,[T1("POV: you got grandpa|a cane for Christmas :1f381:")]),(3.5,[T1("Then we did this :1f440:")]),(9,[T1("Now he won\u2019t|give it back :1f602::1fa91:")]),(12.5,[T1(CTA)])]),
 3:(3.0,[(0,[T1("Hour 1 waiting|for the parade :1f62e-200d-1f4a8:")]),(3.0,[T1("Grandma came prepared :1f60f::1f9af:")]),(9,[T1("Grandpa is jealous :1f923:")]),(12.5,[T1(CTA)])]),
+6:(3.5,[(0,[T1("Grandpa vs. the 40-minute|checkout line :1f62e-200d-1f4a8:")]),(3.5,[T1("Wait for it... :1f440:")]),(5.5,[T1("His cane is a CHAIR :1f923::1fa91:")]),(12.5,[T1(CTA)])]),
+5:(3.5,[(0,[T1("Grandpa vs. the 40-minute|checkout line :1f62e-200d-1f4a8:")]),(3.5,[T1("Wait for it... :1f440:")]),(5.5,[T1("His cane is a CHAIR :1f923::1fa91:")]),(12.5,[T1(CTA)])]),
 4:(3.0,[(0,[T1("Hour 2 in line at|the theme park :1f62e-200d-1f4a8:")]),(3.0,[T1("Grandma came prepared :1f60f::1f9af:")]),(9,[T1("No sharing :1f923::1fa91:")]),(12.5,[T1(CTA)])]),
 }
 CAP=41

@@ -1,6 +1,21 @@
 # Robot de spălat geamuri — NOTE (ce merge / ce nu merge)
 
-## Status 28 dec 2026
+## ⚠️ SCHIMBARE 28 dec seara — produsul real de pe MUTUAL (mesaj MASTER/Szasz)
+- Furnizor UNIC: Mutual Dropship G202504858842, varianta **CCJ-14 intelligent water spray** (pozele în `product/mutual/`, detalii în `SURSA.md`).
+- Master-ul v1 (pastilă inventată) și fișa v1 au fost GREȘITE (alt design) → redenumite `product/*_v1_gresit.png`. Lotul 1 (video1-3 v1 + planuri refăcute) NU se mai folosește.
+- MASTER v2: `product/master.png` (job 85539c1e, refs = poze Mutual) — corp alb cu „talie”, fereastră neagră sus cu 3 led-uri mov/roșu/portocaliu, buton negru rotund FĂRĂ text, buton mic alb, duză albastră pe stânga, cablu negru.
+- FIȘA v2: `product/fisa-unghiuri.png` (job 617d8101) — față / spate cu 2 lavete rotunde / profil / pe geam cu spray din lateral + cablu de siguranță și alimentare negre / telecomandă neagră.
+- Lot 2 (v2, aceleași 3 concepte, prompturi corectate cu lecțiile lotului 1): `videoN/prompt_v2.txt`, joburi f4f7345d / 61a90fb9 / 6dd72181.
+
+## QA lot 2 (v2, produsul corect)
+- ✅ În toate 3 robotul = CCJ-14 (talie, fereastră neagră cu 3 led-uri, buton negru FĂRĂ text, duză albastră, cablu negru). Spray din lateral vizibil (v2, v3). Steagul se vede în toate 3.
+- video1 v2: ✅ urme de nas ca picături (fără ștampile de labe), femeia pune robotul, finalul pe canapea. ❌ planul 3 iar filmat din afară → refăcut (145db3b1, ref câine v2): ✅ cameră în casă, câinele adulmecă robotul care coboară — FOARTE BUN.
+- video2 v2: ✅ toată fațada cu 2 etaje, robotul pe geamul de la etaj, soțul jos lângă scară; scara se clatină, racleta cade. ❌ minor: în planul 2 soția pune robotul pe interiorul geamului (nu pe exterior) — 2 s, acceptat.
+- video3 v2: ✅ cel mai bun: prim-plan cu urma curată, telecomanda neagră, spray lateral, robotul rămâne pe geam la final. ❌ minor: amprenta copilului pare portocalie.
+- Lecție: „camera INSIDE the room” în clipul mare nu ajunge când câinele e în cadru — modelul tot pune camera afară. Merge doar ca plan separat cu „the backyard is what we see through the glass, NOT the room”.
+- Cost lot 2: master 2 + fișă 2 + 3 × 15 + 1 plan 5 s 6,25 ≈ **55 cr**. Total produs (lot 1 + lot 2) ≈ **119 cr**.
+
+## Status 28 dec 2026 (lot 1, ÎNLOCUIT)
 - Balance la start: 7.015,69 cr.
 - Brand (neverificat ca marcă): **clearclimb** (ales; „PaneGlide” respins de mine: seamănă cu Glidey), alternative: Shinebot, PaneBot. Pagini @clearclimb.home. Cuvânt de comentariu: **SHINE**. Logo: `brand/logo.png`.
 - MASTER: `product/master.png` (gpt_image_2 2K high, job 93ffc547) — pastilă albă lucioasă, 3 LED-uri roșu/albastru/verde sus, buton gri rotund la mijloc, bandă gri pe margine, buclă neagră sus cu cablu de siguranță alb, cablu de alimentare alb.
@@ -47,3 +62,29 @@
 
 ## Cost (28 dec)
 master 2 + fișă 2 + logo 2 + 3 × Wan 3.0 Prime 480p 12 s (3 × 15) + 2 planuri refăcute 5 s (2 × 6,25) ≈ **63,5 cr**.
+
+## Lot 3 — Problem vs Solution (28 dec, cerut de Szasz)
+- Szasz: varianta CU SPRAY (mai wow) rămâne; robotul are UN SINGUR cablu din mufa de jos (în videourile vechi apăreau două) → bloc nou `blocks_pvs.txt`: „exactly ONE thin black cable… NO second cord, NO rope”. Ref: doar master-ul (fișa are 2 fire în panoul 4, nu se mai dă).
+- Efect de curățare mai wow: bloc `wow.txt` (geam FOARTE murdar, nor alb de ceață vizibil din duză, murdăria se înmoaie și curge, dâră curată strălucitoare, contrast uriaș).
+- Structură: HOOK 5 s „The Problem 😖” (bunicul cade cu scara) → UNBOXING de sus 4 s „Vs...” → SOLUȚIE 10 s „The Solution 😍👌” → CTA SHINE. Montaj `montaj/mont_pvs.py`.
+- pvs1: bunic alb, afară pe patio, cade cu scara în tufiș; soluția pe exteriorul geamului (priză exterioară). Joburi: hook 09c5b145, unbox ada03c77, soluție 6b83da1e.
+- pvs2: bunic afro-american, în casă, cade de pe scăunel pe canapea; soluția pe interior. Joburi: hook 9d698f47, unbox 806dc99d, soluție 7ae47954.
+- Cost: 2 × (5+4+10 s) × 1,25 ≈ 47,5 cr.
+
+### QA lot 3
+- ✅ Hook-uri foarte bune: pvs1 bunicul cade cu scara în tufiș (spray-ul zboară pe iarbă), pvs2 cade de pe scăunel pe canapea. Steag în ambele.
+- ✅ Unboxing de sus: cutie albă fără text, robotul corect, UN cablu încolăcit, telecomandă, lavete.
+- ❌ Soluție v1 (6b83da1e, 7ae47954): mizeria „thick grey-brown… dried muddy rain streaks… starts to run” → a ieșit ca PAIE/fire maronii, un „halou” în jurul robotului. NU mai folosi „muddy/brown/run in streaks”.
+- ✅ Soluție v2 (a0c0527a, 847812cb): „flat, uniform, matte grey-white film of dust and dried water spots… NOT brown, NOT hair, NOT straw, NOT fibers, NOT a halo” → praf realist, dâra curată arată camera/strada, spray vizibil, un singur cablu. FOLOSIT.
+- FINAL: `montaj/pvs1_FINAL.mp4`, `montaj/pvs2_FINAL.mp4` (18,7 s). Board probă: `board/board2.html` → https://claude.ai/artifact/Q6tmgdU2KC8qiWfp3xhzFZ
+- Cost lot 3: 47,5 + 2 soluții refăcute 25 = **72,5 cr**. Total produs ≈ 191 cr.
+
+## Lot 3 v2 — după feedback Szasz („logică, mărime, curățare mai vizibilă, hook mai wow, spray cu logică”)
+- Analiză completă: `ANALIZA_pvs_v1.md`.
+- HOOK v2 (wow): pvs1 (d2b4c137) — scara alunecă de la etaj, rămâne atârnat de streașină, cade în tufiș ✅. pvs2 (67e570ce) — scaun pus pe măsuță, se răstoarnă, zboară pe canapea, reviste împrăștiate ✅ (❌ minor: murdăria de sus pe geam arată maronie).
+- SOLUȚIE v3 cu cadrul din hook ca @Image2 (același loc) + bloc `blocks_pvs_v2.txt` (mărime fixă, spray pe sticla din FAȚA robotului pe direcția de mers, pată udă → ștergere, rânduri orizontale):
+  - pvs1 (56eff07f): ✅ prim-planul perfect logic (spray → pată udă pe geam → robotul o șterge → se vede dormitorul). ❌ time-lapse-ul cu 2 roboți → TĂIAT; final cu bunicul și degetul mare ✅.
+  - pvs2 (8c534776): ✅ prim-planul cu pata udă + picături care curg + fereastra limpede. ❌ time-lapse robot deformat + bunicul ALB la final → tăiat; final nou (27d2fdfc) cu fața din hook ca referință ✅ același bunic, aceeași cameră.
+- Lecție: „time-lapse” în cadru larg → apar 2 roboți / robot deformat; nu mai folosi. Pentru persoana din final dă cadrul cu FAȚA lui ca referință.
+- FINAL: `montaj/pvs1_v2_FINAL.mp4` (15,2 s), `montaj/pvs2_v2_FINAL.mp4` (17,2 s). Board probă actualizat.
+- Cost v2: 2 hook-uri 12,5 + 2 soluții 25 + final 5 = 42,5 cr. Total produs ≈ 234 cr.

@@ -5,7 +5,7 @@
 - Sursă și cifre reale: `SURSA.md` (sarcina maximă și transportul SUA NEVERIFICATE pentru modelul nostru → nu promitem cifre).
 - Brand: **perchy** (@perchy.home), cuvânt de comentariu **PERCH**. Texte în `brand/BRAND.md`, logo `brand/logo-perchy.png` (job 6870f8d3).
 - **MASTER** (job 0cf73cec): deschis ca scaun — 3 picioare argintii prin inelul negru, șezut triunghiular negru, tubul lung cu mâner T negru. ✅ identic cu poza Mutual.
-- **Fișă unghiuri** (job 509cfb49): închis ca baston / deschis / prim-plan mecanism (inel + buton). ✅
+- **Fișă unghiuri** (job 509cfb49) — ⚠️ NU o mai da ca referință la video (din cauza ei apărea al doilea baston): închis ca baston / deschis / prim-plan mecanism (inel + buton). ✅
 - Bloc produs comun pentru toate prompturile: `product/BLOC-PRODUS.txt` (Count of legs: 3, Count of seats: 1, cum se deschide, cum stai pe el).
 
 ## Lot 1 — 3 videouri Wan 3.0 Prime 480p, 15 s, enable_thinking (~18,75 cr fiecare)
@@ -27,6 +27,20 @@
 
 - 28 dec 20:10 (mesaj de la sesiunea principală): sursa e DOAR Mutual. Pagina citită cu Playwright: șezut 32 cm, înălțime 48 cm, baston 70–90 cm cu 5 trepte, oțel inox, 950 g, livrare 6–12 zile lucrătoare, sarcina maximă NESCRISĂ. Detalii în SURSA.md §0, pozele în `original/mutual/`. Master-ul făcut după poza lor principală se potrivește.
 
+## Video 5 — TEST reparație „al doilea baston” (28 dec, Szasz: „da”) ✅
+- Job 8b31d06a, același concept ca video 1 (supermarket), 15 s, ~18,75 cr. Whisper ✅ „Wait, where'd you get that?” / „My granddaughter.”
+- ✅ REPARAT: când stă jos, ține doar mânerul scaunului, iar tubul e gol, fără pânză. Nu mai există un al doilea baston. Pânza iese de sub mâner și se întinde ca șezut (exact ca produsul real).
+- Ce s-a schimbat: (1) referință DOAR master-ul deschis (0cf73cec), FĂRĂ fișa de unghiuri; (2) blocul nou `product/BLOC-PRODUS-v2.txt`: „ONE SINGLE OBJECT THAT TRANSFORMS… After this the cane NO LONGER EXISTS as a cane: it has become the stool… His hands hold ONLY that T-handle. NO second cane”.
+- Pe board, video 5 e primul (îl înlocuiește pe video 1).
+- ❌ Szasz (28 dec): „în ultimele secvențe tot se vede greșit și s-a văzut nerealist, nu cum avem noi de obicei”. QA mărit: (1) la 9–15 s tubul cu mânerul iese DREPT prin MIJLOCUL șezutului, ca un stâlp central (4 tuburi) — fraza „the long tube rises from the front corner of the seat between his knees” l-a pus în centru; (2) planul de jos dintre picioare nu l-ar filma nimeni; (3) Wan 3.0 Prime 480p arată moale și „lustruit” față de Glidey (Happy Wan 720p, aspect real de iPhone).
+
+## Video 6 — retest: Happy Wan 720p 15 s (ca Glidey), geometrie scrisă exact (job 306f2c69, ~30 cr)
+- Tubul lung = unul din cele 3 picioare, DIAGONAL, pe lângă un colț, „NOTHING passes through the middle of the seat, NO vertical center pole”; plan lateral la înălțimea șoldului în loc de cel dintre picioare; realism „real iPhone footage, handheld, real skin with pores…”.
+
+- ✅ REZULTAT video 6: aspect real de iPhone (ca Glidey); geometria corectă: în profil se văd 3 picioare în X la inel, iar tubul lung urcă oblic de la colțul din față la mânerul din fața genunchiului; fără stâlp central și fără al doilea baston. Whisper ✅ „Wait, where'd you get that?” (7,2 s) / „My granddaughter.” (13,5 s). ❌ minor: pe coșul roșu e un scris mic inventat, neclar.
+- Concluzie: pentru produsul ăsta folosim **Happy Wan 720p** (~30 cr / 15 s) + doar master-ul ca referință + blocul de geometrie din `video6/prompt.txt` (copiat în `product/BLOC-PRODUS-v3.txt`).
+- Board: video 6 e primul; videourile 1 și 5 sunt scoase.
+
 ## Ce merge
 - Poza Mutual ca referință pentru master → produsul a ieșit identic din prima (3 picioare, inel, șezut triunghiular, mâner T).
 - Blocul de produs cu „OPENING: presses the small black button, the three silver tubes swing apart at the black ring like a camera tripod” → deschiderea iese corectă și credibilă în toate 4.
@@ -36,5 +50,5 @@
 
 ## Ce nu merge
 - ❌ Când persoana stă jos, pe tubul cu mâner atârnă o pânză neagră (ca bastonul închis din fișă) → pare că ține un al doilea baston. Fraza „this tube is BARE shiny silver… NO black fabric hanging on it… never holds a second cane” NU a reparat (video 4).
-  → Următorul pas: refac fișa cu vederea „închis” fără pânză atârnată (pânza strânsă pe tuburi cu o curelușă neagră) SAU dau doar master-ul (deschis) ca referință la planurile cu omul așezat.
+  → ✅ REZOLVAT la video 5 (vezi mai sus). Idee veche: refac fișa cu vederea „închis” fără pânză atârnată (pânza strânsă pe tuburi cu o curelușă neagră) SAU dau doar master-ul (deschis) ca referință la planurile cu omul așezat.
 - ❌ minor: în planul „pe podea” de la video 1, modelul a pus bastonul închis în loc de trepied.
