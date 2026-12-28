@@ -2,7 +2,7 @@
 
 ## Status 28 dec 2026
 - Balance la start: 7.015,69 cr.
-- Brand (propuneri, neverificate ca marcă): **PaneGlide** (ales implicit), ClimbClean, Shinebot.
+- Brand (neverificat ca marcă): **clearclimb** (ales; „PaneGlide” respins de mine: seamănă cu Glidey), alternative: Shinebot, PaneBot. Pagini @clearclimb.home. Cuvânt de comentariu: **SHINE**. Logo: `brand/logo.png`.
 - MASTER: `product/master.png` (gpt_image_2 2K high, job 93ffc547) — pastilă albă lucioasă, 3 LED-uri roșu/albastru/verde sus, buton gri rotund la mijloc, bandă gri pe margine, buclă neagră sus cu cablu de siguranță alb, cablu de alimentare alb.
 - FIȘA: `product/fisa-unghiuri.png` (job 102efa4e) — față / spate cu 2 lavete rotunde gri + orificiu vacuum + 2 duze / profil / pe geam cu rama albă. Se dă MEREU ca @Image2 lângă master @Image1.
 - Furnizor: vezi `SURSA.md` (de confirmat în Mutual: spray DA/NU, ștecher US, cablu siguranță).
@@ -18,5 +18,32 @@
 - video2 „soțul pe scară vs robotul” — job 8628efc6
 - video3 „bunica + telecomanda, geam mare” — job 6939d25c
 
+## QA lot 1 (cadru cu cadru, 2 fps + prim-planuri)
+- video1 v1 (3aa918ab): ✅ femeia pune robotul, acesta rămâne lipit, LED-uri r/a/v, buton gri, cablu de siguranță + cablu la priză; finalul pe canapea e bun. ❌ planul 3 filmat DIN AFARĂ (vedem fața robotului, deci robotul ar sta pe exterior, dar câinele murdărește interiorul) → refăcut. ❌ urmele de labe arată ca niște ștampile/abțibilduri, nu ca urme reale de nas. ❌ steagul nu se vede.
+  - plan 3 refăcut (040c17b3, 5 s): ✅ cameră ÎNĂUNTRU, câinele adulmecă robotul care coboară — foarte bun. ❌ tot ștampile de labe (pe sticlă, în fundal), urma curată slab vizibilă.
+- video2 v1 (8628efc6): ✅ hook bun: scara se clatină, racleta cade pe iarbă, steag american pe verandă; deadpan-ul final e foarte bun. ❌ în planul 2 soțul apare în geam (e pe scară, are sens) și polenul e galben ca vopseaua. ❌ planul 3: polen galben-vopsea → refăcut.
+  - plan 3 refăcut (bdbb73e1, 5 s): ✅ praf realist, robotul urcă pe exterior, soțul jos lângă scară se uită în sus. ❌ geamul pare de la parter, nu de la etaj; urma curată slab vizibilă.
+- video3 v1 (6939d25c): ✅ cel mai bun. Prim-plan satisfăcător, bunica apasă telecomanda, plan lateral cu urma curată, finalul cu cuvinte încrucișate. ❌ steagul nu se vede; ❌ în ultimul plan robotul stă pe pervaz (nu pe geam) — acceptabil.
+- Nu vorbește nimeni → nu a fost nevoie de Whisper. Sunetele: zumzet de motor, fără muzică (ok).
+
 ## Ce merge
+- Blocul THE ROBOT + HOW IT MOVES (physics) cuvânt cu cuvânt în fiecare prompt → robotul identic cu master-ul în toate clipurile (pastilă albă, 3 LED-uri, buton gri, cabluri).
+- „the robot (its front with the button and the three LEDs facing the camera and the room)” + „Camera inside the room” → fizica corectă la planul refăcut.
+- Fișa ca @Image2 + cadrul cu personajul/câinele ca @Image3 la refaceri → același câine / același om.
+- Bunica + telecomanda = cel mai natural concept.
+
 ## Ce nu merge
+- „dog-nose smears and paw prints” → modelul desenează ștampile de labe identice. Data viitoare: „only cloudy greasy smudges, NO paw shapes at all”.
+- „dusty pollen-covered” → galben ca vopseaua. Data viitoare: „thin grey dust film and dried water spots”.
+- Urma curată din spatele robotului iese prea slabă la 480p → de cerut „the contrast between the clean stripe and the dirty glass is STRONG and obvious” + murdărie mai densă.
+- „second-floor window” în planul refăcut (fără casa întreagă în cadru) → a ieșit geam de parter. Trebuie „the whole house façade visible, the window clearly above the porch roof”.
+
+## Montaj
+- `montaj/mont_all.py` (stil Glidey: txt_ref.py CAP 41, emoji Apple, „This Will Be” cu refrenul la 31,6 s pe prima tăietură, CTA „Comment "SHINE" if you want one! 💚” în ultimele ~2,5 s). Muzica de Crăciun nu se mai folosește după 25 dec.
+- video1_FINAL: „My Lab vs. our patio door 🐶😩” → „So I got a robot to fix it 👀” → CTA. Planul 3 înlocuit cu refacerea.
+- video2_FINAL: „He said he'd do the windows himself 🙄” → „So I got a robot 😂” → CTA. Planul 3 înlocuit.
+- video3_FINAL: „Wait for it... 👀” → „Nana hasn't wiped a window in months 😎” → CTA.
+- Caption-uri: `montaj/captions.md` + `caption_videoN.txt`. Board: `board/index.html` → https://claude.ai/artifact/HcqMy8eHBKVnNdYYJJHSJE
+
+## Cost (28 dec)
+master 2 + fișă 2 + logo 2 + 3 × Wan 3.0 Prime 480p 12 s (3 × 15) + 2 planuri refăcute 5 s (2 × 6,25) ≈ **63,5 cr**.
