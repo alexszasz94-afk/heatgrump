@@ -1,6 +1,21 @@
 # Robot de spălat geamuri — NOTE (ce merge / ce nu merge)
 
-## Status 28 dec 2026
+## ⚠️ SCHIMBARE 28 dec seara — produsul real de pe MUTUAL (mesaj MASTER/Szasz)
+- Furnizor UNIC: Mutual Dropship G202504858842, varianta **CCJ-14 intelligent water spray** (pozele în `product/mutual/`, detalii în `SURSA.md`).
+- Master-ul v1 (pastilă inventată) și fișa v1 au fost GREȘITE (alt design) → redenumite `product/*_v1_gresit.png`. Lotul 1 (video1-3 v1 + planuri refăcute) NU se mai folosește.
+- MASTER v2: `product/master.png` (job 85539c1e, refs = poze Mutual) — corp alb cu „talie”, fereastră neagră sus cu 3 led-uri mov/roșu/portocaliu, buton negru rotund FĂRĂ text, buton mic alb, duză albastră pe stânga, cablu negru.
+- FIȘA v2: `product/fisa-unghiuri.png` (job 617d8101) — față / spate cu 2 lavete rotunde / profil / pe geam cu spray din lateral + cablu de siguranță și alimentare negre / telecomandă neagră.
+- Lot 2 (v2, aceleași 3 concepte, prompturi corectate cu lecțiile lotului 1): `videoN/prompt_v2.txt`, joburi f4f7345d / 61a90fb9 / 6dd72181.
+
+## QA lot 2 (v2, produsul corect)
+- ✅ În toate 3 robotul = CCJ-14 (talie, fereastră neagră cu 3 led-uri, buton negru FĂRĂ text, duză albastră, cablu negru). Spray din lateral vizibil (v2, v3). Steagul se vede în toate 3.
+- video1 v2: ✅ urme de nas ca picături (fără ștampile de labe), femeia pune robotul, finalul pe canapea. ❌ planul 3 iar filmat din afară → refăcut (145db3b1, ref câine v2): ✅ cameră în casă, câinele adulmecă robotul care coboară — FOARTE BUN.
+- video2 v2: ✅ toată fațada cu 2 etaje, robotul pe geamul de la etaj, soțul jos lângă scară; scara se clatină, racleta cade. ❌ minor: în planul 2 soția pune robotul pe interiorul geamului (nu pe exterior) — 2 s, acceptat.
+- video3 v2: ✅ cel mai bun: prim-plan cu urma curată, telecomanda neagră, spray lateral, robotul rămâne pe geam la final. ❌ minor: amprenta copilului pare portocalie.
+- Lecție: „camera INSIDE the room” în clipul mare nu ajunge când câinele e în cadru — modelul tot pune camera afară. Merge doar ca plan separat cu „the backyard is what we see through the glass, NOT the room”.
+- Cost lot 2: master 2 + fișă 2 + 3 × 15 + 1 plan 5 s 6,25 ≈ **55 cr**. Total produs (lot 1 + lot 2) ≈ **119 cr**.
+
+## Status 28 dec 2026 (lot 1, ÎNLOCUIT)
 - Balance la start: 7.015,69 cr.
 - Brand (neverificat ca marcă): **clearclimb** (ales; „PaneGlide” respins de mine: seamănă cu Glidey), alternative: Shinebot, PaneBot. Pagini @clearclimb.home. Cuvânt de comentariu: **SHINE**. Logo: `brand/logo.png`.
 - MASTER: `product/master.png` (gpt_image_2 2K high, job 93ffc547) — pastilă albă lucioasă, 3 LED-uri roșu/albastru/verde sus, buton gri rotund la mijloc, bandă gri pe margine, buclă neagră sus cu cablu de siguranță alb, cablu de alimentare alb.
