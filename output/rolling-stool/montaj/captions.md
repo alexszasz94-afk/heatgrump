@@ -84,3 +84,13 @@ Dog moms, where do YOU brush your pup? 🐶👇 Comment "GLIDE" if you want one 
 Be honest, how do YOU clean under the fridge? 👇 Comment "GLIDE" if you want one 💚
 #cleaningtok #kneepain #backpain #over60 #cleaninghacks #kitchencleaning #giftformom
 — Split B: Mom's knees after cleaning day vs. now 🥹 Comment "GLIDE" for the link
+
+## Video 18 — „My sister:” (după reel-ul SCOOT)
+Which sister are you? Be honest 😂👇 Comment "GLIDE" if you need one 💚
+#sisters #sisterlove #cleaningtok #backpain #cleaninghacks #funny #relatable
+— Split B: Tag your sister who'd roll past you like this 😂 Comment "GLIDE" for the link
+
+## Video 19 — „My sister:” (varianta 2)
+Tag the sister who ALWAYS finds the easy way 😂👇 Comment "GLIDE" if you need one 💚
+#sisters #siblings #cleaningtok #backpain #homehacks #funnyvideos #relatable
+— Split B: Me on my knees, her on wheels 🙄😂 Comment "GLIDE" for the link
