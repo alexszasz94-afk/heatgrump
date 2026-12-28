@@ -27,3 +27,10 @@ Comment "PERCH" for the link 💚
 #perchy #canestool #themepark #grandma #familyvacation #giftforgrandma #walkingcane
 Split A: Grandma 1 – Theme park line 0 🎢 Tag who needs this for your next trip 👇
 Split B: Wrong answers only: why won't grandma share? 👇 Comment "PERCH" for the link
+
+## Video 5 — bunicul la coadă (refăcut, fără al doilea baston)
+Would YOUR grandpa use this or be too proud? 👀🦯
+Comment "PERCH" and we'll send you the link 💚
+#perchy #canestool #grandpa #giftfordad #seniorliving #walkingcane #longlines #lifehacks
+Split A: Grandpa just won the checkout line 😂 Tag someone whose knees hate lines 👇
+Split B: Be honest… would you sit in line too? 🪑 Comment "PERCH" for the link 💚
