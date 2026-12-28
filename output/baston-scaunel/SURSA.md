@@ -3,6 +3,17 @@
 Cercetare: 28 dec 2026. Produsul nostru: baston argintiu din aluminiu, mâner negru în T, se deschide într-un scăunel cu 3 picioare, șezut textil triunghiular negru, inel negru la mijloc, tălpi de cauciuc.
 Preț de vânzare plănuit: **49,99 $** (SUA).
 
+
+## 0. Pagina Mutual citită cu Playwright (28 dec, 20:10) — DATE OFICIALE
+Link: https://www.mutualdropship.com/product/detail/G202612356070 (pozele lor: `original/mutual/`)
+- Nume: „Retractable Cloth Cane Stool”, varianta „[Upgraded And Enlarged Seat Surface] Adjustable Cloth Cane Stool”, SKU G202612356070-0. Atribute: **Ordinary** / **Extra long size**.
+- Greutate colet: **950 g**. Procesare: 1–3 zile (96% din comenzi; altundeva scrie 3–5). **Livrare estimată: 6–12 zile lucrătoare.** Prețul și transportul apar doar cu „Get Quote” (cont logat).
+- Material: **oțel inoxidabil îngroșat** („thickened stainless steel”), nu aluminiu. Arată la fel (argintiu lucios).
+- Dimensiuni din pozele lor: **șezut 32 cm** lățime, **înălțimea șezutului 48 cm**. Baston închis: modelul reglabil („style two”) **70–90 cm**, cu **5 trepte** de înălțime (cel nereglabil: 82 cm).
+- Bastonul închis are pânza șezutului **atârnată pe lângă tuburi** sub mâner (e normal la produsul real). Șezutul are o curelușă neagră dedesubt.
+- **Sarcina maximă: NU e scrisă nicăieri** pe pagină („it can stably bear weight”, fără cifră). → nu promitem nicio greutate în reclame.
+- Pe pagina lor scrie „Falls are a serious concern…”, dar noi NU folosim mesaje medicale sau despre căderi.
+
 ## 1. Furnizori găsiți
 
 | Sursă | Link | Preț | Livrare SUA | Observații |

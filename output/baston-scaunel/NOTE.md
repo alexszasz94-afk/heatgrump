@@ -25,6 +25,8 @@
 - Pagina de descărcare: https://claude.ai/artifact/SVFDuMF55U9dnEWNFTcUBz (sursă `board/index.html`) (build: `python3 board/build.py 1,2,3,4 index.html`).
 - Cost lot 1: master 2 + fișă 2 + logo 2 + 4 × 18,75 = **~81 cr**.
 
+- 28 dec 20:10 (mesaj de la sesiunea principală): sursa e DOAR Mutual. Pagina citită cu Playwright: șezut 32 cm, înălțime 48 cm, baston 70–90 cm cu 5 trepte, oțel inox, 950 g, livrare 6–12 zile lucrătoare, sarcina maximă NESCRISĂ. Detalii în SURSA.md §0, pozele în `original/mutual/`. Master-ul făcut după poza lor principală se potrivește.
+
 ## Ce merge
 - Poza Mutual ca referință pentru master → produsul a ieșit identic din prima (3 picioare, inel, șezut triunghiular, mâner T).
 - Blocul de produs cu „OPENING: presses the small black button, the three silver tubes swing apart at the black ring like a camera tripod” → deschiderea iese corectă și credibilă în toate 4.
