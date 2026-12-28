@@ -43,7 +43,7 @@
 - video1_FINAL: „My Lab vs. our patio door 🐶😩” → „So I got a robot to fix it 👀” → CTA. Planul 3 înlocuit cu refacerea.
 - video2_FINAL: „He said he'd do the windows himself 🙄” → „So I got a robot 😂” → CTA. Planul 3 înlocuit.
 - video3_FINAL: „Wait for it... 👀” → „Nana hasn't wiped a window in months 😎” → CTA.
-- Caption-uri: `montaj/captions.md` + `caption_videoN.txt`. Board: `board/index.html`.
+- Caption-uri: `montaj/captions.md` + `caption_videoN.txt`. Board: `board/index.html` → https://claude.ai/artifact/HcqMy8eHBKVnNdYYJJHSJE
 
 ## Cost (28 dec)
 master 2 + fișă 2 + logo 2 + 3 × Wan 3.0 Prime 480p 12 s (3 × 15) + 2 planuri refăcute 5 s (2 × 6,25) ≈ **63,5 cr**.
