@@ -54,3 +54,18 @@ Problem or solution, which one is your Saturday? 👇 Comment "GLIDE" if you wan
 Tag the grandma who will NOT stop gardening 🌺👇 Comment "GLIDE" if you want one 💚
 #gardening #grandma #gardentok #kneepain #giftformom #giftforgrandma #flowergarden
 — Split B: Her knees finally said thank you 😂🌺 Comment "GLIDE" for the link
+
+## Video 12 — soțul a furat scaunul
+Does your husband steal your stuff too or just mine? 🙄👇 Comment "GLIDE" if you want one 💚
+#husbandwife #marriedlife #cleaningtok #funnycouple #homehacks #backpain #relatable
+— Split B: Bought it for the baseboards, lost it to the PlayStation 😂 Comment "GLIDE" for the link
+
+## Video 13 — cadou pentru mama
+Would YOUR mom laugh or love it? 😂👇 Comment "GLIDE" if you want one 💚
+#giftformom #momgift #giftideas #cleaningtok #momsofinstagram #backpain #mothersday
+— Split B: Weirdest gift I ever gave, best reaction ever 🥹 Comment "GLIDE" for the link
+
+## Video 14 — baia fără dureri de spate
+What's the WORST chore for your back? Wrong answers only 👇 Comment "GLIDE" if you want one 💚
+#bathroomcleaning #cleaningtok #cleaninghacks #backpain #over50 #cleanwithme #homehacks
+— Split B: Bathroom day used to wreck my back 😩 not anymore Comment "GLIDE" for the link

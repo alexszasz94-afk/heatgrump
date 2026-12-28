@@ -50,3 +50,9 @@
 - Video 10 copie reel 2 (blondă 47, mașina de vase + mașina de spălat), job cd0ac5a1 ✅; ❌ minor: în prim-planul de la final baza pare să aibă 5 brațe.
 - Video 11 unghi nou: bunica în grădină, „My knees thank me.” (Whisper ✅), job 17ae0e8e; ❌ minor: o manetă mică sub șezut și un spătar puțin mai înalt.
 - Cost lot 3: 3 × 30 = 90 cr. Total produs ≈ 336 cr.
+
+## Lot 4 (28 dec) — 3 videouri, board separat (board/board3.html)
+- Video 12 soțul fură scaunul, „It's mine now.” (Whisper ✅), job f929a96d ✅
+- Video 13 cadou pentru mama, „Okay, I love it.” ✅ (Whisper nu prinde „a... chair?”), job 26350f44 ✅
+- Video 14 baia (cadă, toaletă, dulap), job 4ef4e164 ✅
+- Cost lot 4: 90 cr. Total produs ≈ 426 cr.
