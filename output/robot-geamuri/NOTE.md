@@ -78,3 +78,13 @@ master 2 + fișă 2 + logo 2 + 3 × Wan 3.0 Prime 480p 12 s (3 × 15) + 2 planur
 - ✅ Soluție v2 (a0c0527a, 847812cb): „flat, uniform, matte grey-white film of dust and dried water spots… NOT brown, NOT hair, NOT straw, NOT fibers, NOT a halo” → praf realist, dâra curată arată camera/strada, spray vizibil, un singur cablu. FOLOSIT.
 - FINAL: `montaj/pvs1_FINAL.mp4`, `montaj/pvs2_FINAL.mp4` (18,7 s). Board probă: `board/board2.html` → https://claude.ai/artifact/Q6tmgdU2KC8qiWfp3xhzFZ
 - Cost lot 3: 47,5 + 2 soluții refăcute 25 = **72,5 cr**. Total produs ≈ 191 cr.
+
+## Lot 3 v2 — după feedback Szasz („logică, mărime, curățare mai vizibilă, hook mai wow, spray cu logică”)
+- Analiză completă: `ANALIZA_pvs_v1.md`.
+- HOOK v2 (wow): pvs1 (d2b4c137) — scara alunecă de la etaj, rămâne atârnat de streașină, cade în tufiș ✅. pvs2 (67e570ce) — scaun pus pe măsuță, se răstoarnă, zboară pe canapea, reviste împrăștiate ✅ (❌ minor: murdăria de sus pe geam arată maronie).
+- SOLUȚIE v3 cu cadrul din hook ca @Image2 (același loc) + bloc `blocks_pvs_v2.txt` (mărime fixă, spray pe sticla din FAȚA robotului pe direcția de mers, pată udă → ștergere, rânduri orizontale):
+  - pvs1 (56eff07f): ✅ prim-planul perfect logic (spray → pată udă pe geam → robotul o șterge → se vede dormitorul). ❌ time-lapse-ul cu 2 roboți → TĂIAT; final cu bunicul și degetul mare ✅.
+  - pvs2 (8c534776): ✅ prim-planul cu pata udă + picături care curg + fereastra limpede. ❌ time-lapse robot deformat + bunicul ALB la final → tăiat; final nou (27d2fdfc) cu fața din hook ca referință ✅ același bunic, aceeași cameră.
+- Lecție: „time-lapse” în cadru larg → apar 2 roboți / robot deformat; nu mai folosi. Pentru persoana din final dă cadrul cu FAȚA lui ca referință.
+- FINAL: `montaj/pvs1_v2_FINAL.mp4` (15,2 s), `montaj/pvs2_v2_FINAL.mp4` (17,2 s). Board probă actualizat.
+- Cost v2: 2 hook-uri 12,5 + 2 soluții 25 + final 5 = 42,5 cr. Total produs ≈ 234 cr.

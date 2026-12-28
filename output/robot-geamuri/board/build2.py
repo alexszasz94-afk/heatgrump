@@ -14,7 +14,7 @@ cards=""
 for n in NUMS:
     c=caps[n]
     cards+=f'''<article class="card"><img src="{b(f'p{n}.jpg')}" alt="Video {n}"><div class="body"><h3>Video {n}</h3><p class="t">{e(c['t'])}</p>
-<a class="dl" href="{GH}montaj/pvs{n}_FINAL.mp4">Descarcă MP4</a>
+<a class="dl" href="{GH}montaj/pvs{n}_v2_FINAL.mp4">Descarcă MP4</a>
 <p class="lbl">Caption</p><pre id="c{n}">{e(c['a'])}</pre><button data-c="c{n}">Copiază caption</button>
 <p class="lbl">Varianta B</p><pre id="b{n}">{e(c['b'])}</pre><button data-c="b{n}">Copiază varianta B</button></div></article>'''
 about="clearclimb is a window-cleaning robot that does the glass for you. It sticks to the window, sprays a fine mist and wipes in neat lanes, top to bottom, while you stay off the ladder. Works on sliding doors, picture windows and second-floor glass, with a safety rope and a remote. Made for real homes, dog noses and kids' fingerprints included."
