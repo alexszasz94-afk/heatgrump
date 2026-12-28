@@ -21,6 +21,9 @@ V={
 12:(3,[(0,[T1("Bought this for cleaning... :1f9fc:",0.20)]),(3,[T1("he had other plans :1f644::1f602:",0.20)]),(12.5,[T1(CTA[0])])]),
 13:(3,[(0,[T1("Got my mom the|weirdest gift :1f381::1f602:",0.20)]),(5,[T1("Now she won\u2019t|stop cleaning :1f62d:",0.20)]),(12.8,[T1(CTA[0])])]),
 14:(3,[(0,[T1("Cleaning the bathroom|at 50 be like :1f629:",0.20)]),(3,[T1("Vs. now :1f60c::1f9fd:",0.20)]),(12.5,[T1(CTA[0])])]),
+15:(3,[(0,[T1("Painting baseboards on|your knees be like :1f629:",0.20)]),(3,[T1("Work smarter|not harder :1f60e::1f3a8:",0.20)]),(12.5,[T1(CTA[0])])]),
+16:(3,[(0,[T1("Brushing my dog|on the floor :1f629:",0.20)]),(3,[T1("Now we both|love brush day :1f436::1f49b:",0.20)]),(12.5,[T1(CTA[0])])]),
+17:(3,[(0,[T1("The Problem :1f616:",0.198)]),(3,[T1("Vs...",0.198)]),(4.5,[T1("Solution :1f60d::1f44c:",0.198)]),(10.5,[T1("No more kneeling :1f64c::1f9fd:",0.198)]),(13,[T1(CTA[0])])]),
 }
 CAP=41
 for n in [int(a) for a in sys.argv[1:]] or sorted(V):

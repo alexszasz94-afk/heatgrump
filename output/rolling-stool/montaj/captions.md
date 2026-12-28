@@ -69,3 +69,18 @@ Would YOUR mom laugh or love it? 😂👇 Comment "GLIDE" if you want one 💚
 What's the WORST chore for your back? Wrong answers only 👇 Comment "GLIDE" if you want one 💚
 #bathroomcleaning #cleaningtok #cleaninghacks #backpain #over50 #cleanwithme #homehacks
 — Split B: Bathroom day used to wreck my back 😩 not anymore Comment "GLIDE" for the link
+
+## Video 15 — vopsit plintele
+DIY dads, how are your knees doing? 😂👇 Comment "GLIDE" if you want one 💚
+#diy #homeimprovement #diydad #painting #baseboards #kneepain #renovation
+— Split B: Painted every baseboard in the house and my knees survived 😮‍💨 Comment "GLIDE" for the link
+
+## Video 16 — periatul câinelui
+Dog moms, where do YOU brush your pup? 🐶👇 Comment "GLIDE" if you want one 💚
+#goldenretriever #dogmom #doggrooming #dogsoftiktok #backpain #doglife #petcare
+— Split B: My back AND my dog say thank you 🐶💛 Comment "GLIDE" for the link
+
+## Video 17 — The Problem / Vs… / Solution (copie 3)
+Be honest, how do YOU clean under the fridge? 👇 Comment "GLIDE" if you want one 💚
+#cleaningtok #kneepain #backpain #over60 #cleaninghacks #kitchencleaning #giftformom
+— Split B: Mom's knees after cleaning day vs. now 🥹 Comment "GLIDE" for the link
