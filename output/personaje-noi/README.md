@@ -40,3 +40,8 @@ prompt cu vârstă, păr, ochi, haine simple, casă americană luminoasă. ID-ul
 | R20_vanzB | rodeo R20 | d0bb4ecc-3a58-4d50-a6f3-4ae0e6c2a5ce |
 | R21_cowgirl | rodeo R21 | 7eda2f57-8e4d-4a2a-995a-388ea4eec1d4 |
 | R22_vanz | rodeo R22 | 35f01086-e2c1-4855-a003-deb21120bb89 |
+| R23_prietenaA | rodeo R23 | c87d2995-7f2b-43e9-a2d4-762d38c9cb3a |
+| R23_prietenaB | rodeo R23 | 38cdc8c0-0967-4864-b3f0-7e1ad4713317 |
+| R24_vanz | rodeo R24 | 27dac638-4fbf-499e-99c5-e793c0e27373 |
+| R25_vanz | rodeo R25 | ad81a5e9-332a-4946-a790-3d0c191a2ad3 |
+| R25_mama | rodeo R25 | 73960730-85d0-4541-bc45-78e15cacaca2 |
