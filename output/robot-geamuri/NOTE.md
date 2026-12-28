@@ -62,3 +62,19 @@
 
 ## Cost (28 dec)
 master 2 + fișă 2 + logo 2 + 3 × Wan 3.0 Prime 480p 12 s (3 × 15) + 2 planuri refăcute 5 s (2 × 6,25) ≈ **63,5 cr**.
+
+## Lot 3 — Problem vs Solution (28 dec, cerut de Szasz)
+- Szasz: varianta CU SPRAY (mai wow) rămâne; robotul are UN SINGUR cablu din mufa de jos (în videourile vechi apăreau două) → bloc nou `blocks_pvs.txt`: „exactly ONE thin black cable… NO second cord, NO rope”. Ref: doar master-ul (fișa are 2 fire în panoul 4, nu se mai dă).
+- Efect de curățare mai wow: bloc `wow.txt` (geam FOARTE murdar, nor alb de ceață vizibil din duză, murdăria se înmoaie și curge, dâră curată strălucitoare, contrast uriaș).
+- Structură: HOOK 5 s „The Problem 😖” (bunicul cade cu scara) → UNBOXING de sus 4 s „Vs...” → SOLUȚIE 10 s „The Solution 😍👌” → CTA SHINE. Montaj `montaj/mont_pvs.py`.
+- pvs1: bunic alb, afară pe patio, cade cu scara în tufiș; soluția pe exteriorul geamului (priză exterioară). Joburi: hook 09c5b145, unbox ada03c77, soluție 6b83da1e.
+- pvs2: bunic afro-american, în casă, cade de pe scăunel pe canapea; soluția pe interior. Joburi: hook 9d698f47, unbox 806dc99d, soluție 7ae47954.
+- Cost: 2 × (5+4+10 s) × 1,25 ≈ 47,5 cr.
+
+### QA lot 3
+- ✅ Hook-uri foarte bune: pvs1 bunicul cade cu scara în tufiș (spray-ul zboară pe iarbă), pvs2 cade de pe scăunel pe canapea. Steag în ambele.
+- ✅ Unboxing de sus: cutie albă fără text, robotul corect, UN cablu încolăcit, telecomandă, lavete.
+- ❌ Soluție v1 (6b83da1e, 7ae47954): mizeria „thick grey-brown… dried muddy rain streaks… starts to run” → a ieșit ca PAIE/fire maronii, un „halou” în jurul robotului. NU mai folosi „muddy/brown/run in streaks”.
+- ✅ Soluție v2 (a0c0527a, 847812cb): „flat, uniform, matte grey-white film of dust and dried water spots… NOT brown, NOT hair, NOT straw, NOT fibers, NOT a halo” → praf realist, dâra curată arată camera/strada, spray vizibil, un singur cablu. FOLOSIT.
+- FINAL: `montaj/pvs1_FINAL.mp4`, `montaj/pvs2_FINAL.mp4` (18,7 s). Board probă: `board/board2.html` → https://claude.ai/artifact/Q6tmgdU2KC8qiWfp3xhzFZ
+- Cost lot 3: 47,5 + 2 soluții refăcute 25 = **72,5 cr**. Total produs ≈ 191 cr.
