@@ -56,3 +56,9 @@
 - Video 13 cadou pentru mama, „Okay, I love it.” ✅ (Whisper nu prinde „a... chair?”), job 26350f44 ✅
 - Video 14 baia (cadă, toaletă, dulap), job 4ef4e164 ✅
 - Cost lot 4: 90 cr. Total produs ≈ 426 cr.
+
+## Lot 5 (28 dec) — 3 videouri, board separat (board/board4.html)
+- Video 15: tatăl vopsește plintele (f2d3d5e5) ✅; ❌ minor: în unele planuri scaunul pare puțin mai înalt.
+- Video 16: periatul câinelui golden retriever (019181ed) ✅. Foarte bun, câinele adulmecă roțile.
+- Video 17: copie 3 după „Problem / Vs / Solution”, doamnă de 64 de ani la frigider și cuptor (f79eb7cf) ✅
+- Cost lot 5: 90 cr. Total produs ≈ 516 cr.
