@@ -18,6 +18,9 @@ V={
 9:(2.5,[(0,[T1("\u201cI can\u2019t clean anymore..|my back is done :1f616:\u201d",0.178),("Me:",0.328,"left")]),(10,[T1("No more back pain :1f979::2728:",0.20)]),(12.5,[T1(CTA[0])])]),
 10:(3,[(0,[T1("The Problem :1f616:",0.198)]),(3,[T1("Vs...",0.198)]),(4.5,[T1("Solution :1f60d::1f44c:",0.198)]),(10.5,[T1("No more kneeling :1f64c::1f9fd:",0.198)]),(13,[T1(CTA[0])])]),
 11:(3,[(0,[T1("Grandma\u2019s knees vs.|her flower garden :1f629:",0.20)]),(3,[T1("Now she gardens|sitting down :1f33a::1f60c:",0.20)]),(13,[T1(CTA[0])])]),
+12:(3,[(0,[T1("Bought this for cleaning... :1f9fc:",0.20)]),(3,[T1("he had other plans :1f644::1f602:",0.20)]),(12.5,[T1(CTA[0])])]),
+13:(3,[(0,[T1("Got my mom the|weirdest gift :1f381::1f602:",0.20)]),(5,[T1("Now she won\u2019t|stop cleaning :1f62d:",0.20)]),(12.8,[T1(CTA[0])])]),
+14:(3,[(0,[T1("Cleaning the bathroom|at 50 be like :1f629:",0.20)]),(3,[T1("Vs. now :1f60c::1f9fd:",0.20)]),(12.5,[T1(CTA[0])])]),
 }
 CAP=41
 for n in [int(a) for a in sys.argv[1:]] or sorted(V):
