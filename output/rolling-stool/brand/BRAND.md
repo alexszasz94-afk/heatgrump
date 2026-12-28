@@ -21,3 +21,8 @@ The low rolling seat that makes floor-level cleaning easy on your back and knees
 
 ## Facebook — About
 Glidey is a low rolling seat built for everything that happens close to the floor: baseboards, lower cabinets, under the sink, the car's wheels, the garden beds. Sit down, roll along, and get it done without kneeling or bending. Light enough to carry with one hand, with a soft cushion and a little backrest. Made for real homes and real backs.
+
+## Kit pagini (gata de copiat)
+- Poza de profil: `poza-profil.png` (iconul verde pe alb). Copertă Facebook: `coperta-facebook.png` (1640×624).
+- Facebook: Nume pagină **Glidey Home** · Categorie: **Home Goods Store** (a doua: Household Supplies) · Username: **@glidey.home**
+- Buton pagină: **Send Message**

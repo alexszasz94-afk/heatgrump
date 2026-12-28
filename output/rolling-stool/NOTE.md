@@ -19,6 +19,16 @@
 - ❌ minor: reacția de la 1–3 s e prea „plâns” (exagerată) — rămâne, e amuzantă.
 - FINAL: `montaj/video3_FINAL.mp4` — „Cleaning under the table with a toddler 😩” → „Mom hack I wish I knew sooner 🧼” → CTA.
 
+## Lot 2 (după trecerea pe Plus, 28 dec) — toate happy_wan 720p 15 s, ~30 cr
+- Video 1 „my back is done” vs Me (b2dc9810) ✅ Whisper „Ah...” + sunete; scaunul corect.
+- Video 4 bunicul în garaj (3bba0337) ✅ „Where was this 30 years ago?” exact; ❌ minor: spătarul pare puțin mai înalt decât la master în 2 planuri.
+- Video 5 POV plinte (28d7a0cf) ✅ linia de praf dispare, steag.
+- Video 6 reveal cu angajați + pânză roșie (846681bb) ✅ „Three, two, one. Woo!”; tricouri roșii fără ecuson/logo.
+- Video 7 după reel-ul 2 „Problem / Vs / Solution” (623f4f73) ✅ aceeași femeie în toate planurile.
+- Video 8 a doua copie a reel-ului 1, cu bărbat 60 vs fată 30 (d1324c71) ✅ „Oh, my back.”
+- Kit pagini: `brand/poza-profil.png` (760×760), `brand/coperta-facebook.png` (1640×624), About/Intro/categorie în BRAND.md și pe board.
+- Plan Higgsfield: Ultra → Plus ($49); top-up-ul s-a păstrat (8.010 cr după schimbare).
+
 ## Ce merge
 - Blocul PRODUS cu „Count of wheels: 4” + „REAL SIZE: seat at mid-shin height” → scaunul a ieșit corect și jos în ambele.
 - Un singur clip de 15 s cu planuri pe secunde, la Happy Wan 720p, ține aceeași persoană în toate planurile.
@@ -26,5 +36,17 @@
 - Muzica de Crăciun nu mai are sens după 25 dec → am folosit anotr-talk-to-you (veselă).
 
 ## Cost
-- master 2 + fișă 2 + logo 2 + 2 × happy_wan 720p 15 s (~30 cr) ≈ **66 cr** (de verificat în `transactions`).
+- master 2 + fișă 2 + logo 2 + 2 × happy_wan 720p 15 s (~30 cr) = **66 cr** (verificat). Lot 2: 6 × 30 = 180 cr. **Total produs: ~246 cr.**
 - Board: https://claude.ai/artifact/MQoAbfN4aPALn7xDKYvGHn (sursă board/index.html). Whisper video2: „Wait, what?!” ✅ + un „Thank you!” inventat la 5,5–9,5 s (acoperit de muzică).
+
+## Montaj v2 (28 dec, Szasz)
+- Emoji de iPhone (Apple) din `workflow-ugc/scripturi/emoji_apple/` (emoji-datasource-apple 64 px). `txt_original.py` le ia automat de acolo dacă există.
+- Muzică nouă: `heatgrump-studio/music/other/this-will-be.mp3` („This Will Be (An Everlasting Love)”). Refrenul „This will be” începe la 31,6 s și cade pe prima tăietură.
+- La videourile copiate după reel-urile lor (1, 8 după Dhdps9bR5LW și 7 după DhdXBxDxstC), textul e identic cu al lor (cuvinte, poziție, mărime CAP 41), doar emoji-urile sunt altele: 😖 / 🥹✨ / 😍👌 / 🙌🧽 / 💚. Script: `workflow-ugc/scripturi/txt_ref.py` (emoji inline cu :hex:, „Me:” aliniat la stânga), montaj `montaj/mont_all.py`.
+- La CAP 41, rândurile peste ~24 de caractere se împart pe 2 rânduri.
+
+## Lot 3 (28 dec) — 3 videouri, board separat (board/board2.html)
+- Video 9 copie reel 1 (latina 38 vs femeie 58, bucătărie bleumarin), job e8ba6bce ✅
+- Video 10 copie reel 2 (blondă 47, mașina de vase + mașina de spălat), job cd0ac5a1 ✅; ❌ minor: în prim-planul de la final baza pare să aibă 5 brațe.
+- Video 11 unghi nou: bunica în grădină, „My knees thank me.” (Whisper ✅), job 17ae0e8e; ❌ minor: o manetă mică sub șezut și un spătar puțin mai înalt.
+- Cost lot 3: 3 × 30 = 90 cr. Total produs ≈ 336 cr.
