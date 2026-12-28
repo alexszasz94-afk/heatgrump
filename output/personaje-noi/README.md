@@ -45,3 +45,5 @@ prompt cu vârstă, păr, ochi, haine simple, casă americană luminoasă. ID-ul
 | R24_vanz | rodeo R24 | 27dac638-4fbf-499e-99c5-e793c0e27373 |
 | R25_vanz | rodeo R25 | ad81a5e9-332a-4946-a790-3d0c191a2ad3 |
 | R25_mama | rodeo R25 | 73960730-85d0-4541-bc45-78e15cacaca2 |
+| R26_stil | rodeo R26 | 5f7ecfc5-4399-4835-8ca8-8dba828b8027 |
+| R27_patura | rodeo R27 | ec682bbd-8bd8-4373-b483-efce3abb221e |
