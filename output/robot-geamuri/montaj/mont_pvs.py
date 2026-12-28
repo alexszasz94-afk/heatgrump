@@ -6,8 +6,8 @@ MUS="/home/user/heatgrump/heatgrump-studio/music/other/this-will-be.mp3"; CH=31.
 TMP="/tmp/claude-0/s/027045259482/pvs"; os.makedirs(TMP,exist_ok=True)
 CTA="Comment \u201cSHINE\u201d if|you want one! :1f49a:"
 # (fisier, ss, to)
-RAW={1:[("pvs1/hook.mp4",0,5.0),("pvs1/unbox.mp4",0.2,3.9),("pvs1/solution_v2.mp4",0,10.0)],
-     2:[("pvs2/hook.mp4",0,5.0),("pvs2/unbox.mp4",0.2,3.9),("pvs2/solution_v2.mp4",0,10.0)]}
+RAW={1:[("pvs1/hook_v2.mp4",0,5.0),("pvs1/unbox.mp4",0.2,3.9),("pvs1/solution_v3.mp4",0,4.5),("pvs1/solution_v3.mp4",8.0,10.0)],
+     2:[("pvs2/hook_v2.mp4",0,5.0),("pvs2/unbox.mp4",0.2,3.9),("pvs2/solution_v3.mp4",0,4.5),("pvs2/ending.mp4",0,4.0)]}
 CY={1:0.198,2:0.198}
 for n in [int(a) for a in sys.argv[1:]] or [1,2]:
     parts=[];durs=[]
@@ -27,6 +27,6 @@ for n in [int(a) for a in sys.argv[1:]] or [1,2]:
         inputs+=["-i",p]; fc.append(f"[v{k}][{k+2}:v]overlay=0:0:enable='between(t,{t},{b-0.001})'[v{k+1}]")
     k=len(segs)
     fc.append(f"[0:a]aresample=48000,volume=0.9[a0];[1:a]aresample=48000,volume=0.6,afade=t=out:st={dur-1}:d=1[m];[a0][m]amix=inputs=2:duration=first:normalize=0[ao]")
-    out=f"{R}/montaj/pvs{n}_FINAL.mp4"
+    out=f"{R}/montaj/pvs{n}_v2_FINAL.mp4"
     subprocess.run(["ffmpeg","-v","error","-y",*inputs,"-filter_complex",";".join(fc),"-map",f"[v{k}]","-map","[ao]","-t",str(dur),"-c:v","libx264","-crf","18","-preset","veryfast","-pix_fmt","yuv420p","-c:a","aac",out],check=True)
     print("ok",n,round(dur,2),flush=True)
