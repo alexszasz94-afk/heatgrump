@@ -1,0 +1,38 @@
+# Baston care devine scăunel (brand: perchy) — NOTE (ce merge / ce nu merge)
+
+## Status 28 dec 2026
+- Produs din research Mutual 28 dec (scor 8/10): https://www.mutualdropship.com/product/detail/G202612356070 — 3,62 $, ~950 g, vânzare 49,99 $. Poza lor: `original/mutual-G202612356070.png` (urcată în Higgsfield: media ad592fd2).
+- Sursă și cifre reale: `SURSA.md` (sarcina maximă și transportul SUA NEVERIFICATE pentru modelul nostru → nu promitem cifre).
+- Brand: **perchy** (@perchy.home), cuvânt de comentariu **PERCH**. Texte în `brand/BRAND.md`, logo `brand/logo-perchy.png` (job 6870f8d3).
+- **MASTER** (job 0cf73cec): deschis ca scaun — 3 picioare argintii prin inelul negru, șezut triunghiular negru, tubul lung cu mâner T negru. ✅ identic cu poza Mutual.
+- **Fișă unghiuri** (job 509cfb49): închis ca baston / deschis / prim-plan mecanism (inel + buton). ✅
+- Bloc produs comun pentru toate prompturile: `product/BLOC-PRODUS.txt` (Count of legs: 3, Count of seats: 1, cum se deschide, cum stai pe el).
+
+## Lot 1 — 3 videouri Wan 3.0 Prime 480p, 15 s, enable_thinking (~18,75 cr fiecare)
+- Video 1: bunicul la coada de la casă (job 5aa6d47e) — „Wait... where'd you get that?” / „My granddaughter.”
+- Video 2: POV cadou pentru bunic (job 4a71c32a) — „A cane? I don't need a cane.” / „Okay. That's smart.”
+- Video 3: parada de Crăciun în orășel, bunica stă jos, soțul gelos (job 9f5133f3) — „You didn't get one for me?” / „Nope.”
+
+## Verificarea conceptului (înainte)
+- Coada lungă la supermarket: reală (oamenii 60+ chiar obosesc), produsul se folosește exact așa. ✅
+- Cadoul: bunicii primesc des bastoane cadou; reacția sceptică → convins e naturală. ✅
+- Parada: oamenii stau ore în picioare; scăunelul e exact pentru asta. ✅
+- Fizica: trepiedul stă pe 3 picioare, omul stă pe șezutul mic cu mânerul în față, între genunchi (așa se folosește real).
+
+- Video 4 (job 53639a50): parcul de distracții din Florida, „Grandma, can I sit?” / „Get your own.”, cu blocul de produs reparat (SEATED: tub argintiu gol).
+- Montaj: `montaj/mont.py` (TikTok Sans prin txt_ref.py, CAP 41, emoji Apple, muzica „This Will Be” cu refrenul la 31,6 s pe prima tăietură). Finale: `montaj/videoN_FINAL.mp4`. Caption-uri: `montaj/captions.md` + `caption_videoN.txt`.
+- QA complet: `ANALIZA-lot1.md`. Whisper ✅ la toate 4.
+- Pagina de descărcare: https://claude.ai/artifact/SVFDuMF55U9dnEWNFTcUBz (sursă `board/index.html`) (build: `python3 board/build.py 1,2,3,4 index.html`).
+- Cost lot 1: master 2 + fișă 2 + logo 2 + 4 × 18,75 = **~81 cr**.
+
+## Ce merge
+- Poza Mutual ca referință pentru master → produsul a ieșit identic din prima (3 picioare, inel, șezut triunghiular, mâner T).
+- Blocul de produs cu „OPENING: presses the small black button, the three silver tubes swing apart at the black ring like a camera tripod” → deschiderea iese corectă și credibilă în toate 4.
+- „Count of legs: 3” scris în blocul de produs ȘI în planul de deschidere → mereu 3 picioare.
+- Wan 3.0 Prime 480p, 15 s, enable_thinking: aceeași persoană în toate planurile, replicile exacte (Whisper ✅ 4/4).
+- Planul jos „low angle close-up at knee height” pentru deschidere = cel mai bun moment WTF.
+
+## Ce nu merge
+- ❌ Când persoana stă jos, pe tubul cu mâner atârnă o pânză neagră (ca bastonul închis din fișă) → pare că ține un al doilea baston. Fraza „this tube is BARE shiny silver… NO black fabric hanging on it… never holds a second cane” NU a reparat (video 4).
+  → Următorul pas: refac fișa cu vederea „închis” fără pânză atârnată (pânza strânsă pe tuburi cu o curelușă neagră) SAU dau doar master-ul (deschis) ca referință la planurile cu omul așezat.
+- ❌ minor: în planul „pe podea” de la video 1, modelul a pus bastonul închis în loc de trepied.
