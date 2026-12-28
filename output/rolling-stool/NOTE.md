@@ -38,3 +38,9 @@
 ## Cost
 - master 2 + fișă 2 + logo 2 + 2 × happy_wan 720p 15 s (~30 cr) = **66 cr** (verificat). Lot 2: 6 × 30 = 180 cr. **Total produs: ~246 cr.**
 - Board: https://claude.ai/artifact/MQoAbfN4aPALn7xDKYvGHn (sursă board/index.html). Whisper video2: „Wait, what?!” ✅ + un „Thank you!” inventat la 5,5–9,5 s (acoperit de muzică).
+
+## Montaj v2 (28 dec, Szasz)
+- Emoji de iPhone (Apple) din `workflow-ugc/scripturi/emoji_apple/` (emoji-datasource-apple 64 px). `txt_original.py` le ia automat de acolo dacă există.
+- Muzică nouă: `heatgrump-studio/music/other/this-will-be.mp3` („This Will Be (An Everlasting Love)”). Refrenul „This will be” începe la 31,6 s și cade pe prima tăietură.
+- La videourile copiate după reel-urile lor (1, 8 după Dhdps9bR5LW și 7 după DhdXBxDxstC), textul e identic cu al lor (cuvinte, poziție, mărime CAP 41), doar emoji-urile sunt altele: 😖 / 🥹✨ / 😍👌 / 🙌🧽 / 💚. Script: `workflow-ugc/scripturi/txt_ref.py` (emoji inline cu :hex:, „Me:” aliniat la stânga), montaj `montaj/mont_all.py`.
+- La CAP 41, rândurile peste ~24 de caractere se împart pe 2 rânduri.
