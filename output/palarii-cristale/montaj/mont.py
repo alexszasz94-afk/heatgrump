@@ -6,7 +6,7 @@ M=lambda i:f"{R}/montaj/muzica/{i}.m4a"
 CTA='Comment "HAT"|if you want one'
 V={
 1:([(0,7.0),(7.4,10.6),(11.0,13.6)],"Brand so small if you send us this reel|we might send you a hat :1f920:",M("Dhc6P7eR9Dm")),
-2:([(0,3.6),(4.0,7.5),(7.9,10.6),(11.0,14.2)],"The hat with|the secret sparkle :2728:",M("Dhg9tCEKrYZ")),
+2:([(0,3.6),(4.0,7.6),(7.9,10.7),(11.0,14.3)],"The hat with|the secret sparkle :2728:",M("Dhg9tCEKrYZ")),
 3:([(0,3.7),(3.95,6.6),(6.9,10.7),(11.0,14.0)],'"Nobody cares about that|sparkly hat" :1f60f:',M("Dhc5i6phpBQ")),
 4:([(0,2.7),(2.95,5.6),(5.9,8.5),(8.8,11.7),(12.0,14.6)],'"But where would you|even wear it?" :1f644:',M("DhX06Upuhk2")),
 5:([(0,3.9),(4.15,7.7),(8.0,10.8)],"POV: the sparkle only shows|when you tip your hat :1f1fa-1f1f8::2728:",M("Dhg9tCEKrYZ")),
