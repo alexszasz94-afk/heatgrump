@@ -41,6 +41,16 @@
 - Concluzie: pentru produsul ăsta folosim **Happy Wan 720p** (~30 cr / 15 s) + doar master-ul ca referință + blocul de geometrie din `video6/prompt.txt` (copiat în `product/BLOC-PRODUS-v3.txt`).
 - Board: video 6 e primul; videourile 1 și 5 sunt scoase.
 
+## Lot 2 (29 dec) — 5 videouri Happy Wan 720p 15 s în stilul video 6 (Szasz: „ți-a ieșit bine video 6, fă și restul la fel + 2 cu The Problem vs Solution”)
+- Toate cu DOAR master-ul ca referință + `product/BLOC-PRODUS-v3.txt`. Cereri: `product/req-lot2.json`.
+- Video 7 = refacerea lui 2 (cadou bunic), job 3e49d9a3 ✅ Whisper „A cane? I don't need a cane.” / „Okay, that's smart.”
+- Video 8 = refacerea lui 3 (parada), job 0befc40b ✅ „You didn't get one for me?” / „Nope.”
+- Video 9 = refacerea lui 4 (parc de distracții), job aa87080c ✅ „Grandma, can I sit?” / „Get your own.”; ❌ minor: când stă jos, mânerul e mai mult în spatele ei decât în față.
+- Video 10 = Problem / Vs / Solution: bunica la locul de joacă, toate băncile ocupate (job 459787c2) ✅ fără vorbe.
+- Video 11 = Problem / Vs / Solution: bunicul la meciul de baseball al nepotului (job 42ff9dc4) ✅ „Go, buddy!”; în fundal se aud strigăte din public (normal la meci, acoperite de muzică).
+- QA: mecanismul e corect în toate 5 (în profil se văd 3 picioare în X, tubul lung urcă oblic la mâner, fără stâlp central, fără al doilea baston); aspect real de iPhone.
+- Board: videourile 6–11 (cele vechi, 1–5, sunt scoase). Cost lot 2: 5 × ~30 = ~150 cr. **Total produs ≈ 280 cr.**
+
 ## Ce merge
 - Poza Mutual ca referință pentru master → produsul a ieșit identic din prima (3 picioare, inel, șezut triunghiular, mâner T).
 - Blocul de produs cu „OPENING: presses the small black button, the three silver tubes swing apart at the black ring like a camera tripod” → deschiderea iese corectă și credibilă în toate 4.
