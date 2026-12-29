@@ -109,3 +109,53 @@ Would you have grabbed one? Be honest 🛒👇 Comment "GLIDE" if you want one �
 Tag your coworker who would 100% do this 😂👇 Comment "GLIDE" if you want one 💚
 #nightshift #retaillife #coworkers #funnyvideos #worklife #cleaningtok #relatable
 — Split B: Restocking at 2am be like 🏎️😂 Comment "GLIDE" for the link
+
+## Video 23 — DON'T show this to your mom
+Your mom would do this too, admit it 😂👇 Comment "GLIDE" if you want one 💚
+#dontshowthistoyourmom #grandma #cleaningtok #backpain #funnyvideos #giftformom #relatable
+— Split B: Grandma found her new favorite toy 😭 Comment "GLIDE" for the link
+
+## Video 24 — The perfect gift for moms doesn't exi—
+Which mom in your life NEEDS this? Tag her 👇 Comment "GLIDE" if you want one 💚
+#giftformom #perfectgift #momgift #backpain #cleaningtok #giftideas #christmasgift
+— Split B: Best gift I ever gave my mom 🥹 Comment "GLIDE" for the link
+
+## Video 25 — He walked in on me cleaning like this
+Be honest… have YOU ever cleaned like this? 😭👇 Comment "GLIDE" if you want one 💚
+#cleaningtok #marriedlife #backpain #cleaninghacks #funnycouple #relatable #homehacks
+— Split B: Husband of the year for this one 😂 Comment "GLIDE" for the link
+
+## Video 26 — fail-ul cu echilibristica pe scaun
+Rate his landing 1-10 😭👇 Comment "GLIDE" if you want one 💚
+#fail #funnyfails #marriedlife #cleaningtok #husbandwife #funnyvideos #relatable
+— Split B: It's for the BASEBOARDS, Kevin 🙄😂 Comment "GLIDE" for the link
+
+## Video 27 — câinele trage scaunul
+Would YOUR dog do this? 😂🐶👇 Comment "GLIDE" if you want one 💚
+#goldenretriever #dogsoftiktok #funnydogs #cleaningtok #doglife #cleaninghacks #funnyvideos
+— Split B: Employee of the month, paid in treats 🐶😭 Comment "GLIDE" for the link
+
+## Video 28 — curățenie în timpul ședinței soțului
+Would you have kept a straight face? 😭👇 Comment "GLIDE" if you want one 💚
+#workfromhome #wfh #marriedlife #cleaningtok #funnycouple #zoomcall #relatable
+— Split B: He said "act normal" 🙄😂 Comment "GLIDE" for the link
+
+## Video 29 — „I can't clean anymore” + unboxing (după reel-ul GLIDELLA)
+Still cleaning on your knees? Be honest 😩👇 Comment "GLIDE" if you want one 💚
+#cleaningtok #backpain #unboxing #cleaninghacks #baseboards #homehacks #feelinggood
+— Split B: My back has never felt this good 😮‍💨 Comment "GLIDE" for the link
+
+## Video 30 — „I can't clean anymore” + unboxing (varianta 2)
+Tag the person in your house who needs this 😂👇 Comment "GLIDE" if you want one 💚
+#cleaningtok #backpain #dadlife #unboxing #cleaninghacks #homehacks #relatable
+— Split B: Dad on his knees, me on wheels 😌 Comment "GLIDE" for the link
+
+## Video 31 — Daughters DON'T walk… RUN (după reel-ul RIDE)
+Tag your mom 👇 would she love this or what? 😂 Comment "GLIDE" if you want one 💚
+#giftformom #momgift #cleaningtok #backpain #daughters #musthave #giftideas
+— Split B: Jk we make them, but your mom still needs one 💚 Comment "GLIDE" for the link
+
+## Video 32 — Daughters DON'T walk… RUN (varianta 2)
+Which daughter are you: the one who runs or the one who forgets? 😂👇 Comment "GLIDE" if you want one 💚
+#giftformom #daughters #cleaningtok #backpain #momlife #giftideas #relatable
+— Split B: Mom's back will thank you 🥹 Comment "GLIDE" for the link

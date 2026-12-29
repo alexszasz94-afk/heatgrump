@@ -35,3 +35,21 @@
 - Caption-uri: `montaj/captions.md`. Sursa: `SURSA.md` (produsul NU e încă găsit la furnizor).
 - Board: https://claude.ai/artifact/KYwJzX54xRzbgQtPXtPvyM (sursă `board/index.html`, build `python3 board/build.py`).
 - Cost: imagini 12 × 3,25 ≈ 39 cr + video 3 × 30 = 90 cr (cele 3 respinse au fost returnate) → **≈ 129 cr**.
+
+## Montaj v2 (29 dec, Szasz: „fără dead spaces, mai spectaculos”, piesa „Free Bird – Ludo Ozka Remix”)
+- `montaj/mont2.py` → `montaj/video{1,2,3}_FINAL.mp4` (8,4 / 7,9 / 9,6 s). Piesa: `muzica/free-bird-ludo-ozka.mp3`, de la 22,01 s (început de beat, după creșterea de energie de la ~21 s), 143,6 BPM; fiecare plan = număr întreg de bătăi → tăieturile cad pe beat.
+- Hook = momentul cel mai spectaculos, cu zoom 1,12: v1 jucăria sare în fața pisicii negre; v2 jucăria sare și pisica se sperie; v3 pisica portocalie sare în aer cu tatăl care râde în spate. Apoi povestea scurtă, finalul cu saltul/vânătoarea sub CTA. Whisper v3 final: „Get him, Tiger!” ✅.
+- Fața rămâne cea simplă (v2) — Szasz zice „nu se vede deloc că e Trump”; fața recognoscibilă e blocată de filtrul Higgsfield la video. Variante propuse: prim-plan cu poza v3 în montaj / filmare reală cu mostră / mascotă inventată — aștept decizia.
+
+## Montaj v3 (29 dec, Szasz: „muzica să înceapă cu partea de la început înainte de drop și după să fie primul drop”)
+- `montaj/mont3.py` (folosit acum; `mont2.py` = varianta cu hook la început). Muzica: piesa de la 3,0 s (intro), lipită cu crossfade 0,2 s la 19,82 s → primul drop (20,76 s în piesă) cade fix pe planul cu săritura: v1 la 4,18 s, v2 la 3,34 s, v3 la 2,93 s. Verificat: bass ~84 înainte → ~270 după drop.
+- Ordinea: povestea (punga, fața, floarea / tata se uită) pe intro → DROP pe săritura jucăriei și reacția pisicii (zoom 1,12) → vânătoare → saltul final sub CTA. Durate 8,4 / 7,9 / 10,5 s.
+
+## Lot câini (29 dec, Szasz: „fă cu câini, fă mai bune videourile și să comenteze MAGA mereu”) — Happy Wan 720p 15 s, fața simplă v2
+- Video 4 (job 14eea091): golden retriever + tata în fotoliu; Whisper „Sic 'em, buddy!” la 7,7 s ✅. Câinele prinde jucăria din aer și i-o duce tatălui.
+- Video 5 (job e9cfaca6): bulldog francez în bucătărie: se sperie la hop, o împinge cu nasul, o fugărește pe gresie, reverență în fața florii.
+- Video 6 (job 1ea7dd20): husky care „se ceartă” cu jucăria (urlet lung 4,5–6,4 s), apoi o atacă și o vânează pe covor.
+- Prompturi cu regula de logică nouă: în mână jucăria rămâne închisă; se deschide/sare singură doar pe podea; hop doar când se închid petalele. QA: respectată; ⚠️ minor: la câteva hop-uri sare până la botul câinelui (~35–40 cm).
+- Montaj `montaj/mont4.py` (toate 6 videourile): intro piesă → primul drop pe săritură; CTA nou peste tot: „Comment “MAGA” if you need it 🇺🇸”. Durate: v4 11,3 s, v5 8,8 s, v6 10,5 s (v1–v3 neschimbate ca tăieturi, doar CTA).
+- Caption-uri noi cu „MAGA”: `montaj/captions.md`. Board cu 6 reel-uri (câinii primii).
+- Cost lot câini: 3 × 30 = 90 cr. **Total produs ≈ 219 cr.**
