@@ -28,3 +28,12 @@
 
 ## Cost
 Imagini 3 (~12 cr) + 8 × Happy Wan 15 s + 7 s + 4 s ≈ 283 cr (balanța 6142 → 5859).
+
+## Lot 3 (29 dec, Szasz: „videouri mai bune… problem vs solution cu papuc tip UGG în care intră zăpada, Vs.. pe unboxing, solution showcase cum merge peste tot; un store hook bun; textul ca la salopetă”)
+- Text ca la salopetă (lot-psol): TikTok Sans, CAP 34, sus la 10,8%, „The problem: …” → „Vs..” pe unboxing → „The solution: 🤠”, fără CTA pe ecran (verificat suprapus peste r28p.png: identic).
+- Video 6 (job 2adf70a0) ✅ 12,4 s: papucii scurți se umplu de zăpadă la cutia poștală („Ugh, every time.”), unboxing pe canapea (1 cizmă în mână + 1 în cutie), apoi zăpadă adâncă, zloată, scări cu gheață, POV.
+- Video 7 (job 36bf8231) ✅ 12,2 s: plimbarea cu golden retrieverul, papucul intră în zloată („Oh, no, no, no.”), unboxing în bucătărie, apoi aceeași trecere prin zloată + plimbare.
+- Video 8 (job c3d78768) ✅ 13,4 s: store hook în raionul de încălțăminte: „Wait… these have fur inside?!”, probează o cizmă pe banca de probă (un pantof sport pe celălalt picior), „Get ’em!”, iese din parcare cu cizmele în picioare și cutia cu adidașii sub braț (după casă).
+- Ce merge: „OTHER FOOTWEAR … clearly different from the product: short, smooth, no embroidery, no lug sole” + „never in the same shot as the product” → papucii nu mai seamănă cu produsul. „PERSON (the same woman in EVERY shot, same clothes in every shot)” → continuitate. „right after checkout … carrying the open box with her sneakers inside” → logica de magazin.
+- Minor: la video 8, în oglindă are deja ambele cizme (pe bancă avea una) — se înțelege că a pus-o și pe a doua; la video 7 stă cu geaca pe ea în bucătărie (am cerut aceleași haine).
+- Cost lot 3: 3 × ~30 = ~90 cr.

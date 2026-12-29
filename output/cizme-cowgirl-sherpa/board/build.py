@@ -3,7 +3,7 @@ import base64,html,sys,subprocess,os
 R="/home/user/heatgrump/output/cizme-cowgirl-sherpa"
 GH="https://raw.githubusercontent.com/alexszasz94-afk/heatgrump/heatgrump-studio/output/cizme-cowgirl-sherpa/"
 NUMS=[int(x) for x in sys.argv[1].split(',')]
-TIT={1:"POV: cowgirl boot + slipper (stilul reel-ului)",2:"Store reveal: „Wait… what?!”",3:"Problem / Vs / Solution",4:"Don't show this to your sister…",5:"The perfect gift for her doesn't exi…"}
+TIT={6:"Problem / Vs / Solution: zăpada intră în papuci",7:"Problem / Vs / Solution: zloată la plimbarea cu câinele",8:"Store hook: „Wait… these have fur inside?!”",1:"POV: cowgirl boot + slipper (stilul reel-ului)",2:"Store reveal: „Wait… what?!”",3:"Problem / Vs / Solution",4:"Don't show this to your sister…",5:"The perfect gift for her doesn't exi…"}
 e=html.escape
 def b64(p,mime): return f"data:{mime};base64,"+base64.b64encode(open(p,'rb').read()).decode()
 cards=""
@@ -46,7 +46,7 @@ button:focus-visible,.dl:focus-visible{{outline:3px solid var(--a2);outline-offs
 .im{{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px;margin-bottom:20px}}.im img{{width:100%;border-radius:12px;display:block;background:#fff}}
 .ks{{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}}.k{{display:flex;flex-direction:column;gap:6px}}
 </style></head><body>
-<header class="band"><div class="w"><div><h1>snugspur: {len(NUMS)} reel-uri gata de postat</h1>
+<header class="band"><div class="w"><div><h1>snugspur: reel-uri gata de postat</h1>
 <p>Cizma western cu blană sherpa înăuntru. Fiecare video are textul pe ecran, muzica (Choosin’ Texas) și caption cu „Comment SPUR”. Descrierile încep cu Shop 👉 www.heatsnug.com.</p></div>
 <img class="lg" src="{b64(R+'/board/logo.jpg','image/jpeg')}" alt="Logo snugspur"></div></header>
 <section class="band"><div class="w"><h2>Videouri</h2><div class="g">{cards}</div></div></section>
