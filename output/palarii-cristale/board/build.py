@@ -6,7 +6,7 @@ e=html.escape
 def b(path,w=360):
     im=Image.open(path).convert("RGB"); im.thumbnail((w,w*2)); bf=io.BytesIO(); im.save(bf,"JPEG",quality=78)
     return "data:image/jpeg;base64,"+base64.b64encode(bf.getvalue()).decode()
-V=[(1,"Rodeo noaptea — „Brand so small…”","alb + roz"),(2,"Unboxing de lux cutia glintstar","alb + roz"),(3,"„Nobody cares about that sparkly hat” 😏","alb + roz"),(4,"Depozit — „But where would you even wear it?” mama + fiica","alb + roz"),(5,"America 250 — concert de 4 iulie","alb + roz")]
+V=[(6,"NOU · Store reveal 3-2-1 — „Cowgirls running to the store rn”","alb + roz"),(7,"NOU · „DON’T show this to a girl who loves country music…”","alb + roz"),(8,"NOU · „The perfect gift for her doesn’t exi…”","alb + roz"),(1,"Rodeo noaptea — „Brand so small…”","alb + roz"),(2,"Unboxing de lux cutia glintstar","alb + roz"),(3,"„Nobody cares about that sparkly hat” 😏","alb + roz"),(4,"Depozit — „But where would you even wear it?” mama + fiica","alb + roz"),(5,"America 250 — concert de 4 iulie","alb + roz")]
 cards=""
 for n,t,c in V:
     cap=open(f"{R}/montaj/caption_video{n}.txt").read().strip()
@@ -47,8 +47,8 @@ button:focus-visible,.dl:focus-visible{{outline:3px solid var(--p2);outline-offs
 .imgs{{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-bottom:14px}}.imgs .dl{{margin-top:8px}}.one{{max-width:520px}}
 .alt{{background:var(--panel);border-top:1px solid var(--line)}}.note{{color:var(--mute);font-size:14px}}
 </style></head><body>
-<header class="band hero"><div class="wrap top"><div><h1>glintstar: 5 reel-uri gata de postat</h1>
-<p class="lede">Pălăria cowgirl cu sclipirea ascunsă sub bor. Fiecare video are 10–13 s, text alb mic în stilul reel-urilor de referință, muzică și caption cu „Comment HAT”.</p></div>
+<header class="band hero"><div class="wrap top"><div><h1>glintstar: 8 reel-uri gata de postat</h1>
+<p class="lede">Pălăria cowgirl cu sclipirea ascunsă sub bor. Fiecare video are 11–13 s, text alb mic în stilul reel-urilor de referință, muzică și caption cu „Comment HAT”.</p></div>
 <img class="logo" src="{b(f'{R}/brand/logo-glintstar.png',480)}" alt="Logo glintstar"></div></header>
 <section class="band"><div class="wrap"><h2>Videouri</h2><div class="grid">{cards}</div>
 <p class="note">Muzica din montaj e sunetul reel-urilor de referință; la postare pe Instagram alege același sunet din aplicație.</p></div></section>

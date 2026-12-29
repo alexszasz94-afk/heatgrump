@@ -10,6 +10,14 @@
 - Finale `montaj/videoN_FINAL.mp4` (12,4–13,4 s). Lotul 1 cu 5 culori e mutat în `video/lot1-culori/` și `montaj/lot1-culori/`.
 - Cost lot 2: 3 imagini + 5 videouri ≈ 173 cr (balanța 5476,94 → 5304,19). **Total produs ≈ 376 cr.**
 
+## LOT 3 (29 dec seara) — lecțiile MASTER (reguli/11-lectii-scalare-100k.md) aplicate
+- Hook VIZUAL în 1–3 s → progresie → showcase; concepte dovedite; steag doar mic, departe (regula 18 dec); pe ecran DOAR textul de început (regula 24 dec), „Comment HAT” doar în caption.
+- V6 store reveal 3-2-1 în magazin western, perete de pălării cu dedesubtul roz, apoi dance hall (job 2169fa86) ✅ — „Cowgirls running to the / store rn 🏃‍♀️💨” (11,5 s)
+- V7 „DON'T show this to a girl who loves country music… 😭💖” — adolescenta deschide cutia, oglindă, concert (job 05965245) ✅ 12,3 s. ❌ minor: un brăduț mic în fundal.
+- V8 „The perfect gift for her doesn't exi… 😭🎁💖” — iubitul deschide cutia în bucătărie, apoi la rodeo (job e7073ecd) ✅ 11,7 s.
+- Emoji noi descărcate în `workflow-ugc/scripturi/emoji_apple/` (1f496, 1f497, 1fa77).
+- Cost lot 3 + welcome: ~3 × 30 + 4 poze ≈ 110 cr.
+
 ---
 ## LOT 1 (5 culori, înlocuit)
 
