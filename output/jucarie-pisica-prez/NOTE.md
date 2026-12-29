@@ -40,3 +40,7 @@
 - `montaj/mont2.py` → `montaj/video{1,2,3}_FINAL.mp4` (8,4 / 7,9 / 9,6 s). Piesa: `muzica/free-bird-ludo-ozka.mp3`, de la 22,01 s (început de beat, după creșterea de energie de la ~21 s), 143,6 BPM; fiecare plan = număr întreg de bătăi → tăieturile cad pe beat.
 - Hook = momentul cel mai spectaculos, cu zoom 1,12: v1 jucăria sare în fața pisicii negre; v2 jucăria sare și pisica se sperie; v3 pisica portocalie sare în aer cu tatăl care râde în spate. Apoi povestea scurtă, finalul cu saltul/vânătoarea sub CTA. Whisper v3 final: „Get him, Tiger!” ✅.
 - Fața rămâne cea simplă (v2) — Szasz zice „nu se vede deloc că e Trump”; fața recognoscibilă e blocată de filtrul Higgsfield la video. Variante propuse: prim-plan cu poza v3 în montaj / filmare reală cu mostră / mascotă inventată — aștept decizia.
+
+## Montaj v3 (29 dec, Szasz: „muzica să înceapă cu partea de la început înainte de drop și după să fie primul drop”)
+- `montaj/mont3.py` (folosit acum; `mont2.py` = varianta cu hook la început). Muzica: piesa de la 3,0 s (intro), lipită cu crossfade 0,2 s la 19,82 s → primul drop (20,76 s în piesă) cade fix pe planul cu săritura: v1 la 4,18 s, v2 la 3,34 s, v3 la 2,93 s. Verificat: bass ~84 înainte → ~270 după drop.
+- Ordinea: povestea (punga, fața, floarea / tata se uită) pe intro → DROP pe săritura jucăriei și reacția pisicii (zoom 1,12) → vânătoare → saltul final sub CTA. Durate 8,4 / 7,9 / 10,5 s.

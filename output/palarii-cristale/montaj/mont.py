@@ -13,20 +13,34 @@ V={
 6:([(0.3,3.1),(3.3,6.9),(7.2,8.8),(11.0,14.5)],"Cowgirls running to the|store rn :1f3c3-200d-2640-fe0f::1f4a8:",M("Dhc5i6phpBQ")),
 7:([(0,6.9),(7.3,9.2),(11.0,14.5)],"DON\u2019T show this to a girl|who loves country music\u2026 :1f62d::1f496:",M("Dhg9tCEKrYZ")),
 8:([(0.8,2.8),(3.0,7.1),(7.4,9.2),(10.7,14.5)],"The perfect gift for her|doesn\u2019t exi\u2026 :1f62d::1f381::1f496:",M("Dhc5i6phpBQ")),
+9:([(0,2.8),(2.95,6.8),(7.0,10.1),(10.4,13.8)],"He said I have enough|cowboy hats\u2026 :1f644:",M("Dhc5i6phpBQ")),
+10:([(0,3.8),(4.0,5.8),(6.0,11.0),(11.2,13.8)],{0:"The Problem :1f629:",1:"Vs\u2026",2:"Solution :1f60d::2728:"},M("Dhg9tCEKrYZ")),
 }
-NOCTA={6,7,8}  # regula 24 dec: doar textul de început pe tot videoul
+NOCTA={6,7,8,9,10}  # regula 24 dec: doar textul de început pe tot videoul
 def run(n,segs,txt,mus,src=None,cta_on=True):
     vid=src or f"{R}/video/v{n}/raw.mp4"; out=f"{R}/montaj/video{n}_FINAL.mp4"
     dur=sum(b-a for a,b in segs); cta=dur-2.6; fc=[]; cat=""
     for i,(a,b) in enumerate(segs):
         fc.append(f"[0:v]trim={a}:{b},setpts=PTS-STARTPTS,scale=1080:1920:flags=lanczos,fps=30,setsar=1[sv{i}];[0:a]atrim={a}:{b},asetpts=PTS-STARTPTS,aresample=48000[sa{i}]"); cat+=f"[sv{i}][sa{i}]"
     fc.append(f"{cat}concat=n={len(segs)}:v=1:a=1[v0][a0r]")
-    p1,p2=f"{TMP}/v{n}_h.png",f"{TMP}/v{n}_c.png"
-    subprocess.run(["python3",T,p1,"0.5","46",txt],check=True); subprocess.run(["python3",T,p2,"0.5","46",CTA],check=True)
     if not cta_on: cta=dur+1
-    fc.append(f"[v0][2:v]overlay=0:0:enable='lt(t,{cta:.3f})'[v1];[v1][3:v]overlay=0:0:enable='gte(t,{cta:.3f})'[v2]")
+    texts=txt if isinstance(txt,dict) else {0:txt}
+    starts=[0]
+    for a,b in segs: starts.append(starts[-1]+b-a)
+    keys=sorted(texts); ov=[]
+    for j,k in enumerate(keys):
+        t0=starts[k]; t1=starts[keys[j+1]] if j+1<len(keys) else cta
+        ov.append((texts[k],t0,min(t1,cta)))
+    if cta_on: ov.append((CTA,cta,dur+1))
+    imgs=[]
+    for i,(t,a,b2) in enumerate(ov):
+        p=f"{TMP}/v{n}_{i}.png"; subprocess.run(["python3",T,p,"0.5","46",t],check=True); imgs.append(p)
+    last="v0"
+    for i,(t,a,b2) in enumerate(ov):
+        fc.append(f"[{last}][{i+2}:v]overlay=0:0:enable='between(t,{a:.3f},{b2-0.001:.3f})'[o{i}]"); last=f"o{i}"
+    fc.append(f"[{last}]null[v2]")
     fc.append(f"[a0r]volume=0.35[a0];[1:a]aresample=48000,volume=1.0,afade=t=in:d=0.3,afade=t=out:st={dur-1}:d=1[m];[a0][m]amix=inputs=2:duration=first:normalize=0[ao]")
-    subprocess.run(["ffmpeg","-v","error","-y","-i",vid,"-stream_loop","-1","-i",mus,"-i",p1,"-i",p2,"-filter_complex",";".join(fc),"-map","[v2]","-map","[ao]","-t",f"{dur:.3f}","-c:v","libx264","-crf","18","-preset","veryfast","-pix_fmt","yuv420p","-c:a","aac","-movflags","+faststart",out],check=True)
+    subprocess.run(["ffmpeg","-v","error","-y","-i",vid,"-stream_loop","-1","-i",mus,*sum([["-i",p] for p in imgs],[]),"-filter_complex",";".join(fc),"-map","[v2]","-map","[ao]","-t",f"{dur:.3f}","-c:v","libx264","-crf","18","-preset","veryfast","-pix_fmt","yuv420p","-c:a","aac","-movflags","+faststart",out],check=True)
     print("ok",n,round(dur,2),"s",flush=True)
 if __name__=="__main__":
     for n in [int(a) for a in sys.argv[1:]] or sorted(V): run(n,*V[n],cta_on=n not in NOCTA)
