@@ -33,9 +33,15 @@ V={
 24:(2,[(0,[T1("The perfect gift for moms|with back pain doesn\u2019t exi\u2014 :1f381::1f62d:",0.20)]),(12.3,[T1(CTA[0])])]),
 25:(2.5,[(0,[T1("He walked in on me|cleaning like this :1f62d::1f602:",0.20)]),(12.3,[T1(CTA[0])])]),
 26:(3,[(0,[T1("Bought it for cleaning..|he bought it for THIS :1f62d::1f602:",0.20)]),(12.3,[T1(CTA[0])])]),
+27:(2.3,[(0,[T1("My dog does the|cleaning now :1f62d::1f436:",0.20)]),(8.8,[T1(CTA[0])])]),
+28:(4,[(0,[T1("Me cleaning during my|husband\u2019s work call :1f62d::1f602:",0.20)]),(12.5,[T1(CTA[0])])]),
+29:(3,[(0,[T1("\u201cI can\u2019t clean anymore my|back is done :1f616:\u201d",0.212),("Me:",0.343,"left")])]),
+30:(3,[(0,[T1("\u201cI can\u2019t clean anymore my|back is done :1f616:\u201d",0.212),("Me:",0.343,"left")])]),
+31:(3.8,[(0,[T1("Daughters DON\u2019T walk...|RUN to Target! :1f602::1f9fd:",0.184)]),(3.8,[T1("Jk! We actually|make them! :1f49a:",0.184)]),(6.95,[T1("It\u2019s a rolling stool designed|to clean low places :1f49a:",0.184)]),(9.55,[T1("Comment \u201cGLIDE\u201d to get|yours! :1f60d::1f9fd:",0.184)])]),
+32:(4,[(0,[T1("Daughters DON\u2019T walk...|RUN to Target! :1f602::1f9fd:",0.184)]),(4,[T1("Jk! We actually|make them! :1f49a:",0.184)]),(7,[T1("It\u2019s a rolling stool designed|to clean low places :1f49a:",0.184)]),(9.5,[T1("Comment \u201cGLIDE\u201d to get|yours! :1f60d::1f9fd:",0.184)])]),
 }
 # per-video overrides: (music, start, cap, music_vol, raw_vol, max_dur)
-OVR={18:("/home/user/heatgrump/heatgrump-studio/music/other/scoot-reel-audio.mp3",0,50,1.0,0.4,10.46),19:("/home/user/heatgrump/heatgrump-studio/music/other/scoot-reel-audio.mp3",0,50,1.0,0.4,10.46)}
+OVR={31:("/home/user/heatgrump/heatgrump-studio/music/other/ride-reel-audio.mp3",0,41,1.0,0.4,13.3),32:("/home/user/heatgrump/heatgrump-studio/music/other/ride-reel-audio.mp3",0,41,1.0,0.4,13.3),29:("/home/user/heatgrump/heatgrump-studio/music/other/glidella-reel-audio.mp3",0,48,1.0,0.4,13.07),30:("/home/user/heatgrump/heatgrump-studio/music/other/glidella-reel-audio.mp3",0,48,1.0,0.4,13.07),18:("/home/user/heatgrump/heatgrump-studio/music/other/scoot-reel-audio.mp3",0,50,1.0,0.4,10.46),19:("/home/user/heatgrump/heatgrump-studio/music/other/scoot-reel-audio.mp3",0,50,1.0,0.4,10.46)}
 CAP=41
 for n in [int(a) for a in sys.argv[1:]] or sorted(V):
     cut,segs=V[n]; vid=f"{R}/video{n}/raw_cut.mp4" if os.path.exists(f"{R}/video{n}/raw_cut.mp4") else f"{R}/video{n}/raw.mp4"; out=f"{R}/montaj/video{n}_FINAL.mp4"
@@ -45,7 +51,7 @@ for n in [int(a) for a in sys.argv[1:]] or sorted(V):
     for i,(t,ovs) in enumerate(segs):
         a=t; b=segs[i+1][0] if i+1<len(segs) else dur+1
         for j,(txt,cy,al) in enumerate(ovs):
-            p=f"{TMP}/v{n}_{i}_{j}.png"; subprocess.run(["python3",T,p,str(cy),str(cap),txt,al,"0.135"],check=True)
+            p=f"{TMP}/v{n}_{i}_{j}.png"; subprocess.run(["python3",T,p,str(cy),str(cap),txt,al,"0.17" if n in (29,30) else "0.135"],check=True)
             inputs+=["-i",p]; fc.append(f"[v{k}][{k+2}:v]overlay=0:0:enable='between(t,{a},{b-0.001})'[v{k+1}]"); k+=1
     fc.append(f"[0:a]aresample=48000,volume={rv}[a0];[1:a]aresample=48000,volume={mv},afade=t=out:st={dur-1}:d=1[m];[a0][m]amix=inputs=2:duration=first:normalize=0[ao]")
     subprocess.run(["ffmpeg","-v","error","-y",*inputs,"-filter_complex",";".join(fc),"-map",f"[v{k}]","-map","[ao]","-t",str(dur),"-c:v","libx264","-crf","18","-preset","veryfast","-pix_fmt","yuv420p","-c:a","aac",out],check=True)

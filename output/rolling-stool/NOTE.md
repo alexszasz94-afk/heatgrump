@@ -88,3 +88,12 @@
 - Video 25 „He walked in on me cleaning like this”: ea e întinsă pe burtă sub cuptor, „What are you doing?” → scaunul → „Where has this been all my life?” (8bbac103) ✅
 - Video 26 (ideea lui Szasz): tipul stă în mâini pe scaun, scaunul alunecă și el cade în perne → soția: „That's not what it's for” (a15ace90) ✅. Căzătura pe perne a trecut de filtru.
 - Cost lot 8: 4 × 30 = 120 cr. Total produs ≈ 770 cr.
+
+## Lot 9 (29 dec) — board/board8.html
+- Video 27: câinele trage scaunul pe hol, „best employee of the month” (43c6e0ae) ✅
+- Video 28: soția trece în viteză în spatele soțului în timpul ședinței pe Zoom (c70c4669) ✅
+- Video 29 și 30: copie a reel-ului GLIDELLA (Dhgo6oONUlz; analiza în original4/), unboxing la 3 s, un singur text pe tot videoul + „Me:”, muzica lor „Feeling Good” (28944b0c, 187185f5) ✅. CAP 48, „Me:” la x 0.17.
+- Video 31 și 32: copie a reel-ului RIDE (Dhg-L2GRKMj; original5/) „Daughters DON'T walk... RUN to Target!” → „Jk! We actually make them!” — aici „Target” e ok pentru că imediat urmează „Jk”, deci nu e afirmație falsă. Masa cu 10 scaune a ieșit corect (dd1b196d, 1fb526f2) ✅. Textele sincronizate pe tăieturi (31: 3,8 / 6,95 / 9,55 s).
+- Cost lot 9: 2×30 + 2×26 + 2×26 ≈ 164 cr. Total produs ≈ 935 cr.
+- Video 27 v2: tăiat 2,3–5,875 s (omul ieșea pe jumătate din cadru + mână „plutitoare” fără corp în prim-planul cu plinta) → 11,5 s, `video27/raw_cut.mp4`.
+- Video 29 și 30 v2: scos unboxing-ul (scaunul apărea întors, glitch-uri): 29 tăiat 2,80–5,375 s, 30 tăiat 2,92–5,375 s → ~10,5 s.
