@@ -6,13 +6,13 @@ e=html.escape
 def b(path,w=360):
     im=Image.open(path).convert("RGB"); im.thumbnail((w,w*2)); bf=io.BytesIO(); im.save(bf,"JPEG",quality=78)
     return "data:image/jpeg;base64,"+base64.b64encode(bf.getvalue()).decode()
-V=[(1,"Rodeo noaptea — „Brand so small…”","alb + roz"),(2,"Unboxing de lux cutia glintstar","negru + argintiu"),(3,"„Nobody cares about that sparkly hat” 😏","alb + roz"),(4,"Depozit — „But where would you even wear it?” mama + fiica","camel + turcoaz / roz + roz"),(5,"America 250 — concert de 4 iulie","alb + steag SUA")]
+V=[(1,"Rodeo noaptea — „Brand so small…”","alb + roz"),(2,"Unboxing de lux cutia glintstar","alb + roz"),(3,"„Nobody cares about that sparkly hat” 😏","alb + roz"),(4,"Depozit — „But where would you even wear it?” mama + fiica","alb + roz"),(5,"America 250 — concert de 4 iulie","alb + roz")]
 cards=""
 for n,t,c in V:
     cap=open(f"{R}/montaj/caption_video{n}.txt").read().strip()
     cards+=f'''<article class="card"><img src="{b(f'{R}/board/v{n}.jpg')}" alt="Cadru din video {n}"><div class="body"><h3>Video {n}</h3><p class="t">{e(t)}<br><span>Culoare: {e(c)}</span></p>
 <a class="dl" href="{GH}montaj/video{n}_FINAL.mp4">Descarcă MP4</a><p class="lbl">Caption</p><pre id="c{n}">{e(cap)}</pre><button data-c="c{n}">Copiază caption</button></div></article>'''
-M=[("alb-roz","Alb + roz"),("negru-argintiu","Negru + argintiu"),("camel-turcoaz","Camel + turcoaz"),("alb-america","Alb + steag SUA"),("roz-roz","Roz + roz")]
+M=[("v2-alb-roz/lateral","Lateral (ca la ei)"),("v2-alb-roz/dedesubt","Dedesubt: tot borul cu cristale roz"),("v2-alb-roz/fisa","Fișa de produs")]
 masters="".join(f'<figure><img src="{b(f"{R}/master/{f}.png",300)}" alt="Pălărie {e(l)}"><figcaption>{e(l)}</figcaption></figure>' for f,l in M)
 page=f'''<!DOCTYPE html><html lang="ro"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>glintstar reels</title>
@@ -44,7 +44,7 @@ button:focus-visible,.dl:focus-visible{{outline:3px solid var(--p2);outline-offs
 <img class="logo" src="{b(f'{R}/brand/logo-glintstar.png',480)}" alt="Logo glintstar"></div></header>
 <section class="band"><div class="wrap"><h2>Videouri</h2><div class="grid">{cards}</div>
 <p class="note">Muzica din montaj e sunetul reel-urilor de referință; la postare pe Instagram alege același sunet din aplicație.</p></div></section>
-<section class="band alt"><div class="wrap"><h2>Variantele de culoare</h2><div class="hats">{masters}<figure><img src="{b(f'{R}/brand/cutie-glintstar.png',300)}" alt="Cutia glintstar"><figcaption>Cutia glintstar</figcaption></figure></div></div></section>
+<section class="band alt"><div class="wrap"><h2>Fișa produsului: alb + roz, același design ca al lor</h2><div class="hats">{masters}<figure><img src="{b(f'{R}/brand/cutie-glintstar.png',300)}" alt="Cutia glintstar"><figcaption>Cutia glintstar</figcaption></figure></div></div></section>
 <script>{{document.querySelectorAll('button[data-c]').forEach(x=>x.addEventListener('click',async()=>{{try{{await navigator.clipboard.writeText(document.getElementById(x.dataset.c).textContent);x.textContent='Copiat ✓'}}catch(err){{x.textContent='Selectează textul și copiază'}}}}))}}</script>
 </body></html>'''
 open(f"{R}/board/index.html","w").write(page); print("ok",len(page))
