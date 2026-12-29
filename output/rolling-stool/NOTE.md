@@ -97,3 +97,5 @@
 - Cost lot 9: 2×30 + 2×26 + 2×26 ≈ 164 cr. Total produs ≈ 935 cr.
 - Video 27 v2: tăiat 2,3–5,875 s (omul ieșea pe jumătate din cadru + mână „plutitoare” fără corp în prim-planul cu plinta) → 11,5 s, `video27/raw_cut.mp4`.
 - Video 29 și 30 v2: scos unboxing-ul (scaunul apărea întors, glitch-uri): 29 tăiat 2,80–5,375 s, 30 tăiat 2,92–5,375 s → ~10,5 s.
+- Video 28 v2 (be0082ec): laptopul n-avea logică (ecranul era spre cameră) → refăcut cu „GEOMETRY” scrisă explicit: el se uită în laptop, camera din lateral, vedem spatele capacului ✅. v1 păstrat în `video28_v1/`.
+- Video 33 „Every mom over 50 NEEDS this” (reel ROLLI DhgLosBMrqS, original6/) 10 s, muzica lor, tăieturi identice (3,3/5,2/6/8 s) (30dd7d08) ✅. Cost lot: 28 v2 30 + 33 20 = 50 cr. Total produs ≈ 985 cr.
