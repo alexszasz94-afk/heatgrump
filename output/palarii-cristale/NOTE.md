@@ -1,5 +1,18 @@
 # Pălării cowgirl cu cristale sub bor — brand glintstar — NOTE (29 dec 2026)
 
+## ⭐ LOT 2 (actual) — DOAR alb + roz, același design ca al lor (Szasz: „trebuie să semene cu designul lor doar cu altă culoare, alb și roz”)
+- Fișa de produs făcută DIRECT din cadrele reel-urilor lor (`original/ref/ref_side.jpg` media cf0536b9, `ref_under_box.jpg` 8312d275, `ref_worn.jpg` a455b0e3), gpt_image_2_6: „EXACTLY the same design… ONLY THE COLORS CHANGE: white felt, pink crystals”.
+  - `master/v2-alb-roz/lateral.png` (job da14e1e2) — identic cu poza lor de pe pielea de vacă ✅
+  - `master/v2-alb-roz/dedesubt.png` (job 58e62a84) — cu fața în jos, tot borul roz ✅
+  - `master/v2-alb-roz/fisa.png` (job 292c24de) — 4 unghiuri ✅
+  - Bloc produs: `master/v2-alb-roz/BLOC-PRODUS.txt`. La video: referințe = lateral + dedesubt („SAME ONE hat from two angles”), + cutia la unboxing.
+- Videouri Happy Wan 720p 15 s: V1 rodeo 23ce93bc ✅ · V2 unboxing 58e52048 ✅ · V3 terasă 04ad4daf ✅ · V4 depozit mama+fiica 88fc07ff ✅ · V5 concert 4 iulie 568c6398 ✅ (planul cu artificii scurtat: în lumina scenei pălăria pare roz și deasupra).
+- Finale `montaj/videoN_FINAL.mp4` (12,4–13,4 s). Lotul 1 cu 5 culori e mutat în `video/lot1-culori/` și `montaj/lot1-culori/`.
+- Cost lot 2: 3 imagini + 5 videouri ≈ 158 cr. **Total produs ≈ 361 cr.**
+
+---
+## LOT 1 (5 culori, înlocuit)
+
 ## Status
 - Analiza reel-urilor de referință: `ANALIZA.md` (4 reel-uri descărcate cu yt-dlp în `original/`, cadre `*_cadre.jpg`).
 - Sursa: `SURSA.md` — Mutual (căutarea automată nu merge, pagina e JS) și AliExpress NEGĂSITE automat; comparabile: Windsor 17,97 $, Faire „Olivia” (doar sub bor). **Szasz caută manual.**
