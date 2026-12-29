@@ -22,6 +22,7 @@
 - V9 „He said I have enough|cowboy hats… 🙄” — raft plin de pălării simple, soțul se plânge, ea deschide cutia, el: „Okay… that one's different”, apoi dans (job 59dc5233) ✅ 13,2 s.
 - V10 Problem / Vs / Solution la concert — pălărie de paie simplă (clar alta, niciodată în același cadru), apoi pălăria noastră, fetele întreabă „Wait, where's that from?”, artificii (job 2db92057) ✅ 13,2 s. Texte: „The Problem 😩” / „Vs…” / „Solution 😍✨”.
 - `montaj/mont.py` acceptă acum și texte pe segmente (dict) — pentru Problem/Vs/Solution.
+- Board 2: https://claude.ai/artifact/5iDP5h7iJ2XURqUAc3gTdW (build: `python3 board/build.py 9,10 board2.html "glintstar: 2 reel-uri noi"`).
 - Cost lot 4: 2 × ~30 = ~60 cr.
 
 ---
