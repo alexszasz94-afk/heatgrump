@@ -29,6 +29,10 @@ V={
 20:(2.1,[(0,[T1("Cleaning enthusiasts|running to the store rn :1f3c3-200d-2640-fe0f::1f4a8:",0.20)]),(11.6,[T1(CTA[0])])]),
 21:(2.1,[(0,[T1("Cleaning enthusiasts|running to the store rn :1f3c3-200d-2640-fe0f::1f4a8:",0.20)]),(11.6,[T1(CTA[0])])]),
 22:(3,[(0,[T1("Store employees when|the new stock arrives :1f602::1f6de:",0.20)]),(12.5,[T1(CTA[0])])]),
+23:(2,[(0,[T1("DON\u2019T show this|to your mom :1f62d:",0.20)]),(12,[T1(CTA[0])])]),
+24:(2,[(0,[T1("The perfect gift for moms|with back pain doesn\u2019t exi\u2014 :1f381::1f62d:",0.20)]),(12.3,[T1(CTA[0])])]),
+25:(2.5,[(0,[T1("He walked in on me|cleaning like this :1f62d::1f602:",0.20)]),(12.3,[T1(CTA[0])])]),
+26:(3,[(0,[T1("Bought it for cleaning..|he bought it for THIS :1f62d::1f602:",0.20)]),(12.3,[T1(CTA[0])])]),
 }
 # per-video overrides: (music, start, cap, music_vol, raw_vol, max_dur)
 OVR={18:("/home/user/heatgrump/heatgrump-studio/music/other/scoot-reel-audio.mp3",0,50,1.0,0.4,10.46),19:("/home/user/heatgrump/heatgrump-studio/music/other/scoot-reel-audio.mp3",0,50,1.0,0.4,10.46)}
