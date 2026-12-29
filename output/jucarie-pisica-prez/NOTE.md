@@ -25,3 +25,13 @@
 - Video 2 (job c68cb6c0, `video2/prompt.txt`) și video 3 „tata MAGA în fotoliu” (job dab19223, `video3/prompt.txt`), referințe închis-v3-A + deschis-v3-A.
 - Amândouă respinse de filtrul de siguranță Higgsfield („Content was flagged”); creditele s-au returnat (refund 2 × 30).
 - Testul cu fața v2 (mai puțin recognoscibilă) a trecut. Concluzie: fața v3, prea apropiată de o persoană reală, e blocată la video. NU încercăm ocolirea filtrului.
+
+## Lot final (29 dec) — fața simplă v2, Happy Wan 720p 15 s
+- Szasz: „fă așa cu happy wan” → video 2 (job 636e3e05) ✅ și video 3 (job 4d32a781) ✅ cu închis-B + deschis-B.
+- Szasz: „mai încearcă și cu fața nouă” → reîncercare identică v3 (job 3619a434) ❌ din nou respinsă de filtru (refund). Fața v3 rămâne DOAR pentru poze.
+- QA: v2 — unboxing, floarea în mână, pe parchet, țopăie, pisica sare după el ✅ (sperietura „Halloween” iese doar ca o săritură scurtă). v3 — tata în fotoliu râde, pisica portocalie îl vânează, săritură în aer ✅; Whisper: „Get him, Tiger!” la 11,0 s ✅ (la 0 s o vorbă neclară a fiicei → sunet coborât la 25% pe primul plan în montaj).
+- Brand: **Pounce Prez** (@pounceprez), cuvânt de comentariu **PREZ** (căutare rapidă: n-am găsit marcă existentă cu numele ăsta; de verificat la USPTO înainte de lansare). Logo `brand/logo.png` / `logo-alb.png` (job a4d35ddf), copertă `brand/cover.png` (job 274a3a6f).
+- Montaj: `montaj/mont.py` → `montaj/video{1,2,3}_FINAL.mp4` (13,9–14,7 s). Texte: v1 „Every cat mom needs this… 😂”, v2 „POV: your cat finally picked a side 🤣🇺🇸”, v3 „Don't show this to a MAGA dad… 😭🇺🇸”; CTA „Comment “PREZ” if you need it 😂”. Muzică: v1/v2 „This Will Be”, v3 „Choosin' Texas”.
+- Caption-uri: `montaj/captions.md`. Sursa: `SURSA.md` (produsul NU e încă găsit la furnizor).
+- Board: https://claude.ai/artifact/KYwJzX54xRzbgQtPXtPvyM (sursă `board/index.html`, build `python3 board/build.py`).
+- Cost: imagini 12 × 3,25 ≈ 39 cr + video 3 × 30 = 90 cr (cele 3 respinse au fost returnate) → **≈ 129 cr**.
