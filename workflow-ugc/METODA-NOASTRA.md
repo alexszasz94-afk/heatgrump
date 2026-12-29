@@ -68,3 +68,6 @@ După generare, compari rezultatul cu fiecare punct de mai sus și notezi în `N
 - **Geometria:** obiectul e orientat spre ce afectează (lentila spre peretele pe care proiectează, mâna pe butonul pe care îl apasă), umbre și reflexii la locul lor.
 - **Locul:** arată locuit și real (obiecte normale, imperfecțiuni), nu un render de catalog.
 - **Ar ieși așa pe un telefon real?** Dacă nu, rescrii promptul înainte să plătești.
+
+## 9. Lecții de scalare (29 dec) — citește `reguli/11-lectii-scalare-100k.md`
+Pe scurt: fiecare video = hook VIZUAL șocant în 1–3 s + progresie fără timp mort până la reveal + showcase care vinde senzația + realism. Măsurăm $ per milion de vizualizări pe fiecare produs/cont/concept; după 48–72 h scalăm doar câștigătorii (10 videouri/zi pe contul principal, apoi conturi noi în ordinea: variante → concepte noi → nișe mari → țări). Citim retenția ca să știm ce reparăm (hook / mijloc).

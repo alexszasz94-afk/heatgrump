@@ -70,3 +70,7 @@
   - textul principal scurt și 2–3 variante pentru split test;
   - link-ul magazinului;
   - hashtaguri.
+
+## 28 dec 2026 (Szasz)
+- Emoji-urile pe ecran sunt mereu de iPhone (Apple): `scripturi/emoji_apple/`.
+- La un video copiat după reel-ul de referință, textul e IDENTIC cu al lor (cuvinte, poziție, mărime), doar cu alte emoji-uri. Script: `scripturi/txt_ref.py` (emoji inline cu `:hex:`).
