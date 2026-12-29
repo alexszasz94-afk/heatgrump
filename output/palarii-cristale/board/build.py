@@ -1,4 +1,7 @@
-import base64,html,io
+import base64,html,io,sys
+NUMS=[int(x) for x in sys.argv[1].split(",")] if len(sys.argv)>1 else None
+OUT=sys.argv[2] if len(sys.argv)>2 else "index.html"
+H1=sys.argv[3] if len(sys.argv)>3 else None
 from PIL import Image
 R="/home/user/heatgrump/output/palarii-cristale"
 GH="https://raw.githubusercontent.com/alexszasz94-afk/heatgrump/heatgrump-studio/output/palarii-cristale/"
@@ -6,7 +9,8 @@ e=html.escape
 def b(path,w=360):
     im=Image.open(path).convert("RGB"); im.thumbnail((w,w*2)); bf=io.BytesIO(); im.save(bf,"JPEG",quality=78)
     return "data:image/jpeg;base64,"+base64.b64encode(bf.getvalue()).decode()
-V=[(6,"NOU · Store reveal 3-2-1 — „Cowgirls running to the store rn”","alb + roz"),(7,"NOU · „DON’T show this to a girl who loves country music…”","alb + roz"),(8,"NOU · „The perfect gift for her doesn’t exi…”","alb + roz"),(1,"Rodeo noaptea — „Brand so small…”","alb + roz"),(2,"Unboxing de lux cutia glintstar","alb + roz"),(3,"„Nobody cares about that sparkly hat” 😏","alb + roz"),(4,"Depozit — „But where would you even wear it?” mama + fiica","alb + roz"),(5,"America 250 — concert de 4 iulie","alb + roz")]
+V=[(9,"NOU · „He said I have enough cowboy hats…” 🙄","alb + roz"),(10,"NOU · Problem / Vs / Solution la concert","alb + roz"),(6,"Store reveal 3-2-1 — „Cowgirls running to the store rn”","alb + roz"),(7,"„DON’T show this to a girl who loves country music…”","alb + roz"),(8,"„The perfect gift for her doesn’t exi…”","alb + roz"),(1,"Rodeo noaptea — „Brand so small…”","alb + roz"),(2,"Unboxing de lux cutia glintstar","alb + roz"),(3,"„Nobody cares about that sparkly hat” 😏","alb + roz"),(4,"Depozit — „But where would you even wear it?” mama + fiica","alb + roz"),(5,"America 250 — concert de 4 iulie","alb + roz")]
+if NUMS: V=[next(v for v in V if v[0]==k) for k in NUMS]
 cards=""
 for n,t,c in V:
     cap=open(f"{R}/montaj/caption_video{n}.txt").read().strip()
@@ -47,7 +51,7 @@ button:focus-visible,.dl:focus-visible{{outline:3px solid var(--p2);outline-offs
 .imgs{{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-bottom:14px}}.imgs .dl{{margin-top:8px}}.one{{max-width:520px}}
 .alt{{background:var(--panel);border-top:1px solid var(--line)}}.note{{color:var(--mute);font-size:14px}}
 </style></head><body>
-<header class="band hero"><div class="wrap top"><div><h1>glintstar: 8 reel-uri gata de postat</h1>
+<header class="band hero"><div class="wrap top"><div><h1>{e(H1 or "glintstar: reel-uri gata de postat")}</h1>
 <p class="lede">Pălăria cowgirl cu sclipirea ascunsă sub bor. Fiecare video are 11–13 s, text alb mic în stilul reel-urilor de referință, muzică și caption cu „Comment HAT”.</p></div>
 <img class="logo" src="{b(f'{R}/brand/logo-glintstar.png',480)}" alt="Logo glintstar"></div></header>
 <section class="band"><div class="wrap"><h2>Videouri</h2><div class="grid">{cards}</div>
@@ -57,4 +61,8 @@ button:focus-visible,.dl:focus-visible{{outline:3px solid var(--p2);outline-offs
 <section class="band alt"><div class="wrap"><h2>Fișa produsului: alb + roz, același design ca al lor</h2><div class="hats">{masters}<figure><img src="{b(f'{R}/brand/cutie-glintstar.png',300)}" alt="Cutia glintstar"><figcaption>Cutia glintstar</figcaption></figure></div></div></section>
 <script>{{document.querySelectorAll('button[data-c]').forEach(x=>x.addEventListener('click',async()=>{{try{{await navigator.clipboard.writeText(document.getElementById(x.dataset.c).textContent);x.textContent='Copiat ✓'}}catch(err){{x.textContent='Selectează textul și copiază'}}}}))}}</script>
 </body></html>'''
-open(f"{R}/board/index.html","w").write(page); print("ok",len(page))
+if NUMS:
+    import re
+    page=re.sub(r'<section class="band"><div class="wrap"><h2>Welcome post Facebook</h2>.*?</section>\n','',page,flags=re.S)
+    page=re.sub(r'<section class="band"><div class="wrap"><h2>Kit pagină Facebook</h2>.*?</section>\n','',page,flags=re.S)
+open(f"{R}/board/{OUT}","w").write(page); print("ok",len(page))
