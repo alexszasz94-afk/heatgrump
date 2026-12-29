@@ -25,7 +25,7 @@ When did you LAST clean your baseboards? Wrong answers only 👇 Comment "GLIDE"
 #baseboards #cleaningtok #satisfyingclean #cleaningmotivation #resetday #newyearreset #cleanwithme
 — Split B: New year, clean baseboards, zero back pain 🧼 Comment "GLIDE" for the link
 
-## Video 6 — reveal în magazin (angajații trag pânza)
+## Video 6 — store reveal 3-2-1 (pânza roșie)
 Be honest, would you run to grab one? 🏃‍♀️👇 Comment "GLIDE" if you want one 🤍
 #cleaningtok #cleaninghacks #homefinds #backpain #kneepain #satisfying #musthave
 — Split B: 3… 2… 1… and my back said THANK YOU 😮‍💨 Comment "GLIDE" for the link

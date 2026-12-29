@@ -75,3 +75,9 @@
 - Video 22 (unghi nou): tura de noapte după închidere, desfac cutia și se întrec pe 2 scaune pe culoarul gol, „Best night shift ever!” (b87d212a) ✅
 - Fără nume sau logo de magazin; cutiile au doar poza scaunului și cercul verde. 🛒 nu se vede pe fundal alb → înlocuit cu 🛍.
 - Cost lot 7: 90 cr. Total produs ≈ 650 cr.
+
+## Lot 7 v2 (29 dec) — aplicat lecțiile de scalare (reguli/11) pe store reveal (6, 20, 21, 22)
+- Hook mai rapid: am tăiat primele 0,9 s (se aude direct „two... one”), deci reveal-ul vine la ~2 s în loc de 3 s (`videoN/raw_cut.mp4`).
+- Text nou, un singur text tot videoul până la CTA: „Cleaning enthusiasts / running to the store rn 🏃‍♀️💨”. Fără „Target”/„Walmart” în text (produsul nu se vinde acolo, ar fi o afirmație falsă și risc de marcă/reclamații Meta).
+- Video 22: „Store employees when / the new stock arrives 😂🛞”.
+- Refrenul piesei pe reveal (la ~2,1 s).
