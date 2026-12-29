@@ -20,3 +20,8 @@
 - închis: `product/inchis-v3-A.png` (job cbc8feef), `product/inchis-v3-B.png` (job a3f034fd)
 - deschis: `product/deschis-v3-A.png` (job dcbe6549), `product/deschis-v3-B.png` (job f7084144)
 - Cost: +4 imagini ≈ 8 cr. Total ≈ 50 cr.
+
+## Video 2 + 3 cu fața v3 (Szasz: „îmi place așa, fă 2 videouri”) — ❌ BLOCATE
+- Video 2 (job c68cb6c0, `video2/prompt.txt`) și video 3 „tata MAGA în fotoliu” (job dab19223, `video3/prompt.txt`), referințe închis-v3-A + deschis-v3-A.
+- Amândouă respinse de filtrul de siguranță Higgsfield („Content was flagged”); creditele s-au returnat (refund 2 × 30).
+- Testul cu fața v2 (mai puțin recognoscibilă) a trecut. Concluzie: fața v3, prea apropiată de o persoană reală, e blocată la video. NU încercăm ocolirea filtrului.
