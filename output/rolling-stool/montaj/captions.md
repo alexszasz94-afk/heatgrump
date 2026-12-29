@@ -25,7 +25,7 @@ When did you LAST clean your baseboards? Wrong answers only 👇 Comment "GLIDE"
 #baseboards #cleaningtok #satisfyingclean #cleaningmotivation #resetday #newyearreset #cleanwithme
 — Split B: New year, clean baseboards, zero back pain 🧼 Comment "GLIDE" for the link
 
-## Video 6 — reveal în magazin (angajații trag pânza)
+## Video 6 — store reveal 3-2-1 (pânza roșie)
 Be honest, would you run to grab one? 🏃‍♀️👇 Comment "GLIDE" if you want one 🤍
 #cleaningtok #cleaninghacks #homefinds #backpain #kneepain #satisfying #musthave
 — Split B: 3… 2… 1… and my back said THANK YOU 😮‍💨 Comment "GLIDE" for the link
@@ -94,3 +94,38 @@ Which sister are you? Be honest 😂👇 Comment "GLIDE" if you need one 💚
 Tag the sister who ALWAYS finds the easy way 😂👇 Comment "GLIDE" if you need one 💚
 #sisters #siblings #cleaningtok #backpain #homehacks #funnyvideos #relatable
 — Split B: Me on my knees, her on wheels 🙄😂 Comment "GLIDE" for the link
+
+## Video 20 — store reveal 3-2-1 (magazin cu accente albastre)
+Would you have sat on it in the store too? 😂👇 Comment "GLIDE" if you want one 💚
+#storereveal #newfinds #cleaningtok #grandma #backpain #musthave #shopwithme
+— Split B: Grandma said "I'm not waiting" 😂 Comment "GLIDE" for the link
+
+## Video 21 — store reveal 3-2-1 (magazin cu accente roșii)
+Would you have grabbed one? Be honest 🛒👇 Comment "GLIDE" if you want one 💚
+#storereveal #shopwithme #newfinds #cleaningtok #homefinds #backpain #musthave
+— Split B: 3… 2… 1… and they were all gone 😮‍💨 Comment "GLIDE" for the link
+
+## Video 22 — tura de noapte se întrece pe scaune
+Tag your coworker who would 100% do this 😂👇 Comment "GLIDE" if you want one 💚
+#nightshift #retaillife #coworkers #funnyvideos #worklife #cleaningtok #relatable
+— Split B: Restocking at 2am be like 🏎️😂 Comment "GLIDE" for the link
+
+## Video 23 — DON'T show this to your mom
+Your mom would do this too, admit it 😂👇 Comment "GLIDE" if you want one 💚
+#dontshowthistoyourmom #grandma #cleaningtok #backpain #funnyvideos #giftformom #relatable
+— Split B: Grandma found her new favorite toy 😭 Comment "GLIDE" for the link
+
+## Video 24 — The perfect gift for moms doesn't exi—
+Which mom in your life NEEDS this? Tag her 👇 Comment "GLIDE" if you want one 💚
+#giftformom #perfectgift #momgift #backpain #cleaningtok #giftideas #christmasgift
+— Split B: Best gift I ever gave my mom 🥹 Comment "GLIDE" for the link
+
+## Video 25 — He walked in on me cleaning like this
+Be honest… have YOU ever cleaned like this? 😭👇 Comment "GLIDE" if you want one 💚
+#cleaningtok #marriedlife #backpain #cleaninghacks #funnycouple #relatable #homehacks
+— Split B: Husband of the year for this one 😂 Comment "GLIDE" for the link
+
+## Video 26 — fail-ul cu echilibristica pe scaun
+Rate his landing 1-10 😭👇 Comment "GLIDE" if you want one 💚
+#fail #funnyfails #marriedlife #cleaningtok #husbandwife #funnyvideos #relatable
+— Split B: It's for the BASEBOARDS, Kevin 🙄😂 Comment "GLIDE" for the link

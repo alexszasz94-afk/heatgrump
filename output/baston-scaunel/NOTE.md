@@ -41,6 +41,28 @@
 - Concluzie: pentru produsul ăsta folosim **Happy Wan 720p** (~30 cr / 15 s) + doar master-ul ca referință + blocul de geometrie din `video6/prompt.txt` (copiat în `product/BLOC-PRODUS-v3.txt`).
 - Board: video 6 e primul; videourile 1 și 5 sunt scoase.
 
+## Lot 2 (29 dec) — 5 videouri Happy Wan 720p 15 s în stilul video 6 (Szasz: „ți-a ieșit bine video 6, fă și restul la fel + 2 cu The Problem vs Solution”)
+- Toate cu DOAR master-ul ca referință + `product/BLOC-PRODUS-v3.txt`. Cereri: `product/req-lot2.json`.
+- Video 7 = refacerea lui 2 (cadou bunic), job 3e49d9a3 ✅ Whisper „A cane? I don't need a cane.” / „Okay, that's smart.”
+- Video 8 = refacerea lui 3 (parada), job 0befc40b ✅ „You didn't get one for me?” / „Nope.”
+- Video 9 = refacerea lui 4 (parc de distracții), job aa87080c ✅ „Grandma, can I sit?” / „Get your own.”; ❌ minor: când stă jos, mânerul e mai mult în spatele ei decât în față.
+- Video 10 = Problem / Vs / Solution: bunica la locul de joacă, toate băncile ocupate (job 459787c2) ✅ fără vorbe.
+- Video 11 = Problem / Vs / Solution: bunicul la meciul de baseball al nepotului (job 42ff9dc4) ✅ „Go, buddy!”; în fundal se aud strigăte din public (normal la meci, acoperite de muzică).
+- QA: mecanismul e corect în toate 5 (în profil se văd 3 picioare în X, tubul lung urcă oblic la mâner, fără stâlp central, fără al doilea baston); aspect real de iPhone.
+- Board: videourile 6–11 (cele vechi, 1–5, sunt scoase). Cost lot 2: 5 × ~30 = ~150 cr. **Total produs ≈ 280 cr.**
+
+## Lot 3 (29 dec) — hook-urile @tryglidella (Szasz: „îmi trebuie conceptele astea”, apoi „fă cele 2 videouri”)
+- Analiza: `original/glidella/ANALIZA.md` (reel-urile Dhfmp8qN9Ij și DhfnB23N85P, descărcate cu yt-dlp după 1–2 reîncercări).
+- Cutia perchy: `brand/cutie-perchy.png` (job 91b86c7e), carton înalt alb cu benzi verzi, logo și poza produsului. Referință @Image2 lângă master.
+- Video 12 „Don't show this to a grandpa who hates waiting… 😭😂🦯” (job 0eba9a65) ✅ raftul plin de cutii perchy, reacția fiicei, unboxing POV, bunicul pe verandă, mâna bate în șezut.
+- Video 13 „The perfect gift for dad doesn't exi… 😭🎁❤️” (job 753f7713) ✅ perdeaua, peretele de cutii, surorile sar; Whisper „3, 2, 1, let's see how it turns out!”; tatăl pescuiește pe ponton.
+- ✅ Cutiile perchy pe raft au ieșit identice și cu logo-ul corect (doar cadre medii).
+- Cost lot 3: cutie ~2 + 2 × ~30 = ~62 cr. **Total produs ≈ 342 cr.**
+
+## Montaj v2 fără timp mort (29 dec, Szasz: „taie dead spaces”)
+- `montaj/mont2.py`: din fiecare clip se păstrează doar bucățile cu acțiune (`SEG` în secunde brute), tăiate la începutul și sfârșitul planurilor; hook-ul (segmentul 0) rămâne întreg, replicile întregi (verificat cu timpii Whisper). Textul e legat de segmente, CTA-ul pe ultimele 2,6 s, refrenul pe prima tăietură.
+- Durate: v6 13,1 s · v7 12,6 · v8 13,1 · v9 11,4 · v10 11,8 · v11 11,8 · v12 11,9 · v13 11,3 (înainte: 15 s).
+
 ## Ce merge
 - Poza Mutual ca referință pentru master → produsul a ieșit identic din prima (3 picioare, inel, șezut triunghiular, mâner T).
 - Blocul de produs cu „OPENING: presses the small black button, the three silver tubes swing apart at the black ring like a camera tripod” → deschiderea iese corectă și credibilă în toate 4.
