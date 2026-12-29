@@ -96,3 +96,4 @@
 - Video 31 și 32: copie a reel-ului RIDE (Dhg-L2GRKMj; original5/) „Daughters DON'T walk... RUN to Target!” → „Jk! We actually make them!” — aici „Target” e ok pentru că imediat urmează „Jk”, deci nu e afirmație falsă. Masa cu 10 scaune a ieșit corect (dd1b196d, 1fb526f2) ✅. Textele sincronizate pe tăieturi (31: 3,8 / 6,95 / 9,55 s).
 - Cost lot 9: 2×30 + 2×26 + 2×26 ≈ 164 cr. Total produs ≈ 935 cr.
 - Video 27 v2: tăiat 2,3–5,875 s (omul ieșea pe jumătate din cadru + mână „plutitoare” fără corp în prim-planul cu plinta) → 11,5 s, `video27/raw_cut.mp4`.
+- Video 29 și 30 v2: scos unboxing-ul (scaunul apărea întors, glitch-uri): 29 tăiat 2,80–5,375 s, 30 tăiat 2,92–5,375 s → ~10,5 s.
