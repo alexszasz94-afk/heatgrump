@@ -76,3 +76,17 @@ Comment "PERCH" for the link 💚
 #perchy #canestool #grandpa #littleleague #giftfordad #seniorliving #walkingcane
 Split A: Front row at every game 🙌 Tag the baseball grandpa in your family 👇
 Split B: Be honest… would your dad be too proud for this? 👀 Comment "PERCH"
+
+## Video 12 — hook Glidella „Don't show this to…” (raftul plin de cutii)
+Don't show this to a grandpa who hates waiting… 😭😂🦯
+Comment "PERCH" if he needs one ❤️🥹
+#perchy #canestool #grandpa #giftfordad #giftideas #seniorliving #walkingcane
+Split A: Found a whole shelf of these and had to get one for dad 😭 Tag who needs it 👇
+Split B: Would your grandpa use this or be too proud? 👀 Comment "PERCH" 💚
+
+## Video 13 — hook Glidella „The perfect gift for dad doesn't exi…” (perdeaua)
+The perfect gift for dad doesn't exi… 😭🎁❤️
+Comment "PERCH" if he needs one ❤️🥹
+#perchy #giftfordad #giftforgrandpa #canestool #fishing #dadlife #giftideas
+Split A: 3, 2, 1… the gift dad didn't know he needed 🎣 Tag your dad 👇
+Split B: Wrong answers only: what's under the curtain? 👇 Comment "PERCH" for the link

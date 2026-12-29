@@ -51,6 +51,18 @@
 - QA: mecanismul e corect în toate 5 (în profil se văd 3 picioare în X, tubul lung urcă oblic la mâner, fără stâlp central, fără al doilea baston); aspect real de iPhone.
 - Board: videourile 6–11 (cele vechi, 1–5, sunt scoase). Cost lot 2: 5 × ~30 = ~150 cr. **Total produs ≈ 280 cr.**
 
+## Lot 3 (29 dec) — hook-urile @tryglidella (Szasz: „îmi trebuie conceptele astea”, apoi „fă cele 2 videouri”)
+- Analiza: `original/glidella/ANALIZA.md` (reel-urile Dhfmp8qN9Ij și DhfnB23N85P, descărcate cu yt-dlp după 1–2 reîncercări).
+- Cutia perchy: `brand/cutie-perchy.png` (job 91b86c7e), carton înalt alb cu benzi verzi, logo și poza produsului. Referință @Image2 lângă master.
+- Video 12 „Don't show this to a grandpa who hates waiting… 😭😂🦯” (job 0eba9a65) ✅ raftul plin de cutii perchy, reacția fiicei, unboxing POV, bunicul pe verandă, mâna bate în șezut.
+- Video 13 „The perfect gift for dad doesn't exi… 😭🎁❤️” (job 753f7713) ✅ perdeaua, peretele de cutii, surorile sar; Whisper „3, 2, 1, let's see how it turns out!”; tatăl pescuiește pe ponton.
+- ✅ Cutiile perchy pe raft au ieșit identice și cu logo-ul corect (doar cadre medii).
+- Cost lot 3: cutie ~2 + 2 × ~30 = ~62 cr. **Total produs ≈ 342 cr.**
+
+## Montaj v2 fără timp mort (29 dec, Szasz: „taie dead spaces”)
+- `montaj/mont2.py`: din fiecare clip se păstrează doar bucățile cu acțiune (`SEG` în secunde brute), tăiate la începutul și sfârșitul planurilor; hook-ul (segmentul 0) rămâne întreg, replicile întregi (verificat cu timpii Whisper). Textul e legat de segmente, CTA-ul pe ultimele 2,6 s, refrenul pe prima tăietură.
+- Durate: v6 13,1 s · v7 12,6 · v8 13,1 · v9 11,4 · v10 11,8 · v11 11,8 · v12 11,9 · v13 11,3 (înainte: 15 s).
+
 ## Ce merge
 - Poza Mutual ca referință pentru master → produsul a ieșit identic din prima (3 picioare, inel, șezut triunghiular, mâner T).
 - Blocul de produs cu „OPENING: presses the small black button, the three silver tubes swing apart at the black ring like a camera tripod” → deschiderea iese corectă și credibilă în toate 4.

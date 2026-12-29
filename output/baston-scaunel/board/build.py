@@ -1,7 +1,7 @@
 import base64,html,re,sys
 NUMS=[int(x) for x in sys.argv[1].split(',')] if len(sys.argv)>1 else [1,2,3]
 OUT=sys.argv[2] if len(sys.argv)>2 else 'index.html'
-H1=sys.argv[3] if len(sys.argv)>3 else 'perchy: 6 reel-uri gata de postat'
+H1=sys.argv[3] if len(sys.argv)>3 else 'perchy: 8 reel-uri gata de postat'
 b=lambda f:"data:image/jpeg;base64,"+base64.b64encode(open(f,'rb').read()).decode()
 e=html.escape
 GH="https://raw.githubusercontent.com/alexszasz94-afk/heatgrump/heatgrump-studio/output/baston-scaunel/"

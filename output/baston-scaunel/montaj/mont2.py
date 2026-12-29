@@ -12,10 +12,12 @@ V={
 8:([(0,2.75),(2.95,4.67),(4.67,8.62),(8.62,11.2),(11.87,14.0)],{0:"Hour 1 waiting|for the parade :1f62e-200d-1f4a8:",1:H["prep"],3:"Grandpa is jealous :1f923:"}),
 9:([(0,2.83),(3.1,4.96),(4.96,7.2),(8.71,13.2)],{0:"Hour 2 in line at|the theme park :1f62e-200d-1f4a8:",1:H["prep"],3:"No sharing :1f923::1fa91:"}),
 10:([(0,2.67),(2.9,4.83),(4.83,7.0),(7.54,9.5),(10.83,12.4),(12.83,14.3)],{0:H["prob"],1:H["vs"],2:H["sol"],3:"Sit anywhere :1f60c::1fa91:"}),
+12:([(0,3.58),(3.58,6.0),(6.0,8.6),(10.0,11.6),(12.54,14.2)],{0:"Don\u2019t show this to a grandpa|who hates waiting\u2026 :1f62d::1f602::1f9af:"},"Comment \u201cPERCH\u201d if|he needs one :2764-fe0f::1f97a:"),
+13:([(0,4.75),(4.75,7.6),(7.92,10.0),(11.75,13.4)],{0:"The perfect gift for dad|doesn\u2019t exi\u2026 :1f62d::1f381::2764-fe0f:"},"Comment \u201cPERCH\u201d if|he needs one :2764-fe0f::1f97a:"),
 11:([(0,2.83),(3.15,4.75),(4.75,6.6),(7.71,9.2),(10.62,12.58),(12.58,14.6)],{0:H["prob"],1:H["vs"],2:H["sol"],3:"Front row, every game :26be::1fa91:"}),
 }
 CY={H["prob"]:0.198,H["vs"]:0.198,H["sol"]:0.198}
-def run(n,segs,texts):
+def run(n,segs,texts,cta_txt=CTA):
     vid=f"{R}/video{n}/raw.mp4"; out=f"{R}/montaj/video{n}_FINAL.mp4"
     starts=[0];
     for a,b in segs: starts.append(starts[-1]+b-a)
@@ -29,7 +31,7 @@ def run(n,segs,texts):
     for j,k in enumerate(keys):
         t0=starts[k]; t1=starts[keys[j+1]] if j+1<len(keys) else cta
         ov.append((texts[k],t0,min(t1,cta)))
-    ov.append((CTA,cta,dur+1))
+    ov.append((cta_txt,cta,dur+1))
     inputs=["-i",vid,"-ss",str(max(0,CH-starts[1])),"-i",MUS]; k=0
     for i,(txt,a,b) in enumerate(ov):
         p=f"{TMP}/v{n}_{i}.png"; subprocess.run(["python3",T,p,str(CY.get(txt,0.20)),"41",txt,"center","0.135"],check=True)
