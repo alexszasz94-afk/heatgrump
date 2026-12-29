@@ -1,0 +1,66 @@
+{
+ "requests": [
+  {
+   "index": 3,
+   "params": {
+    "model": "happy_wan",
+    "mode": "generate",
+    "resolution": "720p",
+    "aspect_ratio": "9:16",
+    "duration": 15,
+    "generate_audio": true,
+    "medias": [
+     {
+      "role": "image_references",
+      "value": "aff1a048-e953-43ca-8943-b0ab45edd638"
+     }
+    ],
+    "prompt": "15-second vertical 9:16 UGC reel with fast hard cuts, 6 shots, filmed on a real iPhone. Concept: PROBLEM / VS / SOLUTION \u2014 \"cute but freezing\" vs \"warm but not cute\" vs the sherpa cowgirl boot that is both.\nPRODUCT (never change it): exactly the boots from @Image1, the very same product. A PAIR of women's mid-calf western cowgirl boots (shaft up to mid-calf, below the knee) in warm camel-tan faux suede, cream-white swirl western embroidery on the shaft, two small pull-tab loops at the top, small perforated dots along the seams, a rounded almond toe with a stitched toe cap, a chunky tan rubber lug sole with deep treads and a low block heel. Inside: thick fluffy cream sherpa fleece lining that shows and puffs out around the whole top opening of each boot. Count of boots: 2 (one pair), unless a shot says one boot is in a hand. No logo or text on the boots, never black, never pointed toe, never a high heel, never fringe, never laces, never zippers.\nOTHER FOOTWEAR (only in shots 1-2, plain, no logos): (A) classic thin brown leather cowboy boots with a pointed toe and no lining; (B) plain short chestnut fluffy slipper-style winter boots with no western details.\nPERSON: the same woman in every shot: about 42, white, shoulder-length dirty-blonde hair under a cream knit beanie, a long camel wool coat open over a cream turtleneck sweater, dark straight-leg jeans; average soft body, natural face, minimal makeup.\nPLACE: a small American town main street on an ordinary winter day: brick storefronts with plain awnings and shop windows, NO Christmas decorations, no wreaths, no string lights, no garlands, a light layer of fresh snow on the sidewalk, a small American flag hanging from a lamppost far in the background, overcast winter daylight. Plus her own front porch with a wooden bench.\nSHOTS:\n0-2.5 s: handheld FULL-BODY shot from head to toe on the snowy town sidewalk, her thin brown leather cowboy boots (A) clearly visible in the snow at the bottom of the frame: she shivers, hugs her coat, stomps the boots in the snow and grimaces from the cold.\n2.5-5 s: hard cut, same sidewalk, full body, she now wears the plain fluffy slipper boots (B) with the same outfit, she looks down at them, then at her reflection in a shop window, and makes an unimpressed face, shrugging.\n5-8 s: hard cut, her front porch: she sits on the wooden bench and pulls on the snugspur cowgirl boots from @Image1 by the pull-tabs; close enough to see the embroidery and the thick cream sherpa puffing out of the top.\n8-10.5 s: hard cut, low close-up at ankle height on the snowy town sidewalk: both snugspur boots walk confidently toward the camera through the fresh snow, lug soles gripping, embroidery visible.\n10.5-13 s: hard cut, medium shot on the sidewalk: she walks past the storefronts smiling, warm and relaxed, then stops and gives a small satisfied nod to the camera.\n13-15 s: hard cut, POV looking down at her own feet on the snowy sidewalk: both boots, the fleece rims around her calves, she taps the toes together twice.\nSOUND: ABSOLUTELY NO MUSIC. VOICE: nobody speaks, only a cold shiver sound \"brrr\" at 1 s. ACTION SOUNDS: boots on snow, crunching footsteps, fleece rustle when pulling the boot on, toes tapping. BACKGROUND: quiet winter town street, faint distant chatter.\nREALISM: real iPhone footage, handheld, normal phone sharpening, natural light, true-to-life colors (not golden, not orange, not cinematic, not graded), tack-sharp, every detail in focus, real skin with pores, no smoothing, no beauty filter, real suede and fleece texture, a real lived-in place with small imperfections, natural physics, calm natural human movements. Average everyday Americans with normal untrained bodies, not models, natural expressions. No camera visible. NO on-screen text, no captions, no watermark, no other brand logos, no readable words except the snugspur logo on the box, no extra fingers, no morphing, no slow motion, no zoom."
+   }
+  },
+  {
+   "index": 4,
+   "params": {
+    "model": "happy_wan",
+    "mode": "generate",
+    "resolution": "720p",
+    "aspect_ratio": "9:16",
+    "duration": 15,
+    "generate_audio": true,
+    "medias": [
+     {
+      "role": "image_references",
+      "value": "aff1a048-e953-43ca-8943-b0ab45edd638"
+     },
+     {
+      "role": "image_references",
+      "value": "fc6e3063-d872-43b0-a56b-ae58acb950ac"
+     }
+    ],
+    "prompt": "15-second vertical 9:16 UGC reel with fast hard cuts, 6 shots, filmed on a real iPhone by her younger sister. Concept: \"Don't show this to your sister...\" \u2014 on a regular winter weekend a woman opens a snugspur box her sister got her and loses it over the sherpa cowgirl boots.\nPRODUCT (never change it): exactly the boots from @Image1, the very same product. A PAIR of women's mid-calf western cowgirl boots (shaft up to mid-calf, below the knee) in warm camel-tan faux suede, cream-white swirl western embroidery on the shaft, two small pull-tab loops at the top, small perforated dots along the seams, a rounded almond toe with a stitched toe cap, a chunky tan rubber lug sole with deep treads and a low block heel. Inside: thick fluffy cream sherpa fleece lining that shows and puffs out around the whole top opening of each boot. Count of boots: 2 (one pair), unless a shot says one boot is in a hand. No logo or text on the boots, never black, never pointed toe, never a high heel, never fringe, never laces, never zippers.\nBOX (@Image2): the shoebox is exactly @Image2: a caramel-brown kraft cardboard boot box with a thin cream border line and the cream snugspur boot logo on the lid, tied with a simple cream ribbon; never another design.\nPEOPLE: (A) the older sister about 31, white, long light-brown hair in a loose braid, grey-and-white plaid flannel pajama set, fuzzy socks, average soft body, no makeup, natural face. (B) the younger sister filming, only her voice and once her hand.\nPLACE: a real lived-in American family living room on an ordinary winter morning: a beige carpet, a grey sectional sofa with throw pillows, a white fireplace mantel with a few framed photos and a plant, a small American flag in a vase far on a shelf, snowy morning light from the window. NO Christmas tree, NO Christmas decorations, no presents, no wrapping paper, no stockings. Outside: the snowy front yard and driveway of a suburban American house.\nSHOTS:\n0-3 s: handheld medium shot from the sofa: sister A sits cross-legged on the carpet by the sofa, pulls the cream ribbon and lifts the lid of the snugspur box, sees the boots, covers her mouth with both hands and says \"No way!\".\n3-5.5 s: closer: she lifts ONE boot out of the box with both hands, pushes her hand inside and feels the thick cream sherpa fleece, laughs and hugs the boot to her chest.\n5.5-8 s: hard cut, low shot at floor level: still in her pajamas she pulls the second boot on over her fuzzy sock by the pull-tabs; both boots now on her feet, the fleece puffing out around her calves. Count of boots: 2.\n8-10.5 s: hard cut, medium shot: she stands up and does a happy little dance step on the carpet in the boots with her pajamas, the younger sister laughs off camera.\n10.5-13 s: hard cut, outside on the snowy driveway: she walks out in the boots and pajamas with a coffee mug, the lug soles crunch through the fresh snow.\n13-15 s: hard cut, close-up at ankle height: both boots standing in the snow, she taps her heels together twice.\nSOUND: ABSOLUTELY NO MUSIC. VOICE: at 1.5 s sister A says ONLY \"No way!\"; at 4 s only a laugh; at 9 s the younger sister (off camera) laughs; nobody says anything else. ACTION SOUNDS: ribbon pulled, box lid, tissue paper, fleece rustle, feet on carpet, snow crunching. BACKGROUND: quiet morning room tone, then quiet snowy street.\nREALISM: real iPhone footage, handheld, normal phone sharpening, natural light, true-to-life colors (not golden, not orange, not cinematic, not graded), tack-sharp, every detail in focus, real skin with pores, no smoothing, no beauty filter, real suede and fleece texture, a real lived-in place with small imperfections, natural physics, calm natural human movements. Average everyday Americans with normal untrained bodies, not models, natural expressions. No camera visible. NO on-screen text, no captions, no watermark, no other brand logos, no readable words except the snugspur logo on the box, no extra fingers, no morphing, no slow motion, no zoom."
+   }
+  },
+  {
+   "index": 5,
+   "params": {
+    "model": "happy_wan",
+    "mode": "generate",
+    "resolution": "720p",
+    "aspect_ratio": "9:16",
+    "duration": 15,
+    "generate_audio": true,
+    "medias": [
+     {
+      "role": "image_references",
+      "value": "aff1a048-e953-43ca-8943-b0ab45edd638"
+     },
+     {
+      "role": "image_references",
+      "value": "fc6e3063-d872-43b0-a56b-ae58acb950ac"
+     }
+    ],
+    "prompt": "15-second vertical 9:16 UGC reel with fast hard cuts, 6 shots, filmed on a real iPhone by her husband. Concept: \"The perfect gift for her doesn't exi...\" \u2014 a wife opens a surprise gift from her husband on a regular winter morning, sees the snugspur sherpa cowgirl boots, can't stop touching the fleece, then wears them out to the mailbox in the snow.\nPRODUCT (never change it): exactly the boots from @Image1, the very same product. A PAIR of women's mid-calf western cowgirl boots (shaft up to mid-calf, below the knee) in warm camel-tan faux suede, cream-white swirl western embroidery on the shaft, two small pull-tab loops at the top, small perforated dots along the seams, a rounded almond toe with a stitched toe cap, a chunky tan rubber lug sole with deep treads and a low block heel. Inside: thick fluffy cream sherpa fleece lining that shows and puffs out around the whole top opening of each boot. Count of boots: 2 (one pair), unless a shot says one boot is in a hand. No logo or text on the boots, never black, never pointed toe, never a high heel, never fringe, never laces, never zippers.\nBOX (@Image2): the shoebox is exactly @Image2: a caramel-brown kraft cardboard boot box with a thin cream border line and the cream snugspur boot logo on the lid, tied with a simple cream ribbon; never another design.\nPEOPLE: (A) the wife about 45, Black, natural curly shoulder-length hair, a cream waffle-knit long-sleeve top and grey lounge pants, small gold stud earrings, average soft body, natural face. (B) the husband filming, never seen, only his voice.\nPLACE: a cozy American kitchen-living room on an ordinary winter morning: white kitchen island with two coffee mugs, a bowl of fruit, a living room with a sofa in the background, a window with a snowy backyard; NO Christmas tree, NO Christmas decorations, no wrapping paper; then the snowy front path to the black mailbox of a suburban American house with a small American flag on the porch far in the background, bright overcast winter daylight.\nSHOTS:\n0-2.5 s: handheld medium shot across the kitchen island: she unties the cream ribbon and lifts the lid of the snugspur box, looks inside, her eyebrows go up and she breaks into a big smile (mouth not wide open).\n2.5-5.5 s: same shot, closer: she takes ONE boot out, turns it to show the embroidery, then slips her whole hand inside the thick cream sherpa fleece, closes her eyes and smiles; she says \"Oh, these are so soft.\"\n5.5-8 s: hard cut, sitting on a kitchen stool, low shot: she pulls both boots on over her lounge pants, tucking the pants in, the fleece puffs around her calves. Count of boots: 2.\n8-10.5 s: hard cut, outside: she walks down the snowy front path toward the mailbox in the boots, holding her coffee mug, wearing a long cream cardigan over her top.\n10.5-13 s: hard cut, low close-up at ankle height: both boots stepping through the fresh snow toward the camera, lug soles leaving tread prints.\n13-15 s: hard cut, medium shot by the mailbox: she turns back toward the house, lifts her mug toward the camera and smiles, happy and warm.\nSOUND: ABSOLUTELY NO MUSIC. VOICE: at 4 s she says ONLY \"Oh, these are so soft.\"; nobody else speaks. ACTION SOUNDS: ribbon untied, box lid, tissue paper, fleece rustle, snow crunching under boots. BACKGROUND: quiet kitchen room tone, then quiet snowy neighborhood with distant birds.\nREALISM: real iPhone footage, handheld, normal phone sharpening, natural light, true-to-life colors (not golden, not orange, not cinematic, not graded), tack-sharp, every detail in focus, real skin with pores, no smoothing, no beauty filter, real suede and fleece texture, a real lived-in place with small imperfections, natural physics, calm natural human movements. Average everyday Americans with normal untrained bodies, not models, natural expressions. No camera visible. NO on-screen text, no captions, no watermark, no other brand logos, no readable words except the snugspur logo on the box, no extra fingers, no morphing, no slow motion, no zoom."
+   }
+  }
+ ]
+}
