@@ -5,15 +5,19 @@ import subprocess,os,sys
 R="/home/user/heatgrump/output/cizme-cowgirl-sherpa"; T="/home/user/heatgrump/workflow-ugc/scripturi/txt_ref.py"
 MUS="/home/user/heatgrump/heatgrump-studio/music/country/choosin-texas.mp3"; CH=43.0
 TMP="/tmp/claude-0/s/745610734366/scratchpad/txt"; os.makedirs(TMP,exist_ok=True)
-NV={1:0.35,2:1.1,3:0.6}
+NV={1:0.35,2:1.1,3:0.6,4:0.9,5:1.0}
 CTA="Get yours on|My page :1f920:"
 V={
 1:([("video1/raw.mp4",0,2.83),("video1/raw.mp4",2.9,4.75),("video1/raw.mp4",4.8,7.45),("video1/raw.mp4",7.6,8.8),("video1/raw.mp4",9.9,11.7),("video1/raw.mp4",12.7,14.7)],
    {0:"POV: if a cowgirl boot and|a slipper had a baby:1f979::1f90e:"}),
 2:([("video2/store.mp4",0,2.5),("video2/store.mp4",2.5,5.0),("video2/store.mp4",5.0,6.6),("video2/raw.mp4",6.4,9.7),("video2/raw.mp4",9.9,11.8),("video2/raw.mp4",12.5,14.6)],
    {0:"When you find THE boots|for this winter:1f62d::1f90e:"}),
-3:([("video3/raw.mp4",0,2.54),("video3/raw.mp4",2.6,5.0),("video3/raw.mp4",5.1,7.7),("video3/raw.mp4",8.1,10.0),("video3/raw.mp4",10.6,12.3),("video3/raw.mp4",13.1,14.7)],
+3:([("video3/shot1.mp4",0.2,2.8),("video3/raw_v1.mp4",2.6,5.0),("video3/raw_v1.mp4",5.1,7.7),("video3/raw_v1.mp4",8.1,10.0),("video3/raw_v1.mp4",10.6,12.3),("video3/raw_v1.mp4",13.1,14.7)],
    {0:"Cute but freezing:1f976:",1:"Warm but... not cute:1f610:",2:"Cute AND warm:1f920::1f90e:"}),
+4:([("video4/raw.mp4",0,3.0),("video4/raw.mp4",3.0,5.3),("video4/raw.mp4",5.5,7.7),("video4/raw.mp4",7.9,9.6),("video4/raw.mp4",10.4,12.2),("video4/raw.mp4",12.9,14.6)],
+   {0:"Don\u2019t show this to|your sister\u2026:1f62d::1f920:"}),
+5:([("video5/raw.mp4",0,2.5),("video5/raw.mp4",2.5,5.58),("video5/raw.mp4",5.7,7.9),("video5/raw.mp4",8.1,10.0),("video5/raw.mp4",10.6,12.4),("video5/raw.mp4",13.1,14.9)],
+   {0:"The perfect gift for her|doesn\u2019t exi\u2026:1f381::1f90e:"}),
 }
 def run(n,segs,texts):
     out=f"{R}/montaj/video{n}_FINAL.mp4"
