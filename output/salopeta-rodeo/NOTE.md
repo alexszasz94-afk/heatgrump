@@ -41,3 +41,4 @@ Lecții: textul pe cutii/pungi iese uneori inversat → cutii fără text sau te
 - v20 refăcut (28 dec): standul avea salopetă pe umeraș care plutea deasupra teancului. Acum: un singur teanc sub pânză, pânza cade pe jos. Ales varianta B din 2.
 - 28 dec, lot 2 store reveal: v23 Costco (2 prietene, pătură gri, 4 teancuri), v24 Target (raft end-cap cu pânză roșie), v25 Walmart (stand cu roți + cearșaf albastru). Toate trecute din prima; la v24 lipsea „one” → voce clonată „One!” pusă la 1,15 s.
 - 28 dec seara: v26 „3 ways to style” (tăiate primele 0,9 s: arăta 2 degete în loc de 3), v27 „blanket you can wear outside”. Board „Rodeo — idei noi” (lot-idei).
+- 28 dec noapte: problem vs solution v28 frig, v29 iubitul-pătura, v30 termostat (unboxing la mijloc; 2 texte: problem 0–3,8 s, solution apoi). v30: scris fără sens pe capacul cutiei 3,83–3,96 s, șters cadru cu cadru. Board „Rodeo — problem vs solution” (lot-psol).
