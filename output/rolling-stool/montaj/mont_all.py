@@ -14,7 +14,7 @@ V={
 3:(3,[(0,[T1("Cleaning under the table|with a toddler :1f629:",0.20)]),(3,[T1("Mom hack I wish|I knew sooner :1f9fc:",0.20)]),(12.5,[T1(CTA[0])])]),
 4:(3.5,[(0,[T1("Grandpa\u2019s knees vs.|washing the truck :1f629:",0.20)]),(3.5,[T1("He hasn\u2019t kneeled since :1f602:",0.20)]),(13.2,[T1(CTA[0])])]),
 5:(2,[(0,[T1("POV: all the baseboards|in 5 minutes :1f9fc:",0.20)]),(12.5,[T1(CTA[0])])]),
-6:(3,[(0,[T1("Wait for it... :1f440:",0.20)]),(5,[T1("The cleaning hack|everyone wants :1f9fc:",0.20)]),(8,[T1("No more kneeling :1f62e-200d-1f4a8:",0.20)]),(12.5,[T1(CTA[0])])]),
+6:(2.1,[(0,[T1("Cleaning enthusiasts|running to the store rn :1f3c3-200d-2640-fe0f::1f4a8:",0.20)]),(11.6,[T1(CTA[0])])]),
 9:(2.5,[(0,[T1("\u201cI can\u2019t clean anymore..|my back is done :1f616:\u201d",0.178),("Me:",0.328,"left")]),(10,[T1("No more back pain :1f979::2728:",0.20)]),(12.5,[T1(CTA[0])])]),
 10:(3,[(0,[T1("The Problem :1f616:",0.198)]),(3,[T1("Vs...",0.198)]),(4.5,[T1("Solution :1f60d::1f44c:",0.198)]),(10.5,[T1("No more kneeling :1f64c::1f9fd:",0.198)]),(13,[T1(CTA[0])])]),
 11:(3,[(0,[T1("Grandma\u2019s knees vs.|her flower garden :1f629:",0.20)]),(3,[T1("Now she gardens|sitting down :1f33a::1f60c:",0.20)]),(13,[T1(CTA[0])])]),
@@ -26,12 +26,15 @@ V={
 17:(3,[(0,[T1("The Problem :1f616:",0.198)]),(3,[T1("Vs...",0.198)]),(4.5,[T1("Solution :1f60d::1f44c:",0.198)]),(10.5,[T1("No more kneeling :1f64c::1f9fd:",0.198)]),(13,[T1(CTA[0])])]),
 18:(4.5,[(0,[T1("I can\u2019t clean anymore..|my back is done :1f616:",0.189)]),(4.5,[T1("My sister: :1f923::1f6de:",0.17)]),(8.5,[T1("Comment \u201cGLIDE\u201d|if you need one! :1f9fd::1f49a:",0.189)])]),
 19:(4.5,[(0,[T1("I can\u2019t clean anymore..|my back is done :1f616:",0.189)]),(4.5,[T1("My sister: :1f923::1f6de:",0.17)]),(8.5,[T1("Comment \u201cGLIDE\u201d|if you need one! :1f9fd::1f49a:",0.189)])]),
+20:(2.1,[(0,[T1("Cleaning enthusiasts|running to the store rn :1f3c3-200d-2640-fe0f::1f4a8:",0.20)]),(11.6,[T1(CTA[0])])]),
+21:(2.1,[(0,[T1("Cleaning enthusiasts|running to the store rn :1f3c3-200d-2640-fe0f::1f4a8:",0.20)]),(11.6,[T1(CTA[0])])]),
+22:(3,[(0,[T1("Store employees when|the new stock arrives :1f602::1f6de:",0.20)]),(12.5,[T1(CTA[0])])]),
 }
 # per-video overrides: (music, start, cap, music_vol, raw_vol, max_dur)
 OVR={18:("/home/user/heatgrump/heatgrump-studio/music/other/scoot-reel-audio.mp3",0,50,1.0,0.4,10.46),19:("/home/user/heatgrump/heatgrump-studio/music/other/scoot-reel-audio.mp3",0,50,1.0,0.4,10.46)}
 CAP=41
 for n in [int(a) for a in sys.argv[1:]] or sorted(V):
-    cut,segs=V[n]; vid=f"{R}/video{n}/raw.mp4"; out=f"{R}/montaj/video{n}_FINAL.mp4"
+    cut,segs=V[n]; vid=f"{R}/video{n}/raw_cut.mp4" if os.path.exists(f"{R}/video{n}/raw_cut.mp4") else f"{R}/video{n}/raw.mp4"; out=f"{R}/montaj/video{n}_FINAL.mp4"
     dur=float(subprocess.check_output(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0",vid]))
     mus,ms,cap,mv,rv,md=OVR.get(n,(MUS,max(0,CH-cut),41,0.6,1.3,999)); dur=min(dur,md)
     inputs=["-i",vid,"-ss",str(ms),"-i",mus]; fc=["[0:v]scale=1080:1920:flags=lanczos,fps=30,setsar=1[v0]"]; k=0

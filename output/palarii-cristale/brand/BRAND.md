@@ -13,3 +13,12 @@
 | 3 | camel | turcoaz | `../master/camel-turcoaz.png` | baf1914d |
 | 4 | alb | steag SUA (America 250) | `../master/alb-america.png` | 7dc4a43e |
 | 5 | roz | roz | `../master/roz-roz.png` | d9855fb8 |
+
+## Kit pagină Facebook / Instagram / TikTok
+- Nume pagină: glintstar
+- Username: glintstar.hats
+- Categorie Facebook: Clothing (Brand)  (alternativă: Women's Clothing Store)
+- Intro Facebook (max 101): The cowgirl hat with a secret sparkle ✨ Pink crystals under the brim. Comment "HAT" 💗
+- About / Descriere: glintstar is a small western hat brand. Our white felt cowgirl hat looks simple from the top, but tip the brim and the whole underside sparkles with pink crystals. Made for rodeos, country concerts, brunch, the 4th of July, or just a trip to the store. Every hat ships in our black glintstar gift box. Comment "HAT" on any reel or send us a message and we'll help you get yours.
+- Bio Instagram / TikTok: The hat with the secret sparkle ✨ / White felt, pink crystals under the brim 💗🤠 / Comment "HAT" for yours
+- Buton: Send Message

@@ -10,8 +10,12 @@ V={
 3:([(0,3.65),(3.9,6.75),(6.95,10.7),(10.95,13.8)],'"Nobody cares about that|sparkly hat" :1f60f:',M("Dhc5i6phpBQ")),
 4:([(0,2.65),(2.9,5.7),(5.95,8.6),(8.8,11.55),(11.8,14.3)],'"But where would you|even wear it?" :1f644:',M("DhX06Upuhk2")),
 5:([(0,4.6),(4.85,9.9),(10.1,12.8)],"POV: the sparkle only shows|when you tip your hat :2728::1f1fa-1f1f8:",M("Dhg9tCEKrYZ")),
+6:([(0.3,3.1),(3.3,6.9),(7.2,8.8),(11.0,14.5)],"Cowgirls running to the|store rn :1f3c3-200d-2640-fe0f::1f4a8:",M("Dhc5i6phpBQ")),
+7:([(0,6.9),(7.3,9.2),(11.0,14.5)],"DON\u2019T show this to a girl|who loves country music\u2026 :1f62d::1f496:",M("Dhg9tCEKrYZ")),
+8:([(0.8,2.8),(3.0,7.1),(7.4,9.2),(10.7,14.5)],"The perfect gift for her|doesn\u2019t exi\u2026 :1f62d::1f381::1f496:",M("Dhc5i6phpBQ")),
 }
-def run(n,segs,txt,mus,src=None):
+NOCTA={6,7,8}  # regula 24 dec: doar textul de început pe tot videoul
+def run(n,segs,txt,mus,src=None,cta_on=True):
     vid=src or f"{R}/video/v{n}/raw.mp4"; out=f"{R}/montaj/video{n}_FINAL.mp4"
     dur=sum(b-a for a,b in segs); cta=dur-2.6; fc=[]; cat=""
     for i,(a,b) in enumerate(segs):
@@ -19,9 +23,10 @@ def run(n,segs,txt,mus,src=None):
     fc.append(f"{cat}concat=n={len(segs)}:v=1:a=1[v0][a0r]")
     p1,p2=f"{TMP}/v{n}_h.png",f"{TMP}/v{n}_c.png"
     subprocess.run(["python3",T,p1,"0.5","46",txt],check=True); subprocess.run(["python3",T,p2,"0.5","46",CTA],check=True)
+    if not cta_on: cta=dur+1
     fc.append(f"[v0][2:v]overlay=0:0:enable='lt(t,{cta:.3f})'[v1];[v1][3:v]overlay=0:0:enable='gte(t,{cta:.3f})'[v2]")
     fc.append(f"[a0r]volume=0.35[a0];[1:a]aresample=48000,volume=1.0,afade=t=in:d=0.3,afade=t=out:st={dur-1}:d=1[m];[a0][m]amix=inputs=2:duration=first:normalize=0[ao]")
     subprocess.run(["ffmpeg","-v","error","-y","-i",vid,"-stream_loop","-1","-i",mus,"-i",p1,"-i",p2,"-filter_complex",";".join(fc),"-map","[v2]","-map","[ao]","-t",f"{dur:.3f}","-c:v","libx264","-crf","18","-preset","veryfast","-pix_fmt","yuv420p","-c:a","aac","-movflags","+faststart",out],check=True)
     print("ok",n,round(dur,2),"s",flush=True)
 if __name__=="__main__":
-    for n in [int(a) for a in sys.argv[1:]] or sorted(V): run(n,*V[n])
+    for n in [int(a) for a in sys.argv[1:]] or sorted(V): run(n,*V[n],cta_on=n not in NOCTA)
