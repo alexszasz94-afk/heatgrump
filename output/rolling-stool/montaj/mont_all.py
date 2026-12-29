@@ -33,7 +33,7 @@ V={
 24:(2,[(0,[T1("The perfect gift for moms|with back pain doesn\u2019t exi\u2014 :1f381::1f62d:",0.20)]),(12.3,[T1(CTA[0])])]),
 25:(2.5,[(0,[T1("He walked in on me|cleaning like this :1f62d::1f602:",0.20)]),(12.3,[T1(CTA[0])])]),
 26:(3,[(0,[T1("Bought it for cleaning..|he bought it for THIS :1f62d::1f602:",0.20)]),(12.3,[T1(CTA[0])])]),
-27:(3,[(0,[T1("My dog does the|cleaning now :1f62d::1f436:",0.20)]),(12.3,[T1(CTA[0])])]),
+27:(2.3,[(0,[T1("My dog does the|cleaning now :1f62d::1f436:",0.20)]),(8.8,[T1(CTA[0])])]),
 28:(4,[(0,[T1("Me cleaning during my|husband\u2019s work call :1f62d::1f602:",0.20)]),(12.5,[T1(CTA[0])])]),
 29:(3,[(0,[T1("\u201cI can\u2019t clean anymore my|back is done :1f616:\u201d",0.212),("Me:",0.343,"left")])]),
 30:(3,[(0,[T1("\u201cI can\u2019t clean anymore my|back is done :1f616:\u201d",0.212),("Me:",0.343,"left")])]),
