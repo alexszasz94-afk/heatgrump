@@ -8,7 +8,7 @@
   - Bloc produs: `master/v2-alb-roz/BLOC-PRODUS.txt`. La video: referințe = lateral + dedesubt („SAME ONE hat from two angles”), + cutia la unboxing.
 - Videouri Happy Wan 720p 15 s: V1 rodeo 23ce93bc ✅ · V2 unboxing 58e52048 ✅ · V3 terasă 04ad4daf ✅ · V4 depozit mama+fiica 88fc07ff ✅ · V5 concert 4 iulie 568c6398 ✅ (planul cu artificii scurtat: în lumina scenei pălăria pare roz și deasupra).
 - Finale `montaj/videoN_FINAL.mp4` (12,4–13,4 s). Lotul 1 cu 5 culori e mutat în `video/lot1-culori/` și `montaj/lot1-culori/`.
-- Cost lot 2: 3 imagini + 5 videouri ≈ 158 cr. **Total produs ≈ 361 cr.**
+- Cost lot 2: 3 imagini + 5 videouri ≈ 173 cr (balanța 5476,94 → 5304,19). **Total produs ≈ 376 cr.**
 
 ---
 ## LOT 1 (5 culori, înlocuit)
