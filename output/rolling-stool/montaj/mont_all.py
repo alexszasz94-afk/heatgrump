@@ -26,6 +26,9 @@ V={
 17:(3,[(0,[T1("The Problem :1f616:",0.198)]),(3,[T1("Vs...",0.198)]),(4.5,[T1("Solution :1f60d::1f44c:",0.198)]),(10.5,[T1("No more kneeling :1f64c::1f9fd:",0.198)]),(13,[T1(CTA[0])])]),
 18:(4.5,[(0,[T1("I can\u2019t clean anymore..|my back is done :1f616:",0.189)]),(4.5,[T1("My sister: :1f923::1f6de:",0.17)]),(8.5,[T1("Comment \u201cGLIDE\u201d|if you need one! :1f9fd::1f49a:",0.189)])]),
 19:(4.5,[(0,[T1("I can\u2019t clean anymore..|my back is done :1f616:",0.189)]),(4.5,[T1("My sister: :1f923::1f6de:",0.17)]),(8.5,[T1("Comment \u201cGLIDE\u201d|if you need one! :1f9fd::1f49a:",0.189)])]),
+20:(3,[(0,[T1("Wait for it... :1f440:",0.20)]),(5,[T1("Grandma didn\u2019t even|wait to get home :1f602:",0.20)]),(8,[T1("No more kneeling :1f64c::1f9fd:",0.20)]),(12.5,[T1(CTA[0])])]),
+21:(3,[(0,[T1("3... 2... 1... :1f440:",0.20)]),(5,[T1("Everyone grabbed one :1f6cd::1f602:",0.20)]),(8,[T1("Now I clean|sitting down :1f60c::1f9fd:",0.20)]),(12.5,[T1(CTA[0])])]),
+22:(3,[(0,[T1("When the new stock|arrives after closing :1f602:",0.20)]),(6,[T1("Night shift|hits different :1f3ce-fe0f::1f6de:",0.20)]),(12.5,[T1(CTA[0])])]),
 }
 # per-video overrides: (music, start, cap, music_vol, raw_vol, max_dur)
 OVR={18:("/home/user/heatgrump/heatgrump-studio/music/other/scoot-reel-audio.mp3",0,50,1.0,0.4,10.46),19:("/home/user/heatgrump/heatgrump-studio/music/other/scoot-reel-audio.mp3",0,50,1.0,0.4,10.46)}

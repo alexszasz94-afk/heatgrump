@@ -68,3 +68,10 @@
 - Text identic cu al lor (CAP 50), alte emoji: 😖 / 🤣🛞 / 🧽💚; „SCOOT” → „GLIDE”.
 - Video 18 (8815ae90, 11 s, ~22 cr) ✅ aproape identic cu referința. Video 19 (772de90d) ✅.
 - Cost lot 6: ~44 cr. Total produs ≈ 560 cr.
+
+## Lot 7 (29 dec) — store reveal 3-2-1, board/board6.html
+- Video 20: magazin cu accente albastre, angajați cu veste bleumarin, pânză albastră; bunica se așază pe loc, apoi acasă (f8e3ca15) ✅ „Three, two, one!”
+- Video 21: magazin cu accente roșii, tricou roșu, mulțimea filmează și numără, se trage cearșaful de pe piramida de cutii, apoi acasă (c3dad829) ✅
+- Video 22 (unghi nou): tura de noapte după închidere, desfac cutia și se întrec pe 2 scaune pe culoarul gol, „Best night shift ever!” (b87d212a) ✅
+- Fără nume sau logo de magazin; cutiile au doar poza scaunului și cercul verde. 🛒 nu se vede pe fundal alb → înlocuit cu 🛍.
+- Cost lot 7: 90 cr. Total produs ≈ 650 cr.
