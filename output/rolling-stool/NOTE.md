@@ -81,3 +81,10 @@
 - Text nou, un singur text tot videoul până la CTA: „Cleaning enthusiasts / running to the store rn 🏃‍♀️💨”. Fără „Target”/„Walmart” în text (produsul nu se vinde acolo, ar fi o afirmație falsă și risc de marcă/reclamații Meta).
 - Video 22: „Store employees when / the new stock arrives 😂🛞”.
 - Refrenul piesei pe reveal (la ~2,1 s).
+
+## Lot 8 (29 dec) — idei noi după lecțiile de scalare (hook vizual 1–3 s + progresie + showcase), board/board7.html
+- Video 23 „DON'T show this to your mom”: bunica vine în viteză pe hol cu cățelul după ea, „I'm never kneeling again.” (890c3a19) ✅
+- Video 24 „The perfect gift for moms with back pain doesn't exi—”: rupe ambalajul la brad, se dă prin casă în pijama, „best gift ever” (9fe2a37b) ✅
+- Video 25 „He walked in on me cleaning like this”: ea e întinsă pe burtă sub cuptor, „What are you doing?” → scaunul → „Where has this been all my life?” (8bbac103) ✅
+- Video 26 (ideea lui Szasz): tipul stă în mâini pe scaun, scaunul alunecă și el cade în perne → soția: „That's not what it's for” (a15ace90) ✅. Căzătura pe perne a trecut de filtru.
+- Cost lot 8: 4 × 30 = 120 cr. Total produs ≈ 770 cr.
