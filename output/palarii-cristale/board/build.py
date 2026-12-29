@@ -19,7 +19,7 @@ KIT=[("k1","Nume pagină","glintstar"),("k2","Username (Facebook, Instagram, Tik
 ("k5","About / Descriere Facebook",'glintstar is a small western hat brand. Our white felt cowgirl hat looks simple from the top, but tip the brim and the whole underside sparkles with pink crystals. Made for rodeos, country concerts, brunch, the 4th of July, or just a trip to the store. Every hat ships in our black glintstar gift box. Comment "HAT" on any reel or send us a message and we\'ll help you get yours.'),
 ("k6","Bio Instagram / TikTok",'The hat with the secret sparkle ✨\nWhite felt, pink crystals under the brim 💗🤠\nComment "HAT" for yours'),("k7","Buton pe pagină","Send Message")]
 kits="".join(f'<div class="kv"><p class="lbl">{e(l)}</p><pre id="{i}">{e(v)}</pre><button data-c="{i}">Copiază</button></div>' for i,l,v in KIT)
-wel="".join(f'<figure><img src="{b(f"{R}/brand/welcome/{f}.png",900)}" alt="{e(l)}"><a class="dl" href="{GH}brand/welcome/{f}.png">Descarcă poza ({e(l)})</a></figure>' for f,l in [("welcome-1-ferma","varianta 1: fata la fermă"),("welcome-2-cutie","varianta 2: pălăria cu cutia")])
+wel="".join(f'<figure><img src="{b(f"{R}/brand/welcome/{f}.png",900)}" alt="{e(l)}"><a class="dl" href="{GH}brand/welcome/{f}.png">Descarcă poza ({e(l)})</a></figure>' for f,l in [("welcome","poza welcome")])
 page=f'''<!DOCTYPE html><html lang="ro"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>glintstar reels</title>
 <meta name="claude:search" content="A download board for a small western hat brand called glintstar: five finished vertical reels of cowgirl hats with sparkling crystals under the brim, each with a download button and an English caption to copy, plus a Facebook page kit with name, intro, about text and bio, and the white and pink hat product sheet. Black and pink boutique look.">
@@ -44,7 +44,7 @@ button{{min-height:44px;border-radius:10px;border:1px solid var(--p2);background
 button:focus-visible,.dl:focus-visible{{outline:3px solid var(--p2);outline-offset:2px}}
 .hats{{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px}}figure{{margin:0}}figure img{{width:100%;border-radius:12px;display:block}}figcaption{{font-size:14px;color:var(--mute);margin-top:6px}}
 .kits{{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}}.kv{{display:flex;flex-direction:column;gap:6px}}
-.imgs{{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-bottom:14px}}.imgs .dl{{margin-top:8px}}
+.imgs{{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-bottom:14px}}.imgs .dl{{margin-top:8px}}.one{{max-width:520px}}
 .alt{{background:var(--panel);border-top:1px solid var(--line)}}.note{{color:var(--mute);font-size:14px}}
 </style></head><body>
 <header class="band hero"><div class="wrap top"><div><h1>glintstar: 5 reel-uri gata de postat</h1>
@@ -52,7 +52,7 @@ button:focus-visible,.dl:focus-visible{{outline:3px solid var(--p2);outline-offs
 <img class="logo" src="{b(f'{R}/brand/logo-glintstar.png',480)}" alt="Logo glintstar"></div></header>
 <section class="band"><div class="wrap"><h2>Videouri</h2><div class="grid">{cards}</div>
 <p class="note">Muzica din montaj e sunetul reel-urilor de referință; la postare pe Instagram alege același sunet din aplicație.</p></div></section>
-<section class="band"><div class="wrap"><h2>Welcome post Facebook</h2><div class="imgs">{wel}</div><p class="lbl">Textul postării</p><pre id="wp">{e(open(R+'/brand/welcome/POST.txt').read().strip())}</pre><button data-c="wp">Copiază textul</button></div></section>
+<section class="band"><div class="wrap"><h2>Welcome post Facebook</h2><div class="imgs one">{wel}</div><p class="lbl">Textul postării</p><pre id="wp">{e(open(R+'/brand/welcome/POST.txt').read().strip())}</pre><button data-c="wp">Copiază textul</button></div></section>
 <section class="band"><div class="wrap"><h2>Kit pagină Facebook</h2><div class="kits">{kits}</div></div></section>
 <section class="band alt"><div class="wrap"><h2>Fișa produsului: alb + roz, același design ca al lor</h2><div class="hats">{masters}<figure><img src="{b(f'{R}/brand/cutie-glintstar.png',300)}" alt="Cutia glintstar"><figcaption>Cutia glintstar</figcaption></figure></div></div></section>
 <script>{{document.querySelectorAll('button[data-c]').forEach(x=>x.addEventListener('click',async()=>{{try{{await navigator.clipboard.writeText(document.getElementById(x.dataset.c).textContent);x.textContent='Copiat ✓'}}catch(err){{x.textContent='Selectează textul și copiază'}}}}))}}</script>
