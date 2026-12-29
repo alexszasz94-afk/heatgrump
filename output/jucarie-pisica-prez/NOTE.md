@@ -14,3 +14,9 @@
 - Referințe: închis B (77bd2d15) + deschis B (b731575b). Prompt: `video1/prompt.txt`. Rezultat: `video1/raw.mp4` (720×1280, cu sunet).
 - QA cadre la 2 fps: ✅ unboxing din pungă pe canapea cu pisica tabby; ✅ jucăria se deschide în mână ca floarea (LED-uri la vârfuri); ✅ pisica neagră pe parchet, petalele deschise pe podea, labă pe petală; ✅ țopăie, se rostogolește, pisica o vânează lângă covor; ✅ săritura în aer după jucărie (12-13 s). Jucăria rămâne aceeași (păr blond, costum bleumarin, cravată, steag). Fără text.
 - ⚠️ minore: la ~2 s se vede spatele mingii (bleumarin cu fantele LED) — normal; în cadrul cu săritura jucăria e cam sus (~60 cm), puțin exagerat.
+
+## v3 — caricatură mai recognoscibilă (Szasz: „mi-ar plăcea să se vadă mai mult că e Trump”)
+- Același mecanism (ref. v2 + cadrele din reel), doar fața: ten bronzat-portocaliu, ochi mijiți, sprâncene încruntate, buze țuguiate, obraji plini, moț blond uriaș. Tot desen animat imprimat pe plastic, fără scris.
+- închis: `product/inchis-v3-A.png` (job cbc8feef), `product/inchis-v3-B.png` (job a3f034fd)
+- deschis: `product/deschis-v3-A.png` (job dcbe6549), `product/deschis-v3-B.png` (job f7084144)
+- Cost: +4 imagini ≈ 8 cr. Total ≈ 50 cr.
