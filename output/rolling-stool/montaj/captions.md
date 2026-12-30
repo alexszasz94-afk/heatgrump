@@ -179,3 +179,13 @@ Husbands, be honest… is this your house? 😂👇 Comment "GLIDE" if you need 
 Moms always know the easy way 😂👇 Comment "GLIDE" if you need one 💚
 #momlife #momsofinstagram #cleaningtok #backpain #giftformom #funny #relatable
 — Split B: Mom 1 – Me 0 😭 Comment "GLIDE" for the link
+
+## Video 37 — store reveal 3-2-1 (stil Walmart, angajații cu veste albastre)
+Would you run for this too? Be honest 🏃‍♀️👇 Comment "GLIDE" if you want one 💚
+#storereveal #cleaningtok #cleaninghacks #backpain #shopwithme #musthave #homefinds
+— Split B: 3… 2… 1… and my knees said thank you 😮‍💨 Comment "GLIDE" for the link
+
+## Video 38 — store reveal 3-2-1 (stil Walmart, varianta 2)
+Tag the person who needs to run to the store rn 😂👇 Comment "GLIDE" if you want one 💚
+#storereveal #cleaningtok #dadlife #backpain #homehacks #musthave #newfinds
+— Split B: Even dad is cleaning now 😂 Comment "GLIDE" for the link
