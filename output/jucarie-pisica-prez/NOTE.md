@@ -44,3 +44,20 @@
 ## Montaj v3 (29 dec, Szasz: „muzica să înceapă cu partea de la început înainte de drop și după să fie primul drop”)
 - `montaj/mont3.py` (folosit acum; `mont2.py` = varianta cu hook la început). Muzica: piesa de la 3,0 s (intro), lipită cu crossfade 0,2 s la 19,82 s → primul drop (20,76 s în piesă) cade fix pe planul cu săritura: v1 la 4,18 s, v2 la 3,34 s, v3 la 2,93 s. Verificat: bass ~84 înainte → ~270 după drop.
 - Ordinea: povestea (punga, fața, floarea / tata se uită) pe intro → DROP pe săritura jucăriei și reacția pisicii (zoom 1,12) → vânătoare → saltul final sub CTA. Durate 8,4 / 7,9 / 10,5 s.
+
+## Lot câini (29 dec, Szasz: „fă cu câini, fă mai bune videourile și să comenteze MAGA mereu”) — Happy Wan 720p 15 s, fața simplă v2
+- Video 4 (job 14eea091): golden retriever + tata în fotoliu; Whisper „Sic 'em, buddy!” la 7,7 s ✅. Câinele prinde jucăria din aer și i-o duce tatălui.
+- Video 5 (job e9cfaca6): bulldog francez în bucătărie: se sperie la hop, o împinge cu nasul, o fugărește pe gresie, reverență în fața florii.
+- Video 6 (job 1ea7dd20): husky care „se ceartă” cu jucăria (urlet lung 4,5–6,4 s), apoi o atacă și o vânează pe covor.
+- Prompturi cu regula de logică nouă: în mână jucăria rămâne închisă; se deschide/sare singură doar pe podea; hop doar când se închid petalele. QA: respectată; ⚠️ minor: la câteva hop-uri sare până la botul câinelui (~35–40 cm).
+- Montaj `montaj/mont4.py` (toate 6 videourile): intro piesă → primul drop pe săritură; CTA nou peste tot: „Comment “MAGA” if you need it 🇺🇸”. Durate: v4 11,3 s, v5 8,8 s, v6 10,5 s (v1–v3 neschimbate ca tăieturi, doar CTA).
+- Caption-uri noi cu „MAGA”: `montaj/captions.md`. Board cu 6 reel-uri (câinii primii).
+- Cost lot câini: 3 × 30 = 90 cr. **Total produs ≈ 219 cr.**
+
+## Lot 3 câini + montaj v5 (30 dec, Szasz: „multe tăieturi aiurea și fără logică, mai faine, mai amuzante, mai multă acțiune, să sară mai sus jucăria”)
+- Prompturi noi: doar 4 planuri lungi (~3,5 s) cu acțiune continuă; jucăria sare 50–70 cm (până la talie), cade cu gravitație, sare o dată, se rostogolește.
+- Video 7 (job bfe70901): beagle + tata care doarme în fotoliu; jucăria sare și îi aterizează în brațe, tata se trezește („Whoa!”), beagle-ul sare pe el. ✅
+- Video 8 (job 916ff918): labradorul ciocolatiu se sperie și se ascunde după canapea, chihuahua atacă și sare după jucărie. ✅
+- Video 9 (job 887d86e5): goldendoodle care prinde jucăria din aer ca pe un frisbee; mama: „No way!” (Whisper 11,6 s). ✅
+- Montaj v5 `montaj/mont5.py` + `montaj/plan5.py` pentru TOATE 9 videourile: planurile rămân în ordinea din clip, tăiem doar începutul/sfârșitul fiecărui plan natural (din detecția de tăieturi), fără reordonare, fără tăieturi pe beat în mijlocul acțiunii. Muzica se aliniază pe video: intro → primul drop fix pe săritura mare. Durate 9,8–13,7 s.
+- Cost lot: 3 × 30 = 90 cr. **Total produs ≈ 309 cr.**

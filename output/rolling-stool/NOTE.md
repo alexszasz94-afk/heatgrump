@@ -88,3 +88,19 @@
 - Video 25 „He walked in on me cleaning like this”: ea e întinsă pe burtă sub cuptor, „What are you doing?” → scaunul → „Where has this been all my life?” (8bbac103) ✅
 - Video 26 (ideea lui Szasz): tipul stă în mâini pe scaun, scaunul alunecă și el cade în perne → soția: „That's not what it's for” (a15ace90) ✅. Căzătura pe perne a trecut de filtru.
 - Cost lot 8: 4 × 30 = 120 cr. Total produs ≈ 770 cr.
+
+## Lot 9 (29 dec) — board/board8.html
+- Video 27: câinele trage scaunul pe hol, „best employee of the month” (43c6e0ae) ✅
+- Video 28: soția trece în viteză în spatele soțului în timpul ședinței pe Zoom (c70c4669) ✅
+- Video 29 și 30: copie a reel-ului GLIDELLA (Dhgo6oONUlz; analiza în original4/), unboxing la 3 s, un singur text pe tot videoul + „Me:”, muzica lor „Feeling Good” (28944b0c, 187185f5) ✅. CAP 48, „Me:” la x 0.17.
+- Video 31 și 32: copie a reel-ului RIDE (Dhg-L2GRKMj; original5/) „Daughters DON'T walk... RUN to Target!” → „Jk! We actually make them!” — aici „Target” e ok pentru că imediat urmează „Jk”, deci nu e afirmație falsă. Masa cu 10 scaune a ieșit corect (dd1b196d, 1fb526f2) ✅. Textele sincronizate pe tăieturi (31: 3,8 / 6,95 / 9,55 s).
+- Cost lot 9: 2×30 + 2×26 + 2×26 ≈ 164 cr. Total produs ≈ 935 cr.
+- Video 27 v2: tăiat 2,3–5,875 s (omul ieșea pe jumătate din cadru + mână „plutitoare” fără corp în prim-planul cu plinta) → 11,5 s, `video27/raw_cut.mp4`.
+- Video 29 și 30 v2: scos unboxing-ul (scaunul apărea întors, glitch-uri): 29 tăiat 2,80–5,375 s, 30 tăiat 2,92–5,375 s → ~10,5 s.
+- Video 28 v2 (be0082ec): laptopul n-avea logică (ecranul era spre cameră) → refăcut cu „GEOMETRY” scrisă explicit: el se uită în laptop, camera din lateral, vedem spatele capacului ✅. v1 păstrat în `video28_v1/`.
+- Video 33 „Every mom over 50 NEEDS this” (reel ROLLI DhgLosBMrqS, original6/) 10 s, muzica lor, tăieturi identice (3,3/5,2/6/8 s) (30dd7d08) ✅. Cost lot: 28 v2 30 + 33 20 = 50 cr. Total produs ≈ 985 cr.
+
+## Lot 10 (30 dec) — mai multe „My sister:” (formatul videoului 18, postat pe Facebook și apreciat de Szasz), board/board9.html
+- Video 34 „My sister:” (latina în pulover crem) 7b8c31f0 ✅; Video 35 „My wife:” (soțul se târăște) f2d38f59 ✅; Video 36 „My mom:” (mama de 62 depășește fiica) 47c071c1 ✅.
+- Aceeași rețetă: 11 s, tăieturi 4,5 / 8,5 s, muzica „9 to 5” (scoot-reel-audio), text CAP 50.
+- Cost lot 10: 3 × 22 = 66 cr. Total produs ≈ 1.050 cr.
