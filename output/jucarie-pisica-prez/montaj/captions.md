@@ -1,5 +1,15 @@
 # Pounce Prez — caption-uri (EN), cuvânt de comentariu: MAGA
 
+## Video 10 — câine: „Grandma did NOT expect this” (pugul se aruncă în coșul cu gheme, bunica: „Oh my LORD!”)
+Grandma's yarn basket will never be the same 😭🧶 Comment "MAGA" and we'll send you the link 🇺🇸
+#pug #puglife #funnydogs #grandma #dogtoys #doglover #dogsoftiktok #funnyvideos
+Split B: Tag a grandma who would laugh this hard 😭 Comment "MAGA" 🇺🇸 #pug #grandma #funnydogs
+
+## Video 11 — câine: „POV: dad tried to work out in peace” (jucăria și corgiul îi sar pe spate la flotări)
+Dad's workout lasted 4 seconds 😂🇺🇸 Comment "MAGA" if your dog needs one 🐾
+#corgi #corgisoftiktok #funnydogs #dogdad #workoutfail #dogtoys #giftfordad #usa
+Split B: Leg day? No. Corgi day 😭 Comment "MAGA" 🇺🇸 #corgi #dogdad #funnydogs
+
 ## Video 7 — câine: „Don't show this to a MAGA dad…” (beagle + tata care doarme, jucăria îi aterizează în brațe)
 Dad's nap did NOT survive this 😭🇺🇸 Comment "MAGA" and we'll send you the link 🐾
 #dogdad #beagle #funnydogs #giftfordad #dogtoys #americandad #dogsoftiktok #funnyvideos
