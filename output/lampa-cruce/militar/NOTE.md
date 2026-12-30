@@ -20,3 +20,22 @@
 | 30 dec | ❌ | pucul deja aprins când fiica agață lampa (înainte de atingere) → tăiat la montaj | de scris „the puck stays completely DARK until her finger taps it” |
 | 30 dec | ⚠️ | șapca cu steag nu a apărut | — |
 | 30 dec | ⚠️ | textul la cy 0.17 acoperea fruntea în prim-plan → cy 0.115 | — |
+
+## Video2 — fetița „Is that Daddy?” (happy_wan 720p 15 s, 30 cr, job 3e6d2e1f)
+- Final: `video2/montaj/FINAL-fetita.mp4` (12,9 s). Whisper exact: „I miss daddy.” / „Is that daddy?” / „He's always watching over you.”
+- ✅ „The puck stays completely DARK until her finger taps it” → a mers (reparat față de video1).
+- ⚠️ fetița pare ~4 ani în loc de 6.
+
+## Video3 — garajul veteranilor (happy_wan 720p 15 s, 30 cr, job 86229d2d)
+- Final: `video3/montaj/FINAL-garaj.mp4` (14,7 s). Whisper exact: „Brother, open it.” / „A nightlight?” / „To the ones who didn't come home.”
+- ✅ pucul stins până la atingere, oameni obișnuiți cu burtă, steag mare + steag pliat.
+- ⚠️ luminițele din garaj par aprinse în prim-planul cu ei, după ce le-au stins.
+
+## Happy Wan 720p vs Wan 3.0 480p (30 dec)
+- Happy Wan 720p (2 cr/s) a ieșit vizibil mai realist (piele, lumină de telefon, dezordine reală) decât Wan 3.0 480p. Durează mai mult (~10 min).
+
+## Board
+- https://claude.ai/artifact/TWpsPx3yzQo6HhzjvdcXSN (slug d6b7acbb-e30d-4074-9117-f31e774daccf), sursa în `board/`.
+
+## Costuri varianta militară
+- imagini 6 cr + video1 19 cr + video2 30 cr + video3 30 cr = 85 cr
