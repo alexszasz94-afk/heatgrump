@@ -189,3 +189,18 @@ Would you run for this too? Be honest 🏃‍♀️👇 Comment "GLIDE" if you w
 Tag the person who needs to run to the store rn 😂👇 Comment "GLIDE" if you want one 💚
 #storereveal #cleaningtok #dadlife #backpain #homehacks #musthave #newfinds
 — Split B: Even dad is cleaning now 😂 Comment "GLIDE" for the link
+
+## Video 39 — Painting baseboards to save $900 (după reel-ul SCOOT 2)
+Would you DIY it or pay the $900? 👀👇 Comment "GLIDE" if you need one 💚
+#diy #homeimprovement #baseboards #painting #diyproject #backpain #renovation
+— Split B: Saved $900 and my back 😮‍💨 Comment "GLIDE" for the link
+
+## Video 40 — Painting baseboards (varianta 2, ea)
+DIY girlies, how do YOU paint baseboards? 😩👇 Comment "GLIDE" if you need one 💚
+#diy #diygirl #homeimprovement #baseboards #painting #homereno #backpain
+— Split B: My back got wheels and I'm never going back 😂 Comment "GLIDE" for the link
+
+## Video 41 — Painting baseboards (varianta 3, tatăl)
+Tag the dad who refuses to pay a painter 😂👇 Comment "GLIDE" if you need one 💚
+#diydad #dadlife #homeimprovement #baseboards #painting #kneepain #giftfordad
+— Split B: Dad saved $900 and his knees 😂 Comment "GLIDE" for the link

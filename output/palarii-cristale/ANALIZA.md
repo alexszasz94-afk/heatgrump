@@ -14,3 +14,10 @@ Toate 4: filmate pe iPhone, 6–17 s, FĂRĂ voce, muzică country/trending, tex
 - Contrast: pălărie spectaculoasă în loc banal (depozit, terasă) sau scenă „wow” (cal care dansează).
 - Momentul-cheie: borul înclinat ca să se vadă sclipirea de dedesubt.
 - Ritm: 1 plan lung SAU tăieturi la ~1,5 s; total 6–14 s.
+
+## Reel-uri noi trimise de Szasz (30 dec) — se refac 1:1 în culoarea lor (fetru NEGRU + cristale ROȘII)
+| Reel | Durată | Tăieturi | Ce se vede | Text (poziție) |
+|---|---|---|---|---|
+| Dhkxl61pu4E | 11,9 s | 0 (un singur plan) | apus, pășune uscată cu munți, femeie în negru (cămașă transparentă, jeans negri) galopează pe cal negru cu valtrap roșu, părul în vânt, ridică brațul și face cu mâna; pălărie neagră, dedesubt roșu | „Brand so small / if you send us this reel / we might send you a hat” (centru, ~50%) 0–9 s → „Comment "HAT" / if you want one” 9–12 s |
+| Dhg9tCEKrYZ | 16,8 s | ~6 | (vezi sus) unboxing de sus pe piele de vacă | doar CTA la final (~20%) |
+| DhgoUdVqtwy | 12,2 s | 5,45 · 8,4 · 10,27 | seara, POV la focul din curtea fermei (hambar, scaune Adirondack): plic de curier alb cu logo → taie cu briceagul → scoate cutia neagră → deschide capacul, hârtie neagră, pălăria neagră → o ridică și o întoarce, dedesubt roșu cu luna și hambarul în spate → femeie cu geacă de blană neagră și colier turcoaz la o cabană | „"It's JUST a Cowgirl Hat" 😒” (sus, ~20%) 0–10,3 s → „Comment "HAT" / if you want one” |

@@ -18,7 +18,12 @@ V={
 11:([(0.4,3.2),(3.4,6.8),(7.0,10.7),(10.9,13.6)],"When the sparkly hats|finally restock :1f3c3-200d-2640-fe0f::1f4a8:",M("Dhc5i6phpBQ")),
 13:([(0,2.8),(3.0,5.0),(6.9,10.6),(11.0,14.5)],"POV: the bride\u2019s|something sparkly :1f48d::2728:",M("Dhg9tCEKrYZ")),
 12:([(0,2.8),(3.0,6.8),(7.0,9.7),(9.95,13.5)],"DON\u2019T send this|to your mom\u2026 :1f62d::1f496:",M("Dhc5i6phpBQ")),
+14:([(0,12.5)],"Brand so small|if you send us this reel|we might send you a hat",M("Dhkxl61pu4E")),
+15:([(0,4.0),(4.3,7.6),(7.9,10.8),(11.0,14.0)],{},M("Dhg9tCEKrYZ")),
+16:([(0,1.7),(1.9,4.8),(5.0,7.8),(8.0,10.4),(10.6,13.2)],"\u201cIt\u2019s JUST a Cowgirl Hat\u201d :1f612:",M("DhgoUdVqtwy")),
 }
+CY={15:0.2,16:0.2}
+SZ={14:72,15:74,16:74}  # mărime identică cu reel-urile lor
 NOCTA={6,7,8,9,10,11,12,13}  # regula 24 dec: doar textul de început pe tot videoul
 def run(n,segs,txt,mus,src=None,cta_on=True):
     vid=src or f"{R}/video/v{n}/raw.mp4"; out=f"{R}/montaj/video{n}_FINAL.mp4"
@@ -37,7 +42,7 @@ def run(n,segs,txt,mus,src=None,cta_on=True):
     if cta_on: ov.append((CTA,cta,dur+1))
     imgs=[]
     for i,(t,a,b2) in enumerate(ov):
-        p=f"{TMP}/v{n}_{i}.png"; subprocess.run(["python3",T,p,"0.5","46",t],check=True); imgs.append(p)
+        p=f"{TMP}/v{n}_{i}.png"; subprocess.run(["python3",T,p,str(CY.get(n,0.5)),str(SZ.get(n,46)),t],check=True); imgs.append(p)
     last="v0"
     for i,(t,a,b2) in enumerate(ov):
         fc.append(f"[{last}][{i+2}:v]overlay=0:0:enable='between(t,{a:.3f},{b2-0.001:.3f})'[o{i}]"); last=f"o{i}"
