@@ -9,7 +9,7 @@ e=html.escape
 def b(path,w=360):
     im=Image.open(path).convert("RGB"); im.thumbnail((w,w*2)); bf=io.BytesIO(); im.save(bf,"JPEG",quality=78)
     return "data:image/jpeg;base64,"+base64.b64encode(bf.getvalue()).decode()
-V=[(9,"NOU · „He said I have enough cowboy hats…” 🙄","alb + roz"),(10,"NOU · Problem / Vs / Solution la concert","alb + roz"),(6,"Store reveal 3-2-1 — „Cowgirls running to the store rn”","alb + roz"),(7,"„DON’T show this to a girl who loves country music…”","alb + roz"),(8,"„The perfect gift for her doesn’t exi…”","alb + roz"),(1,"Rodeo noaptea — „Brand so small…”","alb + roz"),(2,"Unboxing de lux cutia glintstar","alb + roz"),(3,"„Nobody cares about that sparkly hat” 😏","alb + roz"),(4,"Depozit — „But where would you even wear it?” mama + fiica","alb + roz"),(5,"America 250 — concert de 4 iulie","alb + roz")]
+V=[(11,"Store reveal în superstore western (fără nume de magazin)","alb + roz"),(12,"„DON’T send this to your mom…”","alb + roz"),(13,"Mireasa: „the bride’s something sparkly”","alb + roz"),(9,"NOU · „He said I have enough cowboy hats…” 🙄","alb + roz"),(10,"NOU · Problem / Vs / Solution la concert","alb + roz"),(6,"Store reveal 3-2-1 — „Cowgirls running to the store rn”","alb + roz"),(7,"„DON’T show this to a girl who loves country music…”","alb + roz"),(8,"„The perfect gift for her doesn’t exi…”","alb + roz"),(1,"Rodeo noaptea — „Brand so small…”","alb + roz"),(2,"Unboxing de lux cutia glintstar","alb + roz"),(3,"„Nobody cares about that sparkly hat” 😏","alb + roz"),(4,"Depozit — „But where would you even wear it?” mama + fiica","alb + roz"),(5,"America 250 — concert de 4 iulie","alb + roz")]
 if NUMS: V=[next(v for v in V if v[0]==k) for k in NUMS]
 cards=""
 for n,t,c in V:

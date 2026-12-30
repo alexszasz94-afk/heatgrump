@@ -202,3 +202,4 @@ Sursa: memoria Cowork + sesiunea 16–29 sept. Regula mai nouă bate regula mai 
 - 24 dec 2026 (Szasz): Textul de pe ecran = DOAR textul de la început, pe tot videoul (fără al doilea text, fără „Comment…” la final; „Comment” rămâne doar în descriere).
 - 24 dec 2026 (Szasz): Fiecare descriere ÎNCEPE cu „Shop 👉 www.heatsnug.com”, apoi textul, „Comment X” și hashtag-urile.
 - 29 dec 2026: Lecții de scalare (EcomAnt) în workflow-ugc/reguli/11-lectii-scalare-100k.md: hook vizual 1–3 s + progresie + showcase; măsurăm $/milion; scalăm doar câștigătorii, 10 videouri/zi/cont, apoi variante → concepte → nișe mari → țări.
+- 30 dec 2026 (Szasz): Fac DOAR produsele pe care le cere Szasz; nu le înlocuiesc din proprie inițiativă cu altă variantă (ex. alt personaj) și nu generez nimic pe o variantă neaprobată. Dacă produsul cerut nu se poate face, întreb întâi.
