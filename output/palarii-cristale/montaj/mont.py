@@ -15,8 +15,11 @@ V={
 8:([(0.8,2.8),(3.0,7.1),(7.4,9.2),(10.7,14.5)],"The perfect gift for her|doesn\u2019t exi\u2026 :1f62d::1f381::1f496:",M("Dhc5i6phpBQ")),
 9:([(0,2.8),(2.95,6.8),(7.0,10.1),(10.4,13.8)],"He said I have enough|cowboy hats\u2026 :1f644:",M("Dhc5i6phpBQ")),
 10:([(0,3.8),(4.0,5.8),(6.0,11.0),(11.2,13.8)],{0:"The Problem :1f629:",1:"Vs\u2026",2:"Solution :1f60d::2728:"},M("Dhg9tCEKrYZ")),
+11:([(0.4,3.2),(3.4,6.8),(7.0,10.7),(10.9,13.6)],"When the sparkly hats|finally restock :1f3c3-200d-2640-fe0f::1f4a8:",M("Dhc5i6phpBQ")),
+13:([(0,2.8),(3.0,5.0),(6.9,10.6),(11.0,14.5)],"POV: the bride\u2019s|something sparkly :1f48d::2728:",M("Dhg9tCEKrYZ")),
+12:([(0,2.8),(3.0,6.8),(7.0,9.7),(9.95,13.5)],"DON\u2019T send this|to your mom\u2026 :1f62d::1f496:",M("Dhc5i6phpBQ")),
 }
-NOCTA={6,7,8,9,10}  # regula 24 dec: doar textul de început pe tot videoul
+NOCTA={6,7,8,9,10,11,12,13}  # regula 24 dec: doar textul de început pe tot videoul
 def run(n,segs,txt,mus,src=None,cta_on=True):
     vid=src or f"{R}/video/v{n}/raw.mp4"; out=f"{R}/montaj/video{n}_FINAL.mp4"
     dur=sum(b-a for a,b in segs); cta=dur-2.6; fc=[]; cat=""
