@@ -62,3 +62,49 @@
 - Video 16: periatul câinelui golden retriever (019181ed) ✅. Foarte bun, câinele adulmecă roțile.
 - Video 17: copie 3 după „Problem / Vs / Solution”, doamnă de 64 de ani la frigider și cuptor (f79eb7cf) ✅
 - Cost lot 5: 90 cr. Total produs ≈ 516 cr.
+
+## Lot 6 (28 dec) — tipul de video „My sister:” (reel IG Dhe_7hBCrBP, brand SCOOT), board/board5.html
+- Analiză: `original3/ANALIZA.md`. Muzica lor („9 to 5”, Dolly Parton) = sunetul original al reel-ului, `heatgrump-studio/music/other/scoot-reel-audio.mp3` (10,46 s); videoul se taie la 10,46 s, tăietura la 4,5 s ca la ei.
+- Text identic cu al lor (CAP 50), alte emoji: 😖 / 🤣🛞 / 🧽💚; „SCOOT” → „GLIDE”.
+- Video 18 (8815ae90, 11 s, ~22 cr) ✅ aproape identic cu referința. Video 19 (772de90d) ✅.
+- Cost lot 6: ~44 cr. Total produs ≈ 560 cr.
+
+## Lot 7 (29 dec) — store reveal 3-2-1, board/board6.html
+- Video 20: magazin cu accente albastre, angajați cu veste bleumarin, pânză albastră; bunica se așază pe loc, apoi acasă (f8e3ca15) ✅ „Three, two, one!”
+- Video 21: magazin cu accente roșii, tricou roșu, mulțimea filmează și numără, se trage cearșaful de pe piramida de cutii, apoi acasă (c3dad829) ✅
+- Video 22 (unghi nou): tura de noapte după închidere, desfac cutia și se întrec pe 2 scaune pe culoarul gol, „Best night shift ever!” (b87d212a) ✅
+- Fără nume sau logo de magazin; cutiile au doar poza scaunului și cercul verde. 🛒 nu se vede pe fundal alb → înlocuit cu 🛍.
+- Cost lot 7: 90 cr. Total produs ≈ 650 cr.
+
+## Lot 7 v2 (29 dec) — aplicat lecțiile de scalare (reguli/11) pe store reveal (6, 20, 21, 22)
+- Hook mai rapid: am tăiat primele 0,9 s (se aude direct „two... one”), deci reveal-ul vine la ~2 s în loc de 3 s (`videoN/raw_cut.mp4`).
+- Text nou, un singur text tot videoul până la CTA: „Cleaning enthusiasts / running to the store rn 🏃‍♀️💨”. Fără „Target”/„Walmart” în text (produsul nu se vinde acolo, ar fi o afirmație falsă și risc de marcă/reclamații Meta).
+- Video 22: „Store employees when / the new stock arrives 😂🛞”.
+- Refrenul piesei pe reveal (la ~2,1 s).
+
+## Lot 8 (29 dec) — idei noi după lecțiile de scalare (hook vizual 1–3 s + progresie + showcase), board/board7.html
+- Video 23 „DON'T show this to your mom”: bunica vine în viteză pe hol cu cățelul după ea, „I'm never kneeling again.” (890c3a19) ✅
+- Video 24 „The perfect gift for moms with back pain doesn't exi—”: rupe ambalajul la brad, se dă prin casă în pijama, „best gift ever” (9fe2a37b) ✅
+- Video 25 „He walked in on me cleaning like this”: ea e întinsă pe burtă sub cuptor, „What are you doing?” → scaunul → „Where has this been all my life?” (8bbac103) ✅
+- Video 26 (ideea lui Szasz): tipul stă în mâini pe scaun, scaunul alunecă și el cade în perne → soția: „That's not what it's for” (a15ace90) ✅. Căzătura pe perne a trecut de filtru.
+- Cost lot 8: 4 × 30 = 120 cr. Total produs ≈ 770 cr.
+
+## Lot 9 (29 dec) — board/board8.html
+- Video 27: câinele trage scaunul pe hol, „best employee of the month” (43c6e0ae) ✅
+- Video 28: soția trece în viteză în spatele soțului în timpul ședinței pe Zoom (c70c4669) ✅
+- Video 29 și 30: copie a reel-ului GLIDELLA (Dhgo6oONUlz; analiza în original4/), unboxing la 3 s, un singur text pe tot videoul + „Me:”, muzica lor „Feeling Good” (28944b0c, 187185f5) ✅. CAP 48, „Me:” la x 0.17.
+- Video 31 și 32: copie a reel-ului RIDE (Dhg-L2GRKMj; original5/) „Daughters DON'T walk... RUN to Target!” → „Jk! We actually make them!” — aici „Target” e ok pentru că imediat urmează „Jk”, deci nu e afirmație falsă. Masa cu 10 scaune a ieșit corect (dd1b196d, 1fb526f2) ✅. Textele sincronizate pe tăieturi (31: 3,8 / 6,95 / 9,55 s).
+- Cost lot 9: 2×30 + 2×26 + 2×26 ≈ 164 cr. Total produs ≈ 935 cr.
+- Video 27 v2: tăiat 2,3–5,875 s (omul ieșea pe jumătate din cadru + mână „plutitoare” fără corp în prim-planul cu plinta) → 11,5 s, `video27/raw_cut.mp4`.
+- Video 29 și 30 v2: scos unboxing-ul (scaunul apărea întors, glitch-uri): 29 tăiat 2,80–5,375 s, 30 tăiat 2,92–5,375 s → ~10,5 s.
+- Video 28 v2 (be0082ec): laptopul n-avea logică (ecranul era spre cameră) → refăcut cu „GEOMETRY” scrisă explicit: el se uită în laptop, camera din lateral, vedem spatele capacului ✅. v1 păstrat în `video28_v1/`.
+- Video 33 „Every mom over 50 NEEDS this” (reel ROLLI DhgLosBMrqS, original6/) 10 s, muzica lor, tăieturi identice (3,3/5,2/6/8 s) (30dd7d08) ✅. Cost lot: 28 v2 30 + 33 20 = 50 cr. Total produs ≈ 985 cr.
+
+## Lot 10 (30 dec) — mai multe „My sister:” (formatul videoului 18, postat pe Facebook și apreciat de Szasz), board/board9.html
+- Video 34 „My sister:” (latina în pulover crem) 7b8c31f0 ✅; Video 35 „My wife:” (soțul se târăște) f2d38f59 ✅; Video 36 „My mom:” (mama de 62 depășește fiica) 47c071c1 ✅.
+- Aceeași rețetă: 11 s, tăieturi 4,5 / 8,5 s, muzica „9 to 5” (scoot-reel-audio), text CAP 50.
+- Cost lot 10: 3 × 22 = 66 cr. Total produs ≈ 1.050 cr.
+
+## Lot 11 (30 dec) — 2 store reveal stil Walmart, după videoul nostru 6 v2 (postat pe Facebook), board/board10.html
+- Video 37 (8425619a) și 38 (1b849e2e): veste bleumarin, accente albastre/galbene, pânză albastră, angajatul se așază + degetul mare, apoi acasă ✅. Tăiat 0,9 s la început (reveal la ~2 s), text „Cleaning enthusiasts running to the store rn 🏃‍♀️💨”.
+- Cost lot 11: 60 cr. Contul e comun cu alte chaturi → soldul real se verifică cu `balance`.

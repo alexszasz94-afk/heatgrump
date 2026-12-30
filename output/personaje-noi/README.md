@@ -45,3 +45,14 @@ prompt cu vârstă, păr, ochi, haine simple, casă americană luminoasă. ID-ul
 | R24_vanz | rodeo R24 | 27dac638-4fbf-499e-99c5-e793c0e27373 |
 | R25_vanz | rodeo R25 | ad81a5e9-332a-4946-a790-3d0c191a2ad3 |
 | R25_mama | rodeo R25 | 73960730-85d0-4541-bc45-78e15cacaca2 |
+| R26_stil | rodeo R26 | 5f7ecfc5-4399-4835-8ca8-8dba828b8027 |
+| R27_patura | rodeo R27 | ec682bbd-8bd8-4373-b483-efce3abb221e |
+| R28_frig | rodeo R28 | 2bcdc52c-ea40-4d40-aa74-e513317e4b03 |
+| R29_ea | rodeo R29 | 603ea675-1bac-42c0-b7f1-1eb7a09af77f |
+| R29_iubit | rodeo R29 | e8f28d93-2369-450c-94b4-808635eb1f3b |
+| R30_termostat | rodeo R30 | 6a029996-d4b5-4cf7-947b-42dcd538354b |
+| R31_mama | rodeo R31 | 86e46132-c835-4173-b82a-4c391d1fb8e4 |
+| R31_fiica | rodeo R31 | b6b2dd2a-172d-4b11-9b59-dfec73c409a9 |
+| R32_prietenaA | rodeo R32 | 72aecf0d-0fc1-4cac-8561-09c92e60c611 |
+| R32_prietenaB | rodeo R32 | bb6b3070-7a8d-4b03-9d6e-c73ecc8cae3d |
+| R33_dulap | rodeo R33 | 107a1a4b-a789-4aa9-85ba-05f6d5f021da |
