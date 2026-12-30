@@ -53,3 +53,11 @@
 - Montaj `montaj/mont4.py` (toate 6 videourile): intro piesă → primul drop pe săritură; CTA nou peste tot: „Comment “MAGA” if you need it 🇺🇸”. Durate: v4 11,3 s, v5 8,8 s, v6 10,5 s (v1–v3 neschimbate ca tăieturi, doar CTA).
 - Caption-uri noi cu „MAGA”: `montaj/captions.md`. Board cu 6 reel-uri (câinii primii).
 - Cost lot câini: 3 × 30 = 90 cr. **Total produs ≈ 219 cr.**
+
+## Lot 3 câini + montaj v5 (30 dec, Szasz: „multe tăieturi aiurea și fără logică, mai faine, mai amuzante, mai multă acțiune, să sară mai sus jucăria”)
+- Prompturi noi: doar 4 planuri lungi (~3,5 s) cu acțiune continuă; jucăria sare 50–70 cm (până la talie), cade cu gravitație, sare o dată, se rostogolește.
+- Video 7 (job bfe70901): beagle + tata care doarme în fotoliu; jucăria sare și îi aterizează în brațe, tata se trezește („Whoa!”), beagle-ul sare pe el. ✅
+- Video 8 (job 916ff918): labradorul ciocolatiu se sperie și se ascunde după canapea, chihuahua atacă și sare după jucărie. ✅
+- Video 9 (job 887d86e5): goldendoodle care prinde jucăria din aer ca pe un frisbee; mama: „No way!” (Whisper 11,6 s). ✅
+- Montaj v5 `montaj/mont5.py` + `montaj/plan5.py` pentru TOATE 9 videourile: planurile rămân în ordinea din clip, tăiem doar începutul/sfârșitul fiecărui plan natural (din detecția de tăieturi), fără reordonare, fără tăieturi pe beat în mijlocul acțiunii. Muzica se aliniază pe video: intro → primul drop fix pe săritura mare. Durate 9,8–13,7 s.
+- Cost lot: 3 × 30 = 90 cr. **Total produs ≈ 309 cr.**

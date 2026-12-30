@@ -25,6 +25,14 @@
 - Board 2: https://claude.ai/artifact/5iDP5h7iJ2XURqUAc3gTdW (build: `python3 board/build.py 9,10 board2.html "glintstar: 2 reel-uri noi"`).
 - Cost lot 4: 2 × ~30 = ~60 cr.
 
+## LOT 5 (30 dec) — 3 videouri, board `board/board3.html`
+- Szasz a cerut store reveal „din ceva magazin cunoscut pentru nișa cowboy” → făcut în stilul unui superstore western mare, dar FĂRĂ nume/logo de magazin real (regula „fără branduri reale” + n-ar fi adevărat că se vinde acolo, risc de reclamații Meta).
+- V11 store reveal la deschidere: coadă afară, ușile se deschid, prelata trasă de pe peretele de pălării, apoi parcarea cu cutia (job a10b6f24) ✅ 12,6 s — „When the sparkly hats / finally restock 🏃‍♀️💨”.
+- V12 „DON'T send this / to your mom… 😭💖” — mama ~56 deschide cutia în bucătărie, geamul ca oglindă, line dancing cu prietenele (job 2739a1b9) ✅ 12,9 s.
+- V13 „POV: the bride's / something sparkly 💍✨” — nuntă la fermă în Texas, domnișoarele de onoare, culoarul, dansul (job 69a567cc) ✅ 12,0 s.
+- Board 3: https://claude.ai/artifact/AQaYb4yEmTAc6b1J5AcXU3
+- Cost lot 5: 3 × ~30 = ~90 cr.
+
 ---
 ## LOT 1 (5 culori, înlocuit)
 

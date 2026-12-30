@@ -31,3 +31,7 @@ Crăciunul a trecut. Opțiuni: versiunea tot anul (Fluffo / animal / Valentine's
 - Obs: în v1/v2 fierbătorul se ridică cu tot cu partea verde cu display (ca un singur corp) — coerent, fără bază în plus, dar produsul real are de obicei baza separată.
 - Audio: Whisper nu e instalat aici → replicile nu sunt verificate.
 - Cost lot: 15 (master) + 4 × 12,5 = 65 cr.
+
+## 30 dec — după feedback Szasz
+- Regula nouă: fac doar produsele cerute de Szasz, fără înlocuiri din proprie inițiativă. Videourile cu spiriduș (video1, video2) NU au fost cerute — rămân doar ca test.
+- Szasz spune că are licență Grinch. Claude nu generează personajul Grinch (imagini/video), nici cu licență declarată. Jobul master Grinch f90588d6 (pornit înainte de această decizie) NU se folosește.
