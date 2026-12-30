@@ -10,7 +10,7 @@ for blk in re.split(r"\n## ",md)[1:]:
     n=int(re.match(r"Video (\d+)",blk).group(1)); L=[l for l in blk.split("\n")[1:] if l.strip()]
     caps[n]=dict(t=blk.split("\n")[0].split("— ",1)[1],a="\n".join(l for l in L if not l.startswith("Split")),b=next(l for l in L if l.startswith("Split B")).replace("Split B: ",""))
 cards=""
-for n in (4,5,6,3,2,1):
+for n in (7,8,9,4,5,6,3,2,1):
     c=caps[n]; th=jpg(f"{R}/montaj/video{n}_FINAL.mp4",360,f"v{n}",1.2)
     cards+=f'<article class="card"><img src="{th}" alt="Cadru din video {n}"><div class="body"><h3>Video {n}</h3><p class="t">{e(c["t"])}</p><a class="dl" href="{GH}montaj/video{n}_FINAL.mp4">Descarcă MP4</a><p class="lbl">Caption</p><pre id="c{n}">{e(c["a"])}</pre><button data-c="c{n}">Copiază caption</button><p class="lbl">Varianta B</p><pre id="b{n}">{e(c["b"])}</pre><button data-c="b{n}">Copiază varianta B</button></div></article>'
 imgs=[("brand/logo-alb.png","Logo / poză de profil",400),("brand/cover.png","Copertă Facebook",900),("product/inchis-B.png","Produs închis (ca în videouri)",360),("product/deschis-B.png","Produs deschis",360),("product/inchis-v3-A.png","Față caricatură v3 (doar poze, nu trece la video)",360),("product/deschis-v3-A.png","Deschis v3 (doar poze)",360)]

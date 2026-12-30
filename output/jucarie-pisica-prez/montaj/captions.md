@@ -1,5 +1,20 @@
 # Pounce Prez — caption-uri (EN), cuvânt de comentariu: MAGA
 
+## Video 7 — câine: „Don't show this to a MAGA dad…” (beagle + tata care doarme, jucăria îi aterizează în brațe)
+Dad's nap did NOT survive this 😭🇺🇸 Comment "MAGA" and we'll send you the link 🐾
+#dogdad #beagle #funnydogs #giftfordad #dogtoys #americandad #dogsoftiktok #funnyvideos
+Split B: Tag the dad who naps like this 😭 Comment "MAGA" 🇺🇸 #dogdad #beagle #funnydogs
+
+## Video 8 — câine: „My 90-lb Lab vs. the Prez” (labradorul fuge după canapea, chihuahua atacă)
+The bravest one in the house is 5 lbs 😭🤣 Comment "MAGA" if you need one 🇺🇸
+#labrador #chihuahua #funnydogs #dogtoys #scaredydog #doglover #dogsofinstagram #usa
+Split B: Big dog, tiny courage 😭 Comment "MAGA" 🐾 #labrador #chihuahua #funnydogs
+
+## Video 9 — câine: „Wait for the catch…” (goldendoodle prinde jucăria din aer, mama: „No way!”)
+Did NOT expect that catch 😳🐶 Comment "MAGA" if your dog needs one 🇺🇸
+#goldendoodle #doodlesofinstagram #funnydogs #dogtoys #dogtricks #doglover #usa #dogvideos
+Split B: Wait for it… 👀 Comment "MAGA" 🇺🇸 #goldendoodle #dogtricks #funnydogs
+
 ## Video 4 — câine: „Don't show this to a MAGA dad…” (golden retriever + tata „Sic 'em, buddy!”)
 Tag the dad who would laugh this hard 😭🇺🇸 Comment "MAGA" and we'll send you the link 🐾
 #dogdad #funnydogs #goldenretriever #giftfordad #dogtoys #americandad #dogsoftiktok #funnyvideos
