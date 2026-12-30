@@ -104,3 +104,11 @@
 - Video 34 „My sister:” (latina în pulover crem) 7b8c31f0 ✅; Video 35 „My wife:” (soțul se târăște) f2d38f59 ✅; Video 36 „My mom:” (mama de 62 depășește fiica) 47c071c1 ✅.
 - Aceeași rețetă: 11 s, tăieturi 4,5 / 8,5 s, muzica „9 to 5” (scoot-reel-audio), text CAP 50.
 - Cost lot 10: 3 × 22 = 66 cr. Total produs ≈ 1.050 cr.
+
+## Lot 11 (30 dec) — 2 store reveal stil Walmart, după videoul nostru 6 v2 (postat pe Facebook), board/board10.html
+- Video 37 (8425619a) și 38 (1b849e2e): veste bleumarin, accente albastre/galbene, pânză albastră, angajatul se așază + degetul mare, apoi acasă ✅. Tăiat 0,9 s la început (reveal la ~2 s), text „Cleaning enthusiasts running to the store rn 🏃‍♀️💨”.
+- Cost lot 11: 60 cr. Contul e comun cu alte chaturi → soldul real se verifică cu `balance`.
+
+## Lot 12 (30 dec) — „Painting baseboards to save $900” (reel SCOOT DhjVYcyTBeg, original9/), board/board11.html
+- 3 variante, 10 s, sunetul lor, text CAP 50 în aceleași poziții: 39 tipul de 30 (ce09e726), 40 femeia de 40 (5201311c), 41 tatăl de 60 (483858fe). Tăieturi identice cu ale lor (3,6 / 5,8 / 7,2 s) ✅
+- Cost lot 12: 3 × 20 = 60 cr.
