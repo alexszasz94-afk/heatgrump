@@ -1,0 +1,44 @@
+<!DOCTYPE html><html lang="ro"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pounce Prez lot 2</title>
+<meta name="claude:search" content="A download board for a hopping cat toy brand called Pounce Prez: three finished vertical reels with download buttons and English captions to copy, plus a page kit with logo, cover photo, product photos, page name, category, intro, about text and bio. Navy, white and red look like a social media posting kit.">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c1224);--panel:light-dark(#eef2fb,#141c33);--ink:light-dark(#121a33,#eef1fa);--mute:light-dark(#4d5875,#a9b2cc);--line:light-dark(#d9e0f0,#26304d);--navy:#1c2a5e;--red:#d7263d;--red2:light-dark(#b81d32,#ff8a99)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip}
+pre{overflow-x:auto}
+.band{padding:clamp(20px,4vw,48px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+h1{font-size:clamp(32px,4.6vw,50px);line-height:1.05;margin:0;font-weight:900}h2{font-size:26px;margin:0 0 14px;font-weight:900}h3{margin:0;font-size:18px}
+.hero{background:var(--navy);color:#fff}
+.top{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center}
+@media(max-width:600px){.top{grid-template-columns:1fr}}
+.logo{width:min(220px,55vw);border-radius:18px;background:#fff;display:block}
+.lede{color:#d3daf0;max-width:62ch;margin:10px 0 0}
+.nav{display:flex;gap:18px;flex-wrap:wrap;margin-top:14px}.nav a{color:#fff;font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:18px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.card img{width:100%;aspect-ratio:9/16;object-fit:cover;display:block}
+.body{padding:14px;display:flex;flex-direction:column;gap:8px}.t{margin:0;color:var(--mute)}
+.dl{display:block;text-align:center;background:var(--red);color:#fff;font-weight:900;text-decoration:none;padding:12px;border-radius:10px;min-height:44px}
+.lbl{margin:6px 0 0;font-size:13px;color:var(--mute)}
+pre{white-space:pre-wrap;margin:0;font:14px/1.45 Nunito,system-ui,sans-serif;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px}
+button{min-height:44px;border-radius:10px;border:1px solid var(--red2);background:transparent;color:var(--red2);font:700 15px Nunito,system-ui,sans-serif;cursor:pointer}
+button:focus-visible,.dl:focus-visible,a:focus-visible{outline:3px solid var(--red2);outline-offset:2px}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:18px}
+figure{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+figure img{width:100%;display:block;background:#fff}figcaption{padding:10px;font-size:14px;color:var(--mute)}figcaption a{color:var(--red2)}
+.kit{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
+.kv{display:flex;flex-direction:column;gap:6px}
+.note{color:var(--mute);font-size:14px;max-width:75ch}
+</style></head><body>
+<header class="band hero"><div class="wrap top"><div><h1>Pounce Prez: 2 reel-uri noi cu câini</h1>
+<p class="lede">Bunica și pugul încurcat în gheme, tata la flotări cu un corgi pe spate. MP4-uri montate cu text și muzică, caption-uri în engleză și tot ce trebuie pentru pagină.</p>
+<nav class="nav"><a href="#reels">Reel-uri</a><a href="#poze">Poze</a><a href="#pagina">Kit pagină</a></nav></div><img class="logo" src="%LOGO%" alt="Logo Pounce Prez"></div></header>
+<section class="band" id="reels"><div class="wrap"><h2>Reel-uri</h2><div class="grid">%CARDS%</div>
+<p class="note">Muzica: Free Bird (Ludo Ozka Remix): intro-ul piesei, apoi primul drop fix pe săritura mare. Planurile sunt în ordinea filmării, fără tăieturi în mijlocul acțiunii. Replici verificate cu Whisper: video 7 „Whoa!”, video 9 „No way!”, video 4 „Sic 'em, buddy!”, video 3 „Get him, Tiger!”.</p></div></section>
+<section class="band" id="poze" style="background:var(--panel)"><div class="wrap"><h2>Poze pentru pagină și magazin</h2><div class="gal">%GAL%</div></div></section>
+<section class="band" id="pagina"><div class="wrap"><h2>Kit pagină</h2><div class="kit">%KIT%</div>
+<p class="note">Parodie: nu folosim numele real în brand, nu sugerăm că politicianul sau campania recomandă produsul. Sursa produsului nu e încă confirmată (vezi SURSA.md).</p></div></section>
+<script>{document.querySelectorAll('button[data-c]').forEach(b=>b.addEventListener('click',async()=>{const t=document.getElementById(b.dataset.c).textContent,o=b.textContent;try{await navigator.clipboard.writeText(t);b.textContent='Copiat ✓'}catch(e){b.textContent='Selectează și copiază manual'}setTimeout(()=>b.textContent=o,1600)}))}</script>
+</body></html>

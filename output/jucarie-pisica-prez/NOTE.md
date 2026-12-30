@@ -61,3 +61,10 @@
 - Video 9 (job 887d86e5): goldendoodle care prinde jucăria din aer ca pe un frisbee; mama: „No way!” (Whisper 11,6 s). ✅
 - Montaj v5 `montaj/mont5.py` + `montaj/plan5.py` pentru TOATE 9 videourile: planurile rămân în ordinea din clip, tăiem doar începutul/sfârșitul fiecărui plan natural (din detecția de tăieturi), fără reordonare, fără tăieturi pe beat în mijlocul acțiunii. Muzica se aliniază pe video: intro → primul drop fix pe săritura mare. Durate 9,8–13,7 s.
 - Cost lot: 3 × 30 = 90 cr. **Total produs ≈ 309 cr.**
+
+## Lot 4 — 2 videouri super amuzante cu câini, board nou (30 dec)
+- Video 10 (job eda2f673): bunica tricotează, pugul vânează jucăria, jucăria sare în coșul cu gheme, pugul se aruncă după ea și iese încurcat în lână cu jucăria în gură; bunica: „Oh my LORD!” (Whisper ✅). ✅
+- Video 11 (job d93915af): tata face flotări, jucăria îi sare pe spate, corgiul sare și el pe spatele lui, tata cade pe saltea râzând: „Buddy, NO!” (Whisper 12,5 s ✅). ✅
+- Montaj v5 (cronologic), drop pe săritura mare: v10 13,1 s, v11 13,4 s. Caption-uri în `montaj/captions.md`.
+- Board nou: https://claude.ai/artifact/TRqztXXNdvKpBdUhej2F4B (sursă `board/lot2.html`, build: `NUMS=10,11 TPL=tpl2.html OUT=lot2.html python3 board/build.py`).
+- Cost: 2 × 30 = 60 cr. **Total produs ≈ 369 cr.**
