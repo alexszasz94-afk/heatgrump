@@ -40,6 +40,7 @@
 - V15 unboxing de sus pe piele de vacă, panglica, prim-plan pe bandă și margine, pălăria pe covor (job 62bbb590) ✅ 13,2 s — doar CTA la final (ca la ei).
 - V16 POV la foc: plicul glintstar tăiat cu briceagul, cutia, pălăria întoarsă cu roșul spre lună, femeia cu blană la cabană (job 68fe13eb) ✅ 12,4 s — „"It's JUST a Cowgirl Hat" 😒” → CTA.
 - Text identic cu al lor ca mărime și poziție (comparat original/nou): SZ 72–74, CY 0,5 / 0,2. Muzica = sunetul fiecărui reel original.
+- Board 4: https://claude.ai/artifact/7BPuZnJ6CnkVxdpc38Bw9d
 - Cost lot 6: 3 imagini + 3 videouri ≈ 100 cr.
 
 ---
