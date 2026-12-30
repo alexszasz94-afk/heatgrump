@@ -25,6 +25,24 @@
 - Board 2: https://claude.ai/artifact/5iDP5h7iJ2XURqUAc3gTdW (build: `python3 board/build.py 9,10 board2.html "glintstar: 2 reel-uri noi"`).
 - Cost lot 4: 2 × ~30 = ~60 cr.
 
+## LOT 5 (30 dec) — 3 videouri, board `board/board3.html`
+- Szasz a cerut store reveal „din ceva magazin cunoscut pentru nișa cowboy” → făcut în stilul unui superstore western mare, dar FĂRĂ nume/logo de magazin real (regula „fără branduri reale” + n-ar fi adevărat că se vinde acolo, risc de reclamații Meta).
+- V11 store reveal la deschidere: coadă afară, ușile se deschid, prelata trasă de pe peretele de pălării, apoi parcarea cu cutia (job a10b6f24) ✅ 12,6 s — „When the sparkly hats / finally restock 🏃‍♀️💨”.
+- V12 „DON'T send this / to your mom… 😭💖” — mama ~56 deschide cutia în bucătărie, geamul ca oglindă, line dancing cu prietenele (job 2739a1b9) ✅ 12,9 s.
+- V13 „POV: the bride's / something sparkly 💍✨” — nuntă la fermă în Texas, domnișoarele de onoare, culoarul, dansul (job 69a567cc) ✅ 12,0 s.
+- Board 3: https://claude.ai/artifact/AQaYb4yEmTAc6b1J5AcXU3
+- Cost lot 5: 3 × ~30 = ~90 cr.
+
+## LOT 6 (30 dec) — 3 copii 1:1 în culoarea LOR (fetru NEGRU + cristale ROȘII), board `board/board4.html`
+- Szasz: „3 videouri cu culoarea ce o au ei, văd că merge mai bine” + reel-urile Dhkxl61pu4E, Dhg9tCEKrYZ, DhgoUdVqtwy (analiză în ANALIZA.md).
+- Fișă negru + roșu: `master/v3-negru-rosu/lateral.png` (job b72cce8e), `dedesubt.png` (job cee3b2b8), făcute din cadrele lor. Plic de curier alb glintstar: `brand/plic-glintstar.png` (job ff985d54).
+- V14 călare la apus, un singur plan, face cu mâna (job a11aa7be) ✅ 12,5 s — „Brand so small / if you send us this reel / we might send you a hat” → CTA.
+- V15 unboxing de sus pe piele de vacă, panglica, prim-plan pe bandă și margine, pălăria pe covor (job 62bbb590) ✅ 13,2 s — doar CTA la final (ca la ei).
+- V16 POV la foc: plicul glintstar tăiat cu briceagul, cutia, pălăria întoarsă cu roșul spre lună, femeia cu blană la cabană (job 68fe13eb) ✅ 12,4 s — „"It's JUST a Cowgirl Hat" 😒” → CTA.
+- Text identic cu al lor ca mărime și poziție (comparat original/nou): SZ 72–74, CY 0,5 / 0,2. Muzica = sunetul fiecărui reel original.
+- Board 4: https://claude.ai/artifact/7BPuZnJ6CnkVxdpc38Bw9d
+- Cost lot 6: 3 imagini + 3 videouri ≈ 100 cr.
+
 ---
 ## LOT 1 (5 culori, înlocuit)
 

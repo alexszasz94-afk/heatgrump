@@ -9,14 +9,14 @@ e=html.escape
 def b(path,w=360):
     im=Image.open(path).convert("RGB"); im.thumbnail((w,w*2)); bf=io.BytesIO(); im.save(bf,"JPEG",quality=78)
     return "data:image/jpeg;base64,"+base64.b64encode(bf.getvalue()).decode()
-V=[(9,"NOU · „He said I have enough cowboy hats…” 🙄","alb + roz"),(10,"NOU · Problem / Vs / Solution la concert","alb + roz"),(6,"Store reveal 3-2-1 — „Cowgirls running to the store rn”","alb + roz"),(7,"„DON’T show this to a girl who loves country music…”","alb + roz"),(8,"„The perfect gift for her doesn’t exi…”","alb + roz"),(1,"Rodeo noaptea — „Brand so small…”","alb + roz"),(2,"Unboxing de lux cutia glintstar","alb + roz"),(3,"„Nobody cares about that sparkly hat” 😏","alb + roz"),(4,"Depozit — „But where would you even wear it?” mama + fiica","alb + roz"),(5,"America 250 — concert de 4 iulie","alb + roz")]
+V=[(14,"Copie după Dhkxl61pu4E — călare la apus, „Brand so small…”","negru + roșu"),(15,"Copie după Dhg9tCEKrYZ — unboxing pe piele de vacă","negru + roșu"),(16,"Copie după DhgoUdVqtwy — POV la foc, „It’s JUST a Cowgirl Hat” 😒","negru + roșu"),(11,"Store reveal în superstore western (fără nume de magazin)","alb + roz"),(12,"„DON’T send this to your mom…”","alb + roz"),(13,"Mireasa: „the bride’s something sparkly”","alb + roz"),(9,"NOU · „He said I have enough cowboy hats…” 🙄","alb + roz"),(10,"NOU · Problem / Vs / Solution la concert","alb + roz"),(6,"Store reveal 3-2-1 — „Cowgirls running to the store rn”","alb + roz"),(7,"„DON’T show this to a girl who loves country music…”","alb + roz"),(8,"„The perfect gift for her doesn’t exi…”","alb + roz"),(1,"Rodeo noaptea — „Brand so small…”","alb + roz"),(2,"Unboxing de lux cutia glintstar","alb + roz"),(3,"„Nobody cares about that sparkly hat” 😏","alb + roz"),(4,"Depozit — „But where would you even wear it?” mama + fiica","alb + roz"),(5,"America 250 — concert de 4 iulie","alb + roz")]
 if NUMS: V=[next(v for v in V if v[0]==k) for k in NUMS]
 cards=""
 for n,t,c in V:
     cap=open(f"{R}/montaj/caption_video{n}.txt").read().strip()
     cards+=f'''<article class="card"><img src="{b(f'{R}/board/v{n}.jpg')}" alt="Cadru din video {n}"><div class="body"><h3>Video {n}</h3><p class="t">{e(t)}<br><span>Culoare: {e(c)}</span></p>
 <a class="dl" href="{GH}montaj/video{n}_FINAL.mp4">Descarcă MP4</a><p class="lbl">Caption</p><pre id="c{n}">{e(cap)}</pre><button data-c="c{n}">Copiază caption</button></div></article>'''
-M=[("v2-alb-roz/lateral","Lateral (ca la ei)"),("v2-alb-roz/dedesubt","Dedesubt: tot borul cu cristale roz"),("v2-alb-roz/fisa","Fișa de produs")]
+M=([("v3-negru-rosu/lateral","Negru + roșu: lateral"),("v3-negru-rosu/dedesubt","Negru + roșu: dedesubt")] if NUMS and NUMS[0]>=14 else [])+[("v2-alb-roz/lateral","Alb + roz: lateral"),("v2-alb-roz/dedesubt","Alb + roz: dedesubt"),("v2-alb-roz/fisa","Alb + roz: fișa")]
 masters="".join(f'<figure><img src="{b(f"{R}/master/{f}.png",300)}" alt="Pălărie {e(l)}"><figcaption>{e(l)}</figcaption></figure>' for f,l in M)
 KIT=[("k1","Nume pagină","glintstar"),("k2","Username (Facebook, Instagram, TikTok)","glintstar.hats"),("k3","Categorie Facebook","Clothing (Brand)"),
 ("k4","Intro Facebook (max 101 caractere)",'The cowgirl hat with a secret sparkle ✨ Pink crystals under the brim. Comment "HAT" 💗'),
@@ -58,7 +58,7 @@ button:focus-visible,.dl:focus-visible{{outline:3px solid var(--p2);outline-offs
 <p class="note">Muzica din montaj e sunetul reel-urilor de referință; la postare pe Instagram alege același sunet din aplicație.</p></div></section>
 <section class="band"><div class="wrap"><h2>Welcome post Facebook</h2><div class="imgs one">{wel}</div><p class="lbl">Textul postării</p><pre id="wp">{e(open(R+'/brand/welcome/POST.txt').read().strip())}</pre><button data-c="wp">Copiază textul</button></div></section>
 <section class="band"><div class="wrap"><h2>Kit pagină Facebook</h2><div class="kits">{kits}</div></div></section>
-<section class="band alt"><div class="wrap"><h2>Fișa produsului: alb + roz, același design ca al lor</h2><div class="hats">{masters}<figure><img src="{b(f'{R}/brand/cutie-glintstar.png',300)}" alt="Cutia glintstar"><figcaption>Cutia glintstar</figcaption></figure></div></div></section>
+<section class="band alt"><div class="wrap"><h2>Fișa produsului (același design ca al lor)</h2><div class="hats">{masters}<figure><img src="{b(f'{R}/brand/cutie-glintstar.png',300)}" alt="Cutia glintstar"><figcaption>Cutia glintstar</figcaption></figure></div></div></section>
 <script>{{document.querySelectorAll('button[data-c]').forEach(x=>x.addEventListener('click',async()=>{{try{{await navigator.clipboard.writeText(document.getElementById(x.dataset.c).textContent);x.textContent='Copiat ✓'}}catch(err){{x.textContent='Selectează textul și copiază'}}}}))}}</script>
 </body></html>'''
 if NUMS:

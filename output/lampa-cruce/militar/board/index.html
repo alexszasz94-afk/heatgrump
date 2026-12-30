@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Memorial night light: video board</title>
+<meta name="claude:search" content="A production board for three test videos of a military memorial projection night light. Each card plays the vertical video and shows its concept, on-screen text, a copyable caption, the checks done and the credit cost. Dark night-time page with a warm glow accent, like a campaign review sheet.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0f1311;--band:#161c18;--card:#1b221d;--ink:#eef0ea;--mute:#a9b1a7;--glow:#f2d7a0;--red:#d2283a;--line:#2b342d}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Oswald,Impact,sans-serif;font-weight:600;line-height:1.05;margin:0}
+h1{font-size:clamp(32px,6vw,52px)}
+h2{font-size:clamp(24px,3.4vw,32px)}
+h3{font-size:22px}
+p{margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 18px}
+header{background:radial-gradient(ellipse at 70% 40%,#3a2f1d 0%,var(--band) 55%);padding:36px 0 30px;border-bottom:1px solid var(--line)}
+.hero{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px;align-items:center}
+.hero .lead{color:var(--mute);margin-top:12px;max-width:60ch}
+.figs{display:flex;flex-wrap:wrap;gap:22px;margin-top:22px}
+.fig b{display:block;font:600 34px/1 Oswald,sans-serif;color:var(--glow)}
+.fig span{color:var(--mute);font-size:14px}
+.pics{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.62fr);gap:12px}
+.pics figure{margin:0}
+.pics img{width:100%;display:block;border-radius:10px;border:1px solid var(--line)}
+.pics figcaption{font-size:13px;color:var(--mute);margin-top:6px}
+.warn{margin-top:22px;border-left:4px solid var(--red);background:#2a1518;padding:12px 14px;border-radius:6px;font-size:15px}
+.warn b{color:#ff8a95}
+main{padding:34px 0 50px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:22px;margin-top:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.card video{width:100%;aspect-ratio:9/16;display:block;background:#000;object-fit:cover}
+.body{padding:16px 16px 18px;display:flex;flex-direction:column;gap:12px}
+.meta{display:flex;flex-wrap:wrap;gap:8px;font-size:13px;color:var(--mute)}
+.meta span{background:#232b25;border-radius:999px;padding:3px 10px}
+.meta .cost{color:var(--glow)}
+.label{font-size:13px;color:var(--mute);margin-bottom:3px}
+.txt{font-weight:600}
+ul{margin:0;padding-left:18px}
+li{margin:2px 0}
+.ok{color:#9fd59a}.bad{color:#ff9a9a}
+.cap{background:#121713;border:1px solid var(--line);border-radius:8px;padding:10px 12px;font-size:14px;white-space:pre-wrap}
+button{font:600 14px Inter,sans-serif;background:var(--glow);color:#1a1408;border:0;border-radius:8px;min-height:44px;padding:0 16px;cursor:pointer;align-self:flex-start}
+button:focus-visible{outline:3px solid #fff;outline-offset:2px}
+footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--mute);font-size:14px}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap hero">
+  <div>
+   <h1>Memorial night light: 3 videos for veterans</h1>
+   <p class="lead">Test de concept pentru nișa militari / veterani. Lampa e un „battlefield cross” negru mat (pușcă, cască, plăcuțe, bocanci); când o atingi, pe perete apare umbra unui soldat în genunchi.</p>
+   <div class="figs">
+    <div class="fig"><b>3</b><span>videouri gata de postat</span></div>
+    <div class="fig"><b>≈85 cr</b><span>cost total varianta militară</span></div>
+    <div class="fig"><b>11–15 s</b><span>durată per video</span></div>
+   </div>
+   <p class="warn"><b>Produsul nu există încă.</b> Furnizorul face doar crucea cu Isus. Înainte de link de vânzare: furnizor sau print 3D cu exact forma asta, apoi refacem videourile după produsul real.</p>
+  </div>
+  <div class="pics">
+   <figure><img src="master.jpg" alt="Lampa memorial neagră: pușcă, cască, plăcuțe, bocanci, puc rotund"><figcaption>Poza master (design B)</figcaption></figure>
+   <figure><img src="efect.jpg" alt="Umbra soldatului în genunchi pe perete, lângă lampă"><figcaption>Efectul pe perete</figcaption></figure>
+  </div>
+ </div>
+</header>
+<main class="wrap">
+ <h2>Videourile, în ordinea în care le-aș posta</h2>
+ <div class="grid" id="grid"></div>
+</main>
+<footer class="wrap">
+ Muzică pe toate: „Ordinary” (din reel-ul de referință), volum constant; din clip rămâne doar vocea, fără zgomotele generate. Text în stilul Glidey: TikTok Sans 700, CAP 41, la 20% din înălțime, emoji Apple. Fișierele întregi (1080×1920) sunt în GitHub: output/lampa-cruce/militar/videoN/montaj/.
+</footer>
+<script>
+{
+const V=[
+ {id:3,file:"v3.mp4",poster:"v3.jpg",title:"Garajul: „To the ones who didn't come home”",model:"Happy Wan 720p",cost:"30 cr",len:"14,7 s",
+  idea:"Trei veterani în man cave. Unul îi dă lampa celuilalt („A nightlight?”), sting lumina, apare soldatul în genunchi, se lasă liniștea, toast.",
+  text:["Gave my brothers / a \"night light\".. 🇺🇸","The whole garage / went silent 🥹","Comment “HONOR” if / you want one! 🇺🇸"],
+  ok:["Replici exacte (Whisper)","Pucul stins până la atingere","Oameni obișnuiți, steag mare + steag pliat"],
+  bad:["Luminițele din garaj par aprinse în prim-planul cu ei"],
+  cap:"To the ones who didn't come home 🇺🇸 Drop your branch below and honor someone you served with 👇 Comment \"HONOR\" for the link\n#veteran #brotherhood #military #usarmy #usmc #neverforget #honor #mancave"},
+ {id:2,file:"v2.mp4",poster:"v2.jpg",title:"Fetița: „Is that Daddy?”",model:"Happy Wan 720p",cost:"30 cr",len:"12,9 s",
+  idea:"Tatăl e în misiune. Fetița nu poate dormi („I miss Daddy”), mama atinge lampa de deasupra patului, umbra apare, „Is that Daddy?” – „He's always watching over you.”",
+  text:["My husband is deployed.. / she couldn’t sleep 🥺","So I got her / this night light 🥹✨","Comment “HONOR” if / you want one! 🇺🇸"],
+  ok:["Replici exacte (Whisper)","Pucul stins până la atingere","Fețe reale, cameră de copil cu dezordine reală"],
+  bad:["Fetița pare mai mică (≈4 ani) decât cei 6 ceruți"],
+  cap:"Daddy's deployed, but she finally sleeps through the night 🥹🇺🇸 Military families, does your little one miss their hero too? Comment \"HONOR\" for the link 👇\n#militaryfamily #militarywife #deployment #armywife #military #usa #honor #bedtime"},
+ {id:1,file:"v1.mp4",poster:"v1.jpg",title:"Veteranul din Vietnam: salutul",model:"Wan 3.0 Prime 480p",cost:"19 cr",len:"11,6 s",
+  idea:"Fiica îi dă lampa („What's this, a nightlight?”), o agață lângă steagul pliat și poza lui tânăr, umbra apare, „That's every one of us.”, el salută.",
+  text:["Got my Vietnam vet dad / a \"night light\" 🇺🇸","I didn't expect / this reaction 🥹","Comment “HONOR” if / you want one! 🇺🇸"],
+  ok:["Replici exacte (Whisper)","Produs identic cu master-ul","Salutul final"],
+  bad:["Pucul era aprins înainte de atingere (tăiat)","480p: mai puțin clar decât celelalte două"],
+  cap:"He served so we could sleep safe at night 🇺🇸 Tag a veteran who deserves this 👇 Comment \"HONOR\" for the link\n#veteran #vietnamveteran #military #usa #honor #giftfordad #fallensoldier #neverforget"}
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
+document.getElementById("grid").innerHTML=V.map(v=>`
+ <article class="card">
+  <video src="${v.file}" poster="${v.poster}" controls playsinline preload="metadata"></video>
+  <div class="body">
+   <h3>${esc(v.title)}</h3>
+   <div class="meta"><span>${esc(v.model)}</span><span>${esc(v.len)}</span><span class="cost">${esc(v.cost)}</span></div>
+   <div><div class="label">Ideea</div><p>${esc(v.idea)}</p></div>
+   <div><div class="label">Text pe ecran</div><ul>${v.text.map(t=>`<li class="txt">${esc(t)}</li>`).join("")}</ul></div>
+   <div><div class="label">Verificare</div><ul>${v.ok.map(t=>`<li class="ok">${esc(t)}</li>`).join("")}${v.bad.map(t=>`<li class="bad">${esc(t)}</li>`).join("")}</ul></div>
+   <div><div class="label">Caption</div><div class="cap" id="cap${v.id}">${esc(v.cap)}</div></div>
+   <button data-c="cap${v.id}">Copiază caption-ul</button>
+  </div>
+ </article>`).join("");
+document.addEventListener("click",async e=>{
+ const b=e.target.closest("button[data-c]");if(!b)return;
+ try{await navigator.clipboard.writeText(document.getElementById(b.dataset.c).textContent);b.textContent="Copiat ✓"}catch(_){b.textContent="Selectează textul manual"}
+ setTimeout(()=>b.textContent="Copiază caption-ul",1800);
+});
+}
+</script>
+</body>
+</html>
