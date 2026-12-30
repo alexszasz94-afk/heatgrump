@@ -1,7 +1,7 @@
 # Fierbător cu personaj (30 dec 2026)
 
 ## Status
-- Higgsfield: NEAUTORIZAT în această sesiune → balance necitit, nimic generat (0 credite cheltuite).
+- Higgsfield: balance 4382,69 credite (plan Plus), 30 dec. Nimic generat încă (0 cr cheltuite).
 - Produsul din postarea FB (375 like / 42 com / 42 share): fierbător sticlă, bază + mâner verde-lime, cioc = cap de Grinch cu căciulă Moș, apa iese din gură, cană albă asortată.
 
 ## 1. Există real?
