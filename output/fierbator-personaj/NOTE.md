@@ -24,4 +24,10 @@ Fără Grinch (față, nume, blană verde, ochi galbeni, zâmbet răutăcios). P
 Crăciunul a trecut. Opțiuni: versiunea tot anul (Fluffo / animal / Valentine's — inimă pe sticlă, personaj roz) sau pregătire pentru sezonul viitor (oct–dec 2027).
 
 ## Ce merge / ce nu merge
-- (încă nimic generat)
+- Szasz (30 dec) a cerut Grinch: NU l-am făcut (drepturi Dr. Seuss, risc de cont/retrageri). Am făcut cel mai apropiat personaj original: spiriduș verde-mentă cu căciulă roșie (Pip). Poza master: product/master.png, job a0ade50c-58cf-40b4-be50-19b348d1b240.
+- Video: wan3_0_prime 480p, 10 s, image_references = master, enable_thinking. 12,5 cr/video.
+- MERGE: video1 (tată, apa „scuipată” de spiriduș în cană) și video2 (cocoa, cana asortată): produs identic, apa iese doar din gură, case americane, steag pe frigider (v1).
+- NU MERGE: video3 (bunica), de 2 ori: fierbătorul ridicat are display-ul pe el ȘI rămâne o a doua bază verde pe blat → bază dublă. Cauza: în poza master baza pare lipită de fierbător. Fix propus: fișă „exploded” (fierbător separat de bază) ca a doua referință, apoi refac doar v3.
+- Obs: în v1/v2 fierbătorul se ridică cu tot cu partea verde cu display (ca un singur corp) — coerent, fără bază în plus, dar produsul real are de obicei baza separată.
+- Audio: Whisper nu e instalat aici → replicile nu sunt verificate.
+- Cost lot: 15 (master) + 4 × 12,5 = 65 cr.
