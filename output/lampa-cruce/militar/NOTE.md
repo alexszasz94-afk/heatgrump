@@ -39,3 +39,8 @@
 
 ## Costuri varianta militară
 - imagini 6 cr + video1 19 cr + video2 30 cr + video3 30 cr = 85 cr
+
+## Corecturi 30 dec (Szasz: „de ce se aud așa multe sunete?” + „textele ca la Glidey”)
+- ❌ Am pus TOT sunetul generat (pungă, întrerupător, sticle, ceas, zumzet) ×2,5 + loudnorm peste muzică → prea multe zgomote.
+- ✅ Acum: din clip rămâne DOAR vocea, în ferestrele în care se vorbește (Whisper, ±0,15 s, fade 0,1 s), ×2,2; restul doar muzica „Ordinary” 0,5; alimiter în loc de loudnorm. Regula: niciodată sunetul întreg al clipului AI peste muzică.
+- ✅ Text în stilul Glidey: `workflow-ugc/scripturi/txt_ref.py`, CAP 41, cy 0.20, emoji Apple (`:hex:`), CTA „Comment “HONOR” if / you want one! 🇺🇸”.
