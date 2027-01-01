@@ -21,9 +21,15 @@ def day(v):
     if isinstance(v, (int, float)): return datetime.datetime.fromtimestamp(v, datetime.timezone.utc).strftime("%Y-%m-%d")
     return str(v or "")[:10]
 
-def save(pid, ads):
-    (ROOT / "auto").mkdir(exist_ok=True)
-    (ROOT / "auto" / f"{pid}.json").write_text(json.dumps({"ads": ads}, ensure_ascii=False))
+def save(pid, ads, folder="auto"):                            # "brut" = tot ce a ieșit la căutare; "auto" = doar reclamele verificate
+    (ROOT / folder).mkdir(exist_ok=True)
+    (ROOT / folder / f"{pid}.json").write_text(json.dumps({"ads": ads}, ensure_ascii=False))
+
+def text(a):
+    s = a.get("snapshot") or {}; b = s.get("body"); b = b.get("text") if isinstance(b, dict) else b
+    c = (s.get("cards") or [{}])[0]
+    return {"title": s.get("title") or c.get("title") or "", "body": (b or c.get("body") or "")[:400],
+            "link": (s.get("link_url") or c.get("link_url") or "").split("?")[0]}
 
 def apify(items, per, max_usd):
     tok = os.environ["APIFY_TOKEN"]; api = "https://api.apify.com/v2"
@@ -31,16 +37,16 @@ def apify(items, per, max_usd):
         spent = call(f"{api}/users/me/limits?token={tok}")["data"]["current"]["monthlyUsageUsd"]
         if spent >= max_usd: print(f"Oprit la buget: {spent:.2f} $"); return
         for p in items[i:i + 10]:
-            if (ROOT / "auto" / f"{p['id']}.json").exists(): continue
+            if (ROOT / "brut" / f"{p['id']}.json").exists(): continue
             run = call(f"{api}/acts/{ACTOR}/runs?token={tok}&maxTotalChargeUsd=0.1",
                        {"urls": [{"url": lib_url(p["kw"])}], "count": per, "limitPerSource": per})["data"]
             while run["status"] in ("READY", "RUNNING"):
                 time.sleep(5); run = call(f"{api}/actor-runs/{run['id']}?token={tok}")["data"]
             rows = call(f"{api}/datasets/{run['defaultDatasetId']}/items?token={tok}&clean=1")
             ads = [{"id": str(a.get("ad_archive_id") or a.get("adArchiveID")), "page": a.get("page_name") or a.get("pageName") or "",
-                    "start": day(a.get("start_date") or a.get("startDate")), "n": a.get("collation_count") or a.get("collationCount") or 1}
+                    "start": day(a.get("start_date") or a.get("startDate")), "n": a.get("collation_count") or a.get("collationCount") or 1, **text(a)}
                    for a in rows if a.get("ad_archive_id") or a.get("adArchiveID")]
-            save(p["id"], ads); print(p["id"], p["kw"], run["status"], len(ads))
+            save(p["id"], ads, "brut"); print(p["id"], p["kw"], run["status"], len(ads), flush=True)
 
 def meta(items):
     tok = os.environ["META_ADLIB_TOKEN"]; ver = os.environ.get("META_API_VERSION", "v25.0")
