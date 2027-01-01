@@ -44,3 +44,7 @@
 - ❌ Am pus TOT sunetul generat (pungă, întrerupător, sticle, ceas, zumzet) ×2,5 + loudnorm peste muzică → prea multe zgomote.
 - ✅ Acum: din clip rămâne DOAR vocea, în ferestrele în care se vorbește (Whisper, ±0,15 s, fade 0,1 s), ×2,2; restul doar muzica „Ordinary” 0,5; alimiter în loc de loudnorm. Regula: niciodată sunetul întreg al clipului AI peste muzică.
 - ✅ Text în stilul Glidey: `workflow-ugc/scripturi/txt_ref.py`, CAP 41, cy 0.20, emoji Apple (`:hex:`), CTA „Comment “HONOR” if / you want one! 🇺🇸”.
+
+## Board în formatul standard (30 dec, Szasz: „refă în formatul care îl folosim la restul”)
+- `board/build.py` (copie după rolling-stool), captions din `montaj/captions.md`, MP4 de pe GitHub (`montaj/videoN_FINAL.mp4`), kit pagini din `brand/`, secțiune Sursă și preț. Același link de board.
+- Brand: honor glow (`brand/BRAND.md`). Imagini brand: 3 × 2 cr = 6 cr (prima copertă respinsă: memorialul stătea pe comodă cu suport).
